@@ -83,6 +83,7 @@ DemulShooter is a command line based executable :
 | -------------   |-------------                        |
 | `eapd`          | Elevator Action Death Parade        |
 | `sha`           | Silent Hill the Arcade              |
+| `gattack4`      | Gaia Attack 4                       |
 | `gsoz`          | Gundam : Spirit of Zeon             |
 | `gsoz2p`        | Gundam : Spirit of Zeon ( DualScreen ) |
 | `hmuseum`       | Haunted Museum                      |
