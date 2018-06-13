@@ -1,0 +1,52 @@
+Executing `Ds_Diag.exe` will display a window in which you can choose a RawInput device in the drop-down list.  
+You’ll then see a crosshair and pushed buttons when you use this device, as well as detailed information.  
+Use this utility to :
+* Find your wanted devices in the list.
+* Make sure your devices are working as wanted with DemulShooter
+<br/>
+<br/>
+
+
+Executing `DemulShooter.exe` without any command line argument (or double clicking it in the explorer) will display a very simple GUI. You can access a few pages with the dropdown list :
+    
+* P1 Config / P2 Config :  
+To choose devices to use for Player1 and Player2.
+Only mice-like devices, supporting RawInput data will be listed (such as Aimtrak, ArcadeGuns, maybe Act Labs guns....) as well as XInput based gamepads (XBox controller, TouchMote driver for Wiimotes, etc...).  
+If a Gamepad is selected, you will be able to configure buttons used to simulate left/middle/right clicks in games as well as other parameters like "recoil" vibration on shoot (if your device support it).  
+If a RawInput device is selected, you will be able to configure a keyboard key to act as MiddleClick. The main purpose is to allow One-Button-Aimtrak users (usually set to LeftClick/RightClick) to acces MiddleClick functions.    
+All changes on these tabs are effective without saving or reloading.
+     
+* Calibration :  
+Some Act Labs Gun users may have calibration issue with their gun not outputing correct raw input data.  
+You can use this tab to adjust the aim by adding an offset to X and Y axis for each player.  
+This offset is a number of pixels, so it is dependant of your screen resolution.  
+For X offset, negative values move the aim to the left.  
+For Y offset, negative values move the aim to the top.      
+All changes on this tab are effective without saving or reloading.  
+    
+* m2emulator :  
+To install LUA scripts allowing the use of custom crosshairs for P1 and P2. Scripts are the same ones used in Howard's Troubleshooters2.  
+You can set the keyboard keys used to change P1/P2 crosshair and to display/hide crosshairs.  
+Click the install button and select m2emulator .exe folder to install the scripts.  
+    
+* Silent Hill the Arcade:  
+To set keyboard keys used by the Taito Type X "Silent Hill The Arcade" game.  
+These keys need to be set for the game to be playable (with or without DemulShooter)  
+A 2nd button is here to install a transparent cursor image, so that crosshair becomes invisible.
+    
+* Gundam : SoZ :  
+To activate "Pedal-Mode" hack and set keyboard keys for the Pedal.  
+With this hack enabled, the game is played like Time Crisis series, instead of hiding as soon as the gun is pointed out of the screen limits.  
+This is mostly usefull for people using some Act Labs guns, updating their position only when pulling the trigger.  
+Or for people like me who love Time Crisis gameplay :)
+    
+* Dolphin :     
+To install a basic Dolphin Wiimote config file.  
+This configuration is a base used by DemulShooter so that both Lightgun can be used.  
+It's a minimalist configuration and most of it can be modified so that each player can add whatever they want.  
+
+* Heavy Fire Afghanistan / Heavy Fire Shattered Spear :  
+To set the game’s folder path (mandatory), install needed DLLs (mandatory)  
+You will also have informations on your game’s release (to know the DemulShooter command line parameter to use)  
+And you will be able to enlarge or shrink the border-screen-zone in which you have to aim to Cover / QTE :
+the more you’ll put it on the right, the larger the zone will be.

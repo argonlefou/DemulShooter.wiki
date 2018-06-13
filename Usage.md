@@ -1,0 +1,126 @@
+## Warning !
+DemulShooter must be run as an Administrator (or you can disable UAC in Windows)
+
+## Command line usage
+DemulShooter is a command line based executable :  
+`DemulShooter.exe -target=[target] -rom=[rom] [options]`
+
+### Supported [target] :
+| -target=        | Software           | 
+| -------------   |-------------       |
+| `demul057`      | Demul 0.57         |
+| `demul058`      | Demul 0.582        |
+| `demul07a`      | Demul 0.7a 111117  |
+| `dolphin4`      | Dolphin x86 v4.0.2 |
+| `dolphin5`      | Dolphin x64 v5.0   |
+| `globalvr`      | Global VR Games    |
+| `model2`        | Model2 Emulator v1.1a (EMULATOR.EXE) |
+| `model2m`       | Model2 Emulator v1.1a (emulator_multicpu.exe) |
+| `ringwide`      | TeknoParrot Loader |
+| `ttx`           | Taito Type X Games |
+| `windows`       | Windows Games      |
+
+
+### Supported [rom] :
+
+#### For Demul:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `braveff`       | Brave Fire fighters (Demul 0.7a Only)   |
+| `claychal`      | Sega Clay Challenge (Demul 0.7a only)   |
+| `confmiss`      | Confidential Mission   |
+| `deathcox`      | Death Crimson OX   |
+| `hotd2`         | House of The Dead II (US)   |
+| `hotd2o`        | House of The Dead II   |
+| `hotd2p`        | House of The Dead II (Prototype)   |
+| `lupinsho`      | Lupin the Third (the shooting)   |
+| `mok`           | The Maze of the kings   |
+| `ninjaslt`      | Ninja Assault (World) (Demul 0.582 and +)   |
+| `ninjaslta`     | Ninja Assault (Asia) (Demul 0.582 and +)   |
+| `ninjasltj`     | Ninja Assault (Japan) (Demul 0.582 and +)   |
+| `ninjasltu`     | Ninja Assault (US) (Demul 0.582 and +)   |
+| `pokasuka`      | Pokasuka Ghosts (Demul 0.7a only)   |
+| `rangrmsn`      | Ranger Mission (Demul 0.7a only)   |
+| `sprtshot`      | Sports Shoting USA   |
+| `xtrmhunt`      | Extreme Hunting (Demul 0.7a only)   |
+| `xtrmhnt2`      | Extreme Hunting 2 (Demul 0.7a only)   |
+    
+#### For Dolphin:  
+`Parameter not used`
+
+#### For Global VR Games:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `alienshasp`    |Aliens Extermination (Original dump, x86 only and dongle emulation) |
+| `aliens`        |Aliens Extermination (2nd dump, x86 and x64, dongle check removed) |
+| `fearland`      |Fright Fear Land                         |
+    
+#### For Model2:
+
+| -rom=           | Game               | 
+| -------------   |-------------       |
+| `bel`           | Behind Enemy Lines |
+| `gunblade`      | Gunblade NY        |
+| `hotd`          | House of the Dead  |
+| `rchase2`       | Railchase 2        |
+| `vcop`          | Virtua Cop         |
+| `vcop2`         | Virtua Cop 2       |
+
+#### For RingWide:
+
+| -rom=           | Game                   | 
+| -------------   |-------------           |
+| `lgi`           | Let's Go Island : Lost on the Island of Tropics |
+| `sdr`           | Sega Dream Riders      |
+| `sgg`           | Sega Golden Gun        |
+| `og`            | Operation G.H.O.S.T.   |
+    
+#### For Taito Type X Games:
+
+| -rom=           | Game                                | 
+| -------------   |-------------                        |
+| `eapd`          | Elevator Action Death Parade        |
+| `sha`           | Silent Hill the Arcade              |
+| `gsoz`          | Gundam : Spirit of Zeon             |
+| `gsoz2p`        | Gundam : Spirit of Zeon ( DualScreen ) |
+| `hmuseum`       | Haunted Museum                      |
+| `hmuseum2`      | Haunted Museum 2                    |
+| `mgungun2`      | Music Gun Gun! 2                    |
+    
+#### Windows Games :
+| -rom=           | Game                                            | 
+| -------------   |-------------                                    |
+| `artdead`       | Art Is Dead                                     |
+| `hfa`           | Heavy Fire Afghanistan                          |
+| `hfa2p`         | Heavy Fire Afghanistan (Dual Player)            |
+| `hfa_s`         | Heavy Fire Afghanistan [STEAM]                  |
+| `hfa2p_s`       | Heavy Fire Afghanistan (Dual Player) [STEAM]    |
+| `hfss`          | Heavy Fire Shattered Spear                      |
+| `hfss2p`        | Heavy Fire Shattered Spear (Dual Player)        |
+| `hfss_s`        | Heavy Fire Shattered Spear [STEAM]              |
+| `hfss2p_s`      | Heavy Fire Shattered Spear (Dual Player) [STEAM]|
+| `hod2pc`        | House of The Dead II                            |
+| `hod3pc`        | House of The Dead III                           |
+| `reload`        | Reload                                          |
+
+    
+### Supported [options] :
+
+`-noresize` --> Fix demul bug (exiting fullscreen when shooting upper left corner). This will block all mouse inputs to Demul GUI (menus, etc...)  
+`-widescreen` --> Demul widescreen hack, works for some games.  
+`-noautoreload` --> Disable ingame auto-reload when last bullet is fired in hod3pc  
+`-nocrosshair` --> Hide in-game crosshair (for the game “Reload” only)  
+`-ddinumber` --> Dolphin's DirectInput number for P2 device (optional, default = 2)  
+`-parrotloader` --> Temporary option to enable full hack of parrotloader for frontend integration (see [RingWide wiki page](./RingWide))  
+`-v` --> Verbose ON (debug information written to a text file)  
+
+### Exemple :  
+`DemulShooter.exe -target=demul07a -rom=confmiss -noresize -widescreen -v`
+
+Once executed, a notification icon will be shown in the systray.  
+DemulShooter will shut itself down as soon as the target process is closed.
+
+### Display Help :  
+`DemulShooter.exe -h`
