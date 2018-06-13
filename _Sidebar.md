@@ -7,6 +7,7 @@
 * [Model2](./Model2)
 * [Taito Type X](./Taito-Type-X)
   * [Elevator Action: Death Parade](./Taito-Type-X#elevator-action-death-parade)
+  * [Gaia attack 4](./Taito-Type-X#gaia-attack-4)
   * [Gundam: Spirit Of Zeon](./Taito-Type-X#gundam--spirit-of-zeon)
   * [Haunted Museum](./Taito-Type-X#haunted-museum)
   * [Haunted Museum 2](./Taito-Type-X#haunted-museum-2)
