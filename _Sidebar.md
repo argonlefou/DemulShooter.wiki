@@ -1,5 +1,4 @@
 * [Home](./Home)
-* [Description](./Description)
 * [Installation](./Installation)
 * [Configuration](./Configuration)
 * [Usage](./Usage)
