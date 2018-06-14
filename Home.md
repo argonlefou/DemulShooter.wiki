@@ -6,6 +6,10 @@ It was greatly inspired by the [TroubleShooter 2 Software](http://forum.arcadeco
 
 A lot of troubleshooting and information are available in DemulShooter's thread on BYOAC forum :   [http://forum.arcadecontrols.com/index.php/topic,149714.0.html](http://forum.arcadecontrols.com/index.php/topic,149714.0.html)
 
+
+
+### DemulShooter Wiki menu
+
 * [Installation](./Installation)
 * [Configuration](./Configuration)
 * [Usage](./Usage)
