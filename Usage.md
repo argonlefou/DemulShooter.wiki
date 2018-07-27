@@ -10,7 +10,7 @@ DemulShooter is a command line based executable :
 | -------------   |-------------       |
 | `demul057`      | Demul 0.57         |
 | `demul058`      | Demul 0.582        |
-| `demul07a`      | Demul 0.7a 111117  |
+| `demul07a`      | Demul 0.7a 180428  |
 | `dolphin4`      | Dolphin x86 v4.0.2 |
 | `dolphin5`      | Dolphin x64 v5.0   |
 | `globalvr`      | Global VR Games    |
