@@ -8,6 +8,7 @@ DemulShooter is a command line based executable :
 ### Supported [target] :
 | -target=        | Software           | 
 | -------------   |-------------       |
+| `chihiro`       | Cxbx-Reloaded      |
 | `demul057`      | Demul 0.57         |
 | `demul058`      | Demul 0.582        |
 | `demul07a`      | Demul 0.7a 180428  |
@@ -22,6 +23,12 @@ DemulShooter is a command line based executable :
 
 
 ### Supported [rom] :
+
+#### For Chihiro:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `vcop3`         | Virtual Cop 3                           |
 
 #### For Demul:
 
