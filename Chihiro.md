@@ -1,1 +1,40 @@
-Test
+For now only Virtua Cop 3 can be played on Cxbx-Reloaded (even with a few sound/graphics/hangs bugs)
+
+The latest supported build of the emulator is Cxbx-Reloaded 00110e018eaf (Oct 2018)
+Cxbx.exe CRC32 = BE4CAAFA 
+
+### Usage :
+
+0. If not done previously, open Cxbx-Reloaded and go to Settings -> Config Xbox ControllerMapping and set both Xbox Port 0 and 1 to "Not Connected"
+
+1. Run Demulshooter for Chihiro games
+
+2. Run Cxbx-Reloaded and start a game (or use command line to run the emulator with the game directly)
+   No need for calibration
+
+
+### Controls :
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Cxbx-Reloaded Controls</b>
+  </tr>  
+  <tr>
+    <td align="center"><b>ROM</b></td>
+    <td align="center"><b>LEFT CLIK</b></td>
+    <td align="center"><b>MIDDLE CLICK</b></td>
+    <td align="center"><b>RIGHT CLICK</b></td>
+  </tr>  
+  <tr>
+    <td>vcop3</td>
+    <td align="center">Trigger</td>
+    <td align="center">Start</td>
+    <td align="center">Reload</td>
+  </tr>  
+</table>
+
+### Misc. Notes :
+
+* For now only Windowed mode is supported. On fullscreen mode aim will be completely off
+* You can use some Autohotkey script or DxWnd to capture the mouse on the window so that right and middle click don't act on the desktop
+
