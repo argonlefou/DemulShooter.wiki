@@ -2,6 +2,7 @@
 * [Installation](./Installation)
 * [Configuration](./Configuration)
 * [Usage](./Usage)
+* [Chihiro](./Chihiro)
 * [Demul](./Demul)
 * [Model2](./Model2)
 * [Taito Type X](./Taito-Type-X)
