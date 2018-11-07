@@ -8,7 +8,7 @@ DemulShooter is a command line based executable :
 ### Supported [target] :
 | -target=        | Software           | 
 | -------------   |-------------       |
-| `chihiro`       | Cxbx-Reloaded      |
+| `chihiro`       | Cxbx-Reloaded  00110eaf (30 Oct 2018)    |
 | `demul057`      | Demul 0.57         |
 | `demul058`      | Demul 0.582        |
 | `demul07a`      | Demul 0.7a 180428  |
