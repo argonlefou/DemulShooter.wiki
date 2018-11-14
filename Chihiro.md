@@ -28,13 +28,14 @@ Cxbx.exe CRC32 = BE4CAAFA
   <tr>
     <td>vcop3</td>
     <td align="center">Trigger</td>
-    <td align="center">Start</td>
+    <td align="center">Bullet Time</td>
     <td align="center">Reload</td>
   </tr>  
 </table>
 
 ### Misc. Notes :
 
+* P1 and P2 START buttons are mapped to Keyboard [1] and [2] (just like MAME, etc....) and can be simulated with AHK scripts from any other Aimtrak/Joystick button
 * For now only Windowed mode is supported. On fullscreen mode aim will be completely off
 * You can use some Autohotkey script or DxWnd to capture the mouse on the window so that right and middle click don't act on the desktop
 
