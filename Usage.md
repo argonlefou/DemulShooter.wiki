@@ -119,6 +119,7 @@ DemulShooter is a command line based executable :
 `-noresize` --> Fix demul bug (exiting fullscreen when shooting upper left corner). This will block all mouse inputs to Demul GUI (menus, etc...)  
 `-widescreen` --> Demul widescreen hack, works for some games.  
 `-noautoreload` --> Disable ingame auto-reload when last bullet is fired in hod3pc  
+`-noguns` --> Hide guns display in hod3pc during gameplay (just like real arcade machine)
 `-nocrosshair` --> Hide in-game crosshair (for the game “Reload” only)  
 `-ddinumber` --> Dolphin's DirectInput number for P2 device (optional, default = 2)  
 `-parrotloader` --> Temporary option to enable full hack of parrotloader for frontend integration (see [RingWide wiki page](./RingWide))  
