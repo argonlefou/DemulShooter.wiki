@@ -286,5 +286,8 @@ Just overwrite the `SPR.AFS` original file which is located on the "fs" folder i
 * By default, the game automatically reload your gun when you shoot your last bullet.  
 To make it behave like a real arcade game, use the `-noautoreload` option : once your clip is empty, you'll have to use the reload button.
 
+* By default, guns are displayed and moving during gameplay.  
+To hide them like it is in the arcade game, use the `-noguns` option in the command line
+
 * DemulShooter adds one hardcoded key to insert Coins : Keyboard Key [5]  
 Please make sure you don’t choose this key for anything else in the game’s keyboard configuration..
