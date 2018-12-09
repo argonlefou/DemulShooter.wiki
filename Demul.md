@@ -74,6 +74,12 @@ You don't have to change anything about your controls in PadDemul pluggin settin
     <td align="center">Reload</td>
   </tr>  
   <tr>
+    <td>manicpnc</td>
+    <td align="center">Trigger</td>
+    <td align="center">Charge Powershoot</td>
+    <td align="center">/</td>
+  </tr>  
+  <tr>
     <td>mok</td>
     <td align="center">Trigger</td>
     <td align="center">/</td>
@@ -104,10 +110,10 @@ You don't have to change anything about your controls in PadDemul pluggin settin
     <td align="center">Reload</td>
   </tr>  
   <tr>
-    <td>Pokasuka</td>
+    <td>pokasuka</td>
     <td align="center">Trigger</td>
     <td align="center">Charge Powershoot</td>
-    <td align="center">Charge Powershoot</td>
+    <td align="center">/</td>
   </tr>  
   <tr>
     <td>rangrmsn</td>
@@ -138,6 +144,6 @@ You don't have to change anything about your controls in PadDemul pluggin settin
 ### Misc. Notes :
 
 * Atomiswave railshooter games are not supported by Demul untill 0.7a
-* Atomiswave railshooter games calibration is basic and causes offset between cursor position/shoot position in 16/9 format
+* Atomiswave railshooter games calibration is basic and will cause an offset in the aim on the border of the screen if the Demul Window is not on a 4:3 ratio. This will be automatically corrected by Demulshooter (work only with gpuDX11 and gpuDX11old plugins)
 * When you update Demul to a new version, don’t forget to either run guns calibration again or to copy your older `nvram` folder
 
