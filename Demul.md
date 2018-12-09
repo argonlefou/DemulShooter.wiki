@@ -144,6 +144,6 @@ You don't have to change anything about your controls in PadDemul pluggin settin
 ### Misc. Notes :
 
 * Atomiswave railshooter games are not supported by Demul untill 0.7a
-* Atomiswave railshooter games calibration is basic and will cause an offset in the aim on the border of the screen if the Demul Window is not on a 4:3 ratio. This will be automatically corrected by Demulshooter (work only with gpuDX11 and gpuDX11old plugins)
+* Atomiswave railshooter games calibration too basic,this will create an offset at the edges of the screen if the Demul's window is not on a 4:3 ratio. This will be automatically corrected by Demulshooter (work only with gpuDX11 and gpuDX11old plugins)
 * When you update Demul to a new version, don’t forget to either run guns calibration again or to copy your older `nvram` folder
 
