@@ -1,1 +1,1 @@
-DemulShooter v8.3c Wiki - 2018/11/14
+DemulShooter v8.4.0 Wiki - 2018/12/09
