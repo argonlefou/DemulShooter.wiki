@@ -42,6 +42,7 @@ DemulShooter is a command line based executable :
 | `hotd2o`        | House of The Dead II   |
 | `hotd2p`        | House of The Dead II (Prototype)   |
 | `lupinsho`      | Lupin the Third (the shooting)   |
+| `manicpnc`      | Manic Panic Ghosts (Demul 0.7a only)   |
 | `mok`           | The Maze of the kings   |
 | `ninjaslt`      | Ninja Assault (World) (Demul 0.582 and +)   |
 | `ninjaslta`     | Ninja Assault (Asia) (Demul 0.582 and +)   |
