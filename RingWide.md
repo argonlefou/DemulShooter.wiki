@@ -47,6 +47,12 @@ Enjoy !
     <td align="center">TriggerR</td>
     <td align="center">TriggerR</td>
   </tr>
+ <tr>
+    <td>lgi3d</td>
+    <td align="center">Trigger</td>
+    <td align="center">TriggerR</td>
+    <td align="center">TriggerR</td>
+  </tr>
   <tr>
     <td>og</td>
     <td align="center">Trigger</td>
