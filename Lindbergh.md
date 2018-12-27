@@ -13,9 +13,7 @@ For each game you can set Keyboard keys for Start/Service/Test
 3. Run DemulShooter for this system, for example:  
 `DemulShooter.exe -target=lindbergh -rom=hotd4`
 
-4. Run the game **TEST MODE** via `TeknoParrotUi.exe`, or directly with a command line.  
-
-5. Run the game via `TeknoParrotUi.exe`, or directly with a command line.
+4. Run the game via `TeknoParrotUi.exe`, or directly with a command line.
 
 Enjoy !
 
