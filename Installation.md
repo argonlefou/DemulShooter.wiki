@@ -1,4 +1,5 @@
 Zip package can be downloaded there : [http://forum.arcadecontrols.com/index.php/topic,149714.0.html](http://forum.arcadecontrols.com/index.php/topic,149714.0.html)  
+Or on [GitHub](http://forum.arcadecontrols.com/index.php/topic,149714.0.html)  
 Just unzip it in whatever directory you want.
 
 There are 2 ways to run the software :
