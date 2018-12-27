@@ -15,6 +15,7 @@ DemulShooter is a command line based executable :
 | `dolphin4`      | Dolphin x86 v4.0.2 |
 | `dolphin5`      | Dolphin x64 v5.0   |
 | `globalvr`      | Global VR Games    |
+| `lindbergh`     | TeknoParrot Loader |
 | `model2`        | Model2 Emulator v1.1a (EMULATOR.EXE) |
 | `model2m`       | Model2 Emulator v1.1a (emulator_multicpu.exe) |
 | `ringwide`      | TeknoParrot Loader |
@@ -64,6 +65,12 @@ DemulShooter is a command line based executable :
 | `alienshasp`    |Aliens Extermination (Original dump, x86 only and dongle emulation) |
 | `aliens`        |Aliens Extermination (2nd dump, x86 and x64, dongle check removed) |
 | `fearland`      |Fright Fear Land                         |
+    
+#### For Lindbergh:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `hotd4`         | House of the dead 4|              |
     
 #### For Model2:
 
