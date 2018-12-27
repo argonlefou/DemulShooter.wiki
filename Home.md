@@ -1,4 +1,4 @@
-# DemulShooter 8.5.1.0
+# DemulShooter 8.5.1
 
 DemulShooter is a software interfering with (mostly) emulators to allow users to play railshooter games with up to 4 lightguns or XInput-based devices.  
 Except for some emulators (MAME, supermodel), most of them do not support RawInput protocol and thus dual player mode with mouse-alike devices.  
@@ -14,7 +14,14 @@ A lot of troubleshooting and information are available in DemulShooter's thread 
 * [Configuration](./Configuration)
 * [Usage](./Usage)
 * [Demul](./Demul)
+* [Dolphin](./Dolphin)
+* [Global VR](./Global-VR)
+  * [Aliens: Extermination (protected release)](./Global-VR#aliens--extermination-dongle-protected-release)
+  * [Aliens: Extermination (dehasped release)](./Global-VR#aliens--extermination-dehasped-release)
+  * [Fright Fear Land](./Global-VR#fright-fear-land)
+* [Lindbergh](./Lindbergh)
 * [Model2](./Model2)
+* [RingWide](./RingWide)
 * [Taito Type X](./Taito-Type-X)
   * [Elevator Action: Death Parade](./Taito-Type-X#elevator-action-death-parade)
   * [Gaia attack 4](./Taito-Type-X#gaia-attack-4)
@@ -23,11 +30,5 @@ A lot of troubleshooting and information are available in DemulShooter's thread 
   * [Haunted Museum 2](./Taito-Type-X#haunted-museum-2)
   * [Music Gun Gun ! 2](./Taito-Type-X#music-gun-gun-2)
   * [Silent Hill: The Arcade](./Taito-Type-X#silent-hill--the-arcade)
-* [Global VR](./Global-VR)
-  * [Aliens: Extermination (protected release)](./Global-VR#aliens--extermination-dongle-protected-release)
-  * [Aliens: Extermination (dehasped release)](./Global-VR#aliens--extermination-dehasped-release)
-  * [Fright Fear Land](./Global-VR#fright-fear-land)
-* [RingWide](./RingWide)
-* [Dolphin](./Dolphin)
 * [Windows Games](./Windows-games)
 * [Known bugs](./Known-bugs)
