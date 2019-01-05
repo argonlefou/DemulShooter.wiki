@@ -89,6 +89,7 @@ This will block **ALL** inputs from ParrotLoader, and you will have access to th
 `EnableLedBoard=0`  
 `EnableInputDevices=1`  
 You can then run the game (`gs2.exe`) as a standalone or with GameLoaderAllRH to get it fullscreen.  
+As the game is handled as a stadalone, `-parrotloader` option will have no effect on this one.
 Operation G.H.O.S.T original keys control are :  
 
 |Keyboard Key(s)|Action     |
