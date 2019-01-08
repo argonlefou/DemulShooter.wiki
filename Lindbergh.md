@@ -39,10 +39,6 @@ Enjoy !
 ### Misc. Notes :
 * Lindbergh emulation is only working with Windows 10 at this time
 
-* HOTD4 can only be played solo with DemulShooter at this time
-
-* Please run DemulShooter **BEFORE** running Teknoparrot for Lindbergh emulation. Running Demulshooter after may crash BudgieLoader for an unknown reason....
-
 * Loader version should not be important as I'm hooking directly to the game's executable, not the loader.
 
 * If you check "use mouse for gun games" in teknoparrot, START, SERVICE and TEST buttons will be forced to your mouse clicks and whatever controls you choosed in the game's menu will not be used
