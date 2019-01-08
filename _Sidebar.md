@@ -4,6 +4,7 @@
 * [Usage](./Usage)
 * [Chihiro](./Chihiro)
 * [Demul](./Demul)
+* [Lindbergh](./Lindbergh)
 * [Model2](./Model2)
 * [Taito Type X](./Taito-Type-X)
   * [Elevator Action: Death Parade](./Taito-Type-X#elevator-action-death-parade)
