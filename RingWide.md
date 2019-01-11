@@ -34,13 +34,7 @@ Enjoy !
     <td align="center"><b>LEFT CLIK</b></td>
     <td align="center"><b>MIDDLE CLICK</b></td>
     <td align="center"><b>RIGHT CLICK</b></td>
-  </tr>  
-  <tr>
-    <td>sgg</td>
-    <td align="center">Trigger</td>
-    <td align="center">/</td>
-    <td align="center">Reload</td>
-  </tr>  
+  </tr>     
   <tr>
     <td>lgi</td>
     <td align="center">Trigger</td>
@@ -65,6 +59,12 @@ Enjoy !
     <td align="center">TriggerR</td>
     <td align="center">/</td>
   </tr>  
+  <tr>
+    <td>sgg</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr> 
 </table>
 
 ### Misc. Notes :
