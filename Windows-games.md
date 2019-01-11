@@ -180,7 +180,7 @@ DemulShooter support for this game is just to make it playable solo/multi with A
      <td><b>Action</b></td>
     <td align="center">Trigger</td>
     <td align="center">Hold Breath</td>
-    <td align="center">Trigger</td>
+    <td align="center">/</td>
   </tr>  
 </table>
 
