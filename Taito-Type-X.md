@@ -89,43 +89,6 @@ You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with
 
 <br/><br/>
 
-## Haunted Museum 2
-There are 2 available dumps of this game, one was a Taito game and the other (Fright Fear Land) was a Global VR game.  
-You can find on the DemulShooter’s thread (http://forum.arcadecontrols.com/index.php/topic,149714.0.html) a link to a patching  utility for FFL/HauntedMuseum 2...use it to open the `game.exe` file and know which version you have.
-
-### Usage :
-
-1. Run DemulShooter for this game :  
-`DemulShooter.exe -target=ttx -rom=hmuseum2`
-
-2. If you want to make the game harder (funnier ?) you can run it like this instead :  
-`DemulShooter.exe -target=ttx -rom=hmuseum2 -hardffl`  
-With the -hardffl option, you'll play by default with the rifle pistol and pressing the change weapon button will make you use the machinegun
-
-3. Run the game and play, no need for calibration.
-
-### Controls:
-
-<table>
-  <tr>
-    <td colspan="4" align="center"><b>Haunted Museum 2 Controls</b>
-  </tr>  
-  <tr>
-    <td><b>Mouse Buttons</b></td>
-    <td align="center"><b>Left</b></td>
-    <td align="center"><b>Middle</b></td>
-    <td align="center"><b>Right</b></td>
-  </tr>  
-<tr>
-     <td><b>Action</b></td>
-    <td align="center">Trigger</td>
-    <td align="center">Change Weapon</td>
-    <td align="center">/</td>
-  </tr>  
-</table>
-
-<br/><br/>
-
 ## Gundam : Spirit of Zeon
 All information regarding the correct installation of the game will be found here : 
 http://www.emuline.org/topic/818-gundam-zion-taito-typex-released/
