@@ -115,8 +115,8 @@ Overwise, if you want to use a pedal system to hide (like Time Crisis series), r
   </tr>
   <tr>
     <td></td>
-    <td colspan="3" align="center"><b>OUT OF SCREEN</b></td>
     <td colspan="3" align="center"><b>ON SCREEN</b></td>
+    <td colspan="3" align="center"><b>OUT OF SCREEN</b></td>
   </tr>
   <tr>
     <td><b>Mouse Button</td>
