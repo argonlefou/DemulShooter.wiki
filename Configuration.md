@@ -14,7 +14,6 @@ To choose devices to use for each player.
 Only mice-like devices, supporting RawInput data will be listed (such as Aimtrak, ArcadeGuns, maybe Act Labs guns....) as well as XInput based gamepads (XBox controller, TouchMote driver for Wiimotes, etc...).  
 If a Gamepad is selected, you will be able to configure buttons used to simulate left/middle/right clicks in games as well as other parameters like "recoil" vibration on shoot (if your device support it).  
 If a RawInput device is selected, you will be able to configure keyboard keys to act as MiddleClick or RightClick. The main purpose is to allow One-Button-Aimtrak users (usually set to LeftClick/RightClick) to acces MiddleClick/RightClick functions.    
-All changes on these tabs are effective without saving or reloading.
      
 * Calibration :  
 Some Act Labs Gun users may have calibration issue with their gun not outputing correct raw input data.  
