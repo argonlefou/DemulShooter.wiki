@@ -1,4 +1,4 @@
-This guide is written for **TeknoParrot 1.81**
+This guide is written for **TeknoParrot 1.81**  
 Newer version won't be compatible for now (and the game doesn't work better on them so....no worries)  
 Other version will work too but executable names, option windows and procedure to run game may be different. See [here](http://www.emuline.org/topic/819-sega-ringedgeringwide-etc-wip-teknoparrot-05-publique/) for Loader and dumps.
 
