@@ -78,7 +78,7 @@ This release (`aliens dehasped.exe`) can be run directly without the need of a V
      <td><b>Action</b></td>
     <td align="center">Shoot</td>
     <td align="center">Grenade</td>
-    <td align="center">/</td>
+    <td align="center">FlameThrower</td>
   </tr>  
 </table>
 
@@ -113,7 +113,7 @@ or
      <td><b>Action</b></td>
     <td align="center">Trigger</td>
     <td align="center">Change Weapon</td>
-    <td align="center">/</td>
+    <td align="center">FlameThrower</td>
   </tr>  
 </table>
 <br/><br/>
