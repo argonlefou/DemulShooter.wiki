@@ -39,7 +39,7 @@ According to the VirtualBox image you got, you may have some pre-made scripts on
      <td><b>Action</b></td>
     <td align="center">Shoot</td>
     <td align="center">Grenade</td>
-    <td align="center">/</td>
+    <td align="center">FlameThrower</td>
   </tr>  
 </table>
 
@@ -78,7 +78,7 @@ This release (`aliens dehasped.exe`) can be run directly without the need of a V
      <td><b>Action</b></td>
     <td align="center">Shoot</td>
     <td align="center">Grenade</td>
-    <td align="center">FlameThrower</td>
+    <td align="center">/</td>
   </tr>  
 </table>
 
