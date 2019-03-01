@@ -10,11 +10,12 @@ The latest supported build of the emulator is Cxbx-Reloaded 9c483f6 (Feb 26 2019
 
 3. Restart Cxbx-Reloaded, load  and start vc3_t.xbe file to change TEST mode settings.
 
-4. Restart Cxbx-Reloaded and go to Settings -> Config Xbox ControllerMapping and set both Xbox Port 0 and 1 to "Not Connected"
+4. Restart Cxbx-Reloaded and go to Settings -> Config Xbox ControllerMapping and set both Xbox Port 0 and 1 to "Not Connected". From now on, you can directly start at step 5 next time.
 
 5. Run Demulshooter for this game :
+`DemulShooter.exe -target=chihiro -rom=vcop3`
 
-5. Run Cxbx-Reloaded and start vc3.xbe file (or use command line to run the emulator with the game directly)
+6. Run Cxbx-Reloaded and start vc3.xbe file (or use command line to run the emulator with the game directly)
    No need for calibration
 
 
