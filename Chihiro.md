@@ -1,7 +1,6 @@
 For now only Virtua Cop 3 can be played on Cxbx-Reloaded (even with a few sound/graphics/hangs bugs)
 
 The latest supported build of the emulator is Cxbx-Reloaded 9c483f6 (Feb 26 2019) 
-Cxbx.exe CRC32 = BE4CAAFA 
 
 ### Usage :
 
