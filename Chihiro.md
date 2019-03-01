@@ -41,7 +41,6 @@ The latest supported build of the emulator is Cxbx-Reloaded 9c483f6 (Feb 26 2019
 
 ### Misc. Notes :
 
-* To navigate and change value in TEST mode, you need to use Dpad Up, Dpad Down, Start and Back button from XBox controller or mapped to keyboard with DirectInput
 * P1 and P2 START buttons are mapped to Keyboard [1] and [2] (just like MAME, etc....) and can be simulated with AHK scripts from any other Aimtrak/Joystick button
 * For now only Windowed mode is supported. On fullscreen mode aim will be completely off
 * You can use some Autohotkey script or DxWnd to capture the mouse on the window so that right and middle click don't act on the desktop
