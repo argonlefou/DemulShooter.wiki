@@ -1,14 +1,15 @@
-This guide is written for **TeknoParrot 1.81**  
-Newer version won't be compatible for now (and the game doesn't work better on them so....no worries)  
+This guide is written for **TeknoParrot 1.93**  
+Older version won't work anymore with DemulShooter 
 
 ### Usage :
 
-1. Get TeknoParrot loader, run TeknoParrotUi.exe
+1. Get TeknoParrot loader, run TeknoParrotUi.exe and add games to library
 
-2. Uncheck “Use Mouse for gun games” and let joysticks with nothing under Emulator Settings  
-For each game you can set Keyboard keys for Start/Service/Test
+2. For each game, go to "GAME SETTINGS" and uncheck “General - UseMouseForGun”.
 
-3. Check "Offscreen reload Hack" for House of The Dead 4 in TeknoPArrot game's option
+3. For HOTD4 you also will have to check "General - OffScreenReloadHack"
+
+4. For each game, go to "CONTROLLER SETUP" and can set Keyboard keys for Start/Service/Test as you want
 
 3. Run DemulShooter for this system, for example:  
 `DemulShooter.exe -target=lindbergh -rom=hotd4`
@@ -34,9 +35,13 @@ Enjoy !
     <td align="center">Grenade</td>
     <td align="center">Reload</td>
   </tr>  
+  <tr>
+    <td>lgj</td>
+    <td align="center">Trigger</td>
+    <td align="center">Grenade</td>
+    <td align="center">/</td>
+  </tr>  
 </table>
 
 ### Misc. Notes :
-* Lindbergh emulation is only working with Windows 10 at this time
-
 * If you check "use mouse for gun games" in teknoparrot, START, SERVICE and TEST buttons will be forced to your mouse clicks and whatever controls you choosed in the game's menu will not be used
