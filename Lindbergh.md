@@ -5,11 +5,11 @@ Older version won't work anymore with DemulShooter
 
 1. Get TeknoParrot loader, run TeknoParrotUi.exe and add games to library
 
-2. For each game, go to "GAME SETTINGS" and uncheck “General - UseMouseForGun”.
+2. For each game, go to *GAME SETTINGS* and uncheck `General - UseMouseForGun`.
 
-3. For HOTD4 you also will have to check "General - OffScreenReloadHack"
+3. For HOTD4 you also will have to check `General - OffScreenReloadHack`
 
-4. For each game, go to "CONTROLLER SETUP" and can set Keyboard keys for Start/Service/Test as you want
+4. For each game, go to *CONTROLLER SETUP* and can set Keyboard keys for Start/Service/Test as you want
 
 3. Run DemulShooter for this system, for example:  
 `DemulShooter.exe -target=lindbergh -rom=hotd4`
