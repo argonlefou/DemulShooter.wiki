@@ -1,4 +1,4 @@
-This guide is written for **TeknoParrot 1.93**  
+This guide is written for **TeknoParrot 1.0.0.112**  
 Older version won't work anymore with DemulShooter 
 
 ### Usage :
