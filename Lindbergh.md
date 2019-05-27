@@ -1,5 +1,6 @@
 This guide is written for **TeknoParrot 1.0.0.112**  
-Older version won't work anymore with DemulShooter 
+Older version won't work anymore with DemulShooter  
+More recent builds may broke compatibility at anytime
 
 ### Usage :
 
