@@ -264,7 +264,7 @@ There are 2 .exe available too : `KSHA.exe` and `KSHA_no_cursor.exe`, but only `
 
 1. Donwload and install (might be the hardest part !)
 
-2. You'll find in the game folder a config.bat script to set game keys, but not for Player2. So use DemulShoter GUI to set both players controls (see Section III).
+2. You'll find in the game folder a config.bat script to set game keys, but not for Player2. So use DemulShoter GUI to set both players controls (see [DemulShooter Configuration](https://github.com/argonlefou/DemulShooter/wiki/Configuration)).
 
 3.  Run DemulShooter for this game:  
 `DemulShooter.exe -target=ttx -rom=sha`
