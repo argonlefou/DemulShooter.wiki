@@ -5,7 +5,8 @@ You don't have to change anything about your controls in PadDemul pluggin settin
 
 ### Usage :
 
-1. Run DemulShooter for a Demul emulator/game
+1. Run DemulShooter for a Demul emulator/game. Exemple:  
+`DemulShooter.exe -target=demul07a -rom=confmiss`
 
 2. Run corresponding Demul and start a game (or use command line to run Demul with the game directly)
 
