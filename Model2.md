@@ -19,7 +19,8 @@ to:
 
 4. If you don’t want any crosshair OR if you want to use custom crosshairs installed with LUA scripts (see [Configuration wiki page](./Configuration)) just set `DrawCross=0`
 
-5. Run DemulShooter for your model2 exe and the wanted rom
+5. Run DemulShooter for your model2 exe and the wanted rom. For example :  
+`DemulShooter.exe -target=model2m -rom=bel`
 
 6. Run corresponding Model2 and launch a game (or use command line to run Model2 with the game directly)
 
