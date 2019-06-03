@@ -89,6 +89,7 @@ DemulShooter is a command line based executable :
 | -rom=           | Game                   | 
 | -------------   |-------------           |
 | `lgi`           | Let's Go Island : Lost on the Island of Tropics |
+| `lgi3D`           | Let's Go Island : Lost on the Island of Tropics 3D |
 | `sdr`           | Sega Dream Riders      |
 | `sgg`           | Sega Golden Gun        |
 | `og`            | Operation G.H.O.S.T.   |
