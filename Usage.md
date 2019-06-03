@@ -71,6 +71,7 @@ DemulShooter is a command line based executable :
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
 | `hotd4`         | House of the dead 4|              |
+| `lgj`         | Let's Go Jungle|              |
     
 #### For Model2:
 
