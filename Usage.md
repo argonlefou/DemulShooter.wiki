@@ -90,9 +90,10 @@ DemulShooter is a command line based executable :
 | -------------   |-------------           |
 | `lgi`           | Let's Go Island : Lost on the Island of Tropics |
 | `lgi3D`           | Let's Go Island : Lost on the Island of Tropics 3D |
+| `og`            | Operation G.H.O.S.T.   |
 | `sdr`           | Sega Dream Riders      |
 | `sgg`           | Sega Golden Gun        |
-| `og`            | Operation G.H.O.S.T.   |
+| `tha`           | Transformers : Human Alliance   |
     
 #### For Taito Type X Games:
 
@@ -121,6 +122,7 @@ DemulShooter is a command line based executable :
 | `hfss2p_s`      | Heavy Fire Shattered Spear (Dual Player) [STEAM]|
 | `hod2pc`        | House of The Dead II                            |
 | `hod3pc`        | House of The Dead III                           |
+| `hodo`          | House of The Dead : Overkill                    |
 | `reload`        | Reload                                          |
 
     
