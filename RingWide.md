@@ -5,7 +5,7 @@ Other version will work too but executable names, option windows and procedure t
 1. Get TeknoParrot loader, run TeknoParrotUi.exe
 
 2. You can uncheck “Use Mouse for gun games” and let joysticks with nothing under Emulator Settings  
-For each game you can set Keyboard keys for Start/Service/Test (though not everything will work natively…) or let them empty and use DemulShooter’s harcoded keys by adding `-parrotloader` option  
+For each game you can set Keyboard keys for Start/Service/Test (though not everything will work natively…) ~~or let them empty and use DemulShooter’s harcoded keys by adding `-parrotloader` option  ~~ (deprecated)
 
 3. Run DemulShooter for this system, for example:  
 `DemulShooter.exe -target=ringwide -rom=lgi`
@@ -16,6 +16,7 @@ For each game you can set Keyboard keys for Start/Service/Test (though not every
 For SDR, just follow the calibration procedure and shoot a the target  
 For SGG, just don’t use “windowed” mode (there is no **TEST** menu available)  
 Save settings and exit when you’re done  
+For THA, no cazlibration is needed (there is no **TEST** menu available)
 
 6. Re-run DemulShooter
 
@@ -64,16 +65,22 @@ Enjoy !
     <td align="center">/</td>
     <td align="center">Reload</td>
   </tr> 
+  <tr>
+    <td>tha</td>
+    <td align="center">Trigger</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+  </tr> 
 </table>
 
 ### Misc. Notes :
 
 * Loader version should not be important as I'm hooking directly to the game's executable, not the loader.
 
-* Some keyboard keys you can set in `TeknoParrotUi.exe` won’t work (mainly P2 Start, and some others)  
+* ~~Some keyboard keys you can set in `TeknoParrotUi.exe` won’t work (mainly P2 Start, and some others)  
 While this issue remains, you can run DemulShooter like this :  
 `DemulShooter.exe -target=ringwide -rom=lgi -parrotloader`  
-This will block **ALL** inputs from ParrotLoader, and you will have access to these buttons on the keyboard (hardcoded on DemulShooter):  
+This will block **ALL** inputs from ParrotLoader, and you will have access to these buttons on the keyboard (hardcoded on DemulShooter):~~ (deprecated)  
 
 |Keyboard Key(s)|Action     |
 |---------------|-----------| 
