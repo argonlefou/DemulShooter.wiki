@@ -5,7 +5,7 @@ Other version will work too but executable names, option windows and procedure t
 1. Get TeknoParrot loader, run TeknoParrotUi.exe
 
 2. You can uncheck “Use Mouse for gun games” and let joysticks with nothing under Emulator Settings  
-For each game you can set Keyboard keys for Start/Service/Test (though not everything will work natively…) ~~or let them empty and use DemulShooter’s harcoded keys by adding `-parrotloader` option  ~~ (deprecated)
+For each game you can set Keyboard keys for Start/Service/Test (though not everything will work natively…) ~~or let them empty and use DemulShooter’s harcoded keys by adding `-parrotloader` option~~(deprecated)
 
 3. Run DemulShooter for this system, for example:  
 `DemulShooter.exe -target=ringwide -rom=lgi`
