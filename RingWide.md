@@ -1,6 +1,5 @@
 This guide is written for TeknoParrot 1.20  
-Other version will work too but executable names, option windows and procedure to run game may be different. See [here](http://www.emuline.org/topic/819-sega-ringedgeringwide-etc-wip-teknoparrot-05-publique/) for Loader and dumps.
-
+Other version will work too but executable names, option windows and procedure to run game may be different.
 ### Usage :
 
 1. Get TeknoParrot loader, run TeknoParrotUi.exe
