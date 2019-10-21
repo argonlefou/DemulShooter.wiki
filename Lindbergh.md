@@ -2,7 +2,7 @@ This guide is written for **TeknoParrot 1.0.0.226**
 Older version won't work anymore with DemulShooter  
 More recent builds may broke compatibility at anytime
 
-**Compatibility assured with: ** 
+**Compatibility assured with:**   
 TeknoParrotUI - 1.0.0.226  
 OpenParrotWin32 - 1.0.0.93  
 OpenParrotx64 - 1.0.0.93  
