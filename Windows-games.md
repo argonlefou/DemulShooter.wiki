@@ -291,3 +291,10 @@ To hide them like it is in the arcade game, use the `-noguns` option in the comm
 
 * DemulShooter adds one hardcoded key to insert Coins : Keyboard Key [5]  
 Please make sure you don’t choose this key for anything else in the game’s keyboard configuration..
+
+<br/><br/>
+
+## House of The Dead : Overkill
+This game can be played in Typing of the dead : Overkill  
+Use demulshooter only to be able to add Credits with the keyboard key [5]  
+To be able tu play with credit, you first have to finish the campaign and unlock Director's Cut mode
