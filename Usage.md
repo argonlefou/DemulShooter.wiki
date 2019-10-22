@@ -134,7 +134,7 @@ DemulShooter is a command line based executable :
 `-noguns` --> Hide guns display in hod3pc during gameplay (just like real arcade machine)
 `-nocrosshair` --> Hide in-game crosshair (for the game “Reload” only)  
 `-ddinumber` --> Dolphin's DirectInput number for P2 device (optional, default = 2)  
-`-parrotloader` --> Temporary option to enable full hack of parrotloader for frontend integration (see [RingWide wiki page](./RingWide))  
+`~~-parrotloader` --> Temporary option to enable full hack of parrotloader for frontend integration (see [RingWide wiki page](./RingWide))~~ (deprecated)    
 `-v` --> Verbose ON (debug information written to a text file)  
 
 ### Exemple :  
