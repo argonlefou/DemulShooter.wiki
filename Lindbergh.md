@@ -4,7 +4,7 @@ Last version of TeknoParrot tested : 1.0.0.287
 
 1. Get TeknoParrot loader, run TeknoParrotUi.exe and add games to library
 
-2. For each game, go to **GAME SETTINGS*** and uncheck `General - UseMouseForGun`.
+2. For each game, go to **GAME SETTINGS** and uncheck `General - UseMouseForGun`.
 
 3. For HOTD4 you also will have to check `General - OffScreenReloadHack`
 
