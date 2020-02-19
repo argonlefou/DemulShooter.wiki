@@ -8,7 +8,7 @@ Last version of TeknoParrot tested : 1.0.0.287
 
 3. For HOTD4 you also will have to check `General - OffScreenReloadHack`
 
-4. For each game, go to **CONTROLLER SETUP** and can set Keyboard keys for Start/Service/Test,Coin or other buttons as you want
+4. For each game, go to **CONTROLLER SETUP** and can set Keyboard keys for Start/Service/Test/Coin or other extra buttons as you want
 
 3. Run DemulShooter for this system, for example:  
 `DemulShooter.exe -target=lindbergh -rom=hotd4`
