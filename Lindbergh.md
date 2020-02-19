@@ -1,13 +1,4 @@
-This guide is written for **TeknoParrot 1.0.0.226**  
-Older version won't work anymore with DemulShooter  
-More recent builds may broke compatibility at anytime
-
-**Compatibility assured with:**   
-TeknoParrotUI - 1.0.0.226  
-OpenParrotWin32 - 1.0.0.93  
-OpenParrotx64 - 1.0.0.93  
-OpenSegaAPI - 1.0.0.118    
-TeknoParrot - 1.0.0.17  
+Last version of TeknoParrot tested : 1.0.0.287
 
 ### Usage :
 
@@ -38,6 +29,12 @@ Enjoy !
     <td align="center"><b>RIGHT CLICK</b></td>
   </tr>  
   <tr>
+    <td>2spicy</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">/</td>
+  </tr>  
+  <tr>
     <td>hotd4</td>
     <td align="center">Trigger</td>
     <td align="center">Grenade</td>
@@ -49,7 +46,15 @@ Enjoy !
     <td align="center">Grenade</td>
     <td align="center">/</td>
   </tr>  
+  <tr>
+    <td>rambo</td>
+    <td align="center">Trigger</td>
+    <td align="center">Rage</td>
+    <td align="center">Reload</td>
+  </tr>  
 </table>
 
 ### Misc. Notes :
 * If you check "use mouse for gun games" in teknoparrot, START, SERVICE and TEST buttons will be forced to your mouse clicks and whatever controls you choosed in the game's menu will not be used
+
+* Autofire will not work for 2Spicy bevause of Demulshooter, and you won't be able to shoot if you choose to play with the character handling the automatic gun (all others are OK)
