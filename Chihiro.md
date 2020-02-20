@@ -1,16 +1,19 @@
 For now only Virtua Cop 3 can be played on Cxbx-Reloaded (even with a few sound/graphics/hangs bugs)
 
-The latest supported build of the emulator is Cxbx-Reloaded 9c483f6 (Feb 26 2019) 
+Last tested with Cxbx-Reloaded build 51d5759a (Feb  8 2020)
 
 ### Usage :
 
 1. Open Cxbx-Reloaded and go to Settings -> Config Xbox ControllerMapping and set both Xbox Port 0 to DirectInput Port 0
 
-2. Go to Settings -> Config DirectInput Controller and set Dpad Up, Dpad Down, Start and Back buttons to your keyboard. These key will be used to navigate / select in TEST mode
 
-3. Restart Cxbx-Reloaded, load  and start vc3_t.xbe file to change TEST mode settings.
+1. Go to Settings -> Config Input and add a controller for Port1  
 
-4. Restart Cxbx-Reloaded and go to Settings -> Config Xbox ControllerMapping and set both Xbox Port 0 and 1 to "Not Connected". From now on, you can directly start at step 5 next time.
+2. Configure this contoller Dpad Up, Dpad Down, Start and Back buttons. These key will be used to navigate / select in TEST mode
+
+3. Load and start vc3_t.xbe file to change TEST mode settings.
+
+4. Restart Cxbx-Reloaded and go to Settings -> Config Input and set both Xbox Port 0 and 1 to "None". From now on, you can directly start at step 5 next time.
 
 5. Run Demulshooter for this game :  
 `DemulShooter.exe -target=chihiro -rom=vcop3`
