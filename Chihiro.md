@@ -4,16 +4,13 @@ Last tested with Cxbx-Reloaded build 51d5759a (Feb  8 2020)
 
 ### Usage :
 
-1. Open Cxbx-Reloaded and go to Settings -> Config Xbox ControllerMapping and set both Xbox Port 0 to DirectInput Port 0
-
-
-1. Go to Settings -> Config Input and add a controller for Port1  
+1. Open Cxbx-Reloaded and go to Settings -> Config Input and add a controller
 
 2. Configure this contoller Dpad Up, Dpad Down, Start and Back buttons. These key will be used to navigate / select in TEST mode
 
-3. Load and start vc3_t.xbe file to change TEST mode settings.
+3. Load and start vc3_t.xbe file to change TEST mode settings as you wish.
 
-4. Restart Cxbx-Reloaded and go to Settings -> Config Input and set both Xbox Port 0 and 1 to "None". From now on, you can directly start at step 5 next time.
+4. Restart Cxbx-Reloaded and go to Settings -> Config Input and set all controllers "None". From now on, you can directly start at step 5 next time.
 
 5. Run Demulshooter for this game :  
 `DemulShooter.exe -target=chihiro -rom=vcop3`
