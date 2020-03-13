@@ -19,10 +19,10 @@ Last tested with Cxbx-Reloaded build 51d5759a (Feb  8 2020)
 6. Run Cxbx-Reloaded with the following command line (No need for calibration in game) :  
 `DCxbx.exe /load [_path_to_vc3.xbe_]`
      
-
+  
 **Do not open Cxbx.exe window alone,to load Vcop3 rom and run it : this won't work with DemulShooter !**  
 
-
+  
 ### Controls :
 
 <table>
