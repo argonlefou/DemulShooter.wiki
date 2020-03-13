@@ -1,4 +1,5 @@
-For now only Virtua Cop 3 can be played on Cxbx-Reloaded (even with a few sound/graphics/hangs bugs)
+For now only Virtua Cop 3 can be played on Cxbx-Reloaded (even with a few sound/graphics/hangs bugs)  
+Aiming is correct in windowed or fullscreen mode
 
 Last tested with Cxbx-Reloaded build 51d5759a (Feb  8 2020)
 
@@ -15,9 +16,10 @@ Last tested with Cxbx-Reloaded build 51d5759a (Feb  8 2020)
 5. Run Demulshooter for this game :  
 `DemulShooter.exe -target=chihiro -rom=vcop3`
 
-6. Run Cxbx-Reloaded and start vc3.xbe file (or use command line to run the emulator with the game directly)
-   No need for calibration
-
+6. Run Cxbx-Reloaded with the following command line (No need for calibration in game) :  
+`DCxbx.exe /load [_path_to_vc3.xbe_]`
+   
+**Do not open Cxbx.exe window alone,to load Vcop3 rom and run it : this won't work with DemulShooter !**
 
 ### Controls :
 
