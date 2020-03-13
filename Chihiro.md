@@ -17,11 +17,7 @@ Last tested with Cxbx-Reloaded build 51d5759a (Feb  8 2020)
 `DemulShooter.exe -target=chihiro -rom=vcop3`
 
 6. Run Cxbx-Reloaded with the following command line (No need for calibration in game) :  
-`DCxbx.exe /load [_path_to_vc3.xbe_]`
-     
-  
-**Do not open Cxbx.exe window alone,to load Vcop3 rom and run it : this won't work with DemulShooter !**  
-
+`Cxbx.exe /load [_path_to_vc3.xbe_]`
   
 ### Controls :
 
@@ -44,7 +40,8 @@ Last tested with Cxbx-Reloaded build 51d5759a (Feb  8 2020)
 </table>
 
 ### Misc. Notes :
-
+  
+* **Do not open Cxbx.exe window alone,to load Vcop3 rom and run it : this won't work with DemulShooter !**  
 * P1 and P2 START buttons are mapped to Keyboard [1] and [2] (just like MAME, etc....) and can be simulated with AHK scripts from any other Aimtrak/Joystick button
 * For now only Windowed mode is supported. On fullscreen mode aim will be completely off
 * You can use some Autohotkey script or DxWnd to capture the mouse on the window so that right and middle click don't act on the desktop
