@@ -41,8 +41,7 @@ Last tested with Cxbx-Reloaded build 51d5759a (Feb  8 2020)
 
 ### Misc. Notes :
   
-* **Do not open Cxbx.exe window alone,to load Vcop3 rom and run it : this won't work with DemulShooter !**  
+* **Do not open Cxbx.exe window alone, to load and run the rom from within : this won't work with DemulShooter !**  
 * P1 and P2 START buttons are mapped to Keyboard [1] and [2] (just like MAME, etc....) and can be simulated with AHK scripts from any other Aimtrak/Joystick button
-* For now only Windowed mode is supported. On fullscreen mode aim will be completely off
-* You can use some Autohotkey script or DxWnd to capture the mouse on the window so that right and middle click don't act on the desktop
+* The game may crash on some computers at the end of the second level.
 
