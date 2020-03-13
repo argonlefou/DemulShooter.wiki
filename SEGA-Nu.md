@@ -1,0 +1,39 @@
+Last version of TeknoParrot tested : 1.0.0.287
+
+### Usage :
+
+1. Get TeknoParrot loader, run TeknoParrotUi.exe and add games to library
+
+2. For each game, go to **GAME SETTINGS** and uncheck `General - UseMouseForGun`.
+
+3. For each game, go to **CONTROLLER SETUP** and can set Keyboard keys for Start/Service/Test/Coin or other extra buttons as you want
+
+3. Run DemulShooterX64 for this system, for example:  
+`DemulShooterX64.exe -target=seganu -rom=lma`
+
+4. Run the game via `TeknoParrotUi.exe`, or directly with a command line.
+
+Enjoy !
+
+### Controls :
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Lindbergh Controls</b>
+  </tr>  
+  <tr>
+    <td align="center"><b>ROM</b></td>
+    <td align="center"><b>LEFT CLIK</b></td>
+    <td align="center"><b>MIDDLE CLICK</b></td>
+    <td align="center"><b>RIGHT CLICK</b></td>
+  </tr>  
+  <tr>
+    <td>lma</td>
+    <td align="center">Trigger</td>
+    <td align="center">Strobulb</td>
+    <td align="center">/</td>
+  </tr> 
+</table>
+
+### Misc. Notes :
+* You _**MUST**_ use DemulShooterX64.exe for this system  
+* If you check "use mouse for gun games" in teknoparrot, START, SERVICE and TEST buttons will be forced to your mouse clicks and whatever controls you choosed in the game's menu will not be used
