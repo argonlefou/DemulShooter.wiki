@@ -48,12 +48,12 @@ According to the VirtualBox image you got, you may have some pre-made scripts on
 
 ### Misc. Notes:
 * Default keyboard keys are :  
-`[1]` START 1
-`[2]` START 2
-`[5]` TEST
-`[6]` SELECT
-`[9]` VOLUME UP (Move up in TEST menu)
-`[0]` VOLUME DOWN (Move down in TEST menu)
+`[1]` START 1  
+`[2]` START 2  
+`[5]` TEST  
+`[6]` SELECT  
+`[9]` VOLUME UP (Move up in TEST menu)  
+`[0]` VOLUME DOWN (Move down in TEST menu)  
 
 * All actions must be done in the VM, not with the DemulShooter on your hosting system
 * Please use google for any help regarding VirtualBox configuration and USB bridging
@@ -98,12 +98,12 @@ Enter the `TEST` menu, go to `SYSTEM TESTS MENU` > `GUN TEST & CALIBRATE` and fo
 ### Misc.Notes:  
 
 * Default keyboard keys are :  
-`[1]` START 1
-`[2]` START 2
-`[5]` TEST
-`[6]` SELECT
-`[9]` VOLUME UP (Move up in TEST menu)
-`[0]` VOLUME DOWN (Move down in TEST menu)  
+`[1]` START 1  
+`[2]` START 2  
+`[5]` TEST  
+`[6]` SELECT  
+`[9]` VOLUME UP (Move up in TEST menu)  
+`[0]` VOLUME DOWN (Move down in TEST menu)    
 
 * The exe name is important, it **HAS TO BE** `aliens dehasped.exe` for DemulShooter to be able to find the process and hook it.
 
