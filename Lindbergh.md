@@ -43,7 +43,7 @@ Enjoy !
   <tr>
     <td>lgj</td>
     <td align="center">Trigger</td>
-    <td align="center">Grenade</td>
+    <td align="center">Trigger</td>
     <td align="center">/</td>
   </tr>  
   <tr>
