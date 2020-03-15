@@ -91,7 +91,7 @@ Enter the `TEST` menu, go to `SYSTEM TESTS MENU` > `GUN TEST & CALIBRATE` and fo
      <td><b>Action</b></td>
     <td align="center">Shoot</td>
     <td align="center">Grenade</td>
-    <td align="center">/</td>
+    <td align="center">FlameThrower</td>
   </tr>  
 </table>
 
@@ -134,7 +134,7 @@ or
      <td><b>Action</b></td>
     <td align="center">Trigger</td>
     <td align="center">Change Weapon</td>
-    <td align="center">FlameThrower</td>
+    <td align="center"></td>
   </tr>  
 </table>
 <br/><br/>
