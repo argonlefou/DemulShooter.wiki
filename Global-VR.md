@@ -111,7 +111,7 @@ Enter the `TEST` menu, go to `SYSTEM TESTS MENU` > `GUN TEST & CALIBRATE` and fo
 
 ## Fright Fear Land
 This is the same game than Taito Type X → Haunted Museum 2  
-[See that game's wiki page](./TTX#haunted-museum-2) for detailed informations.
+[See that game's wiki page](./Taito-Type-X#haunted-museum-2) for detailed informations.
 
 DemulShooter commands for this game :  
 `DemulShooter.exe -target=globalvr -rom=fearland`  
@@ -134,7 +134,7 @@ or
      <td><b>Action</b></td>
     <td align="center">Trigger</td>
     <td align="center">Change Weapon</td>
-    <td align="center"></td>
+    <td align="center">/</td>
   </tr>  
 </table>
 <br/><br/>
