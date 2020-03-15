@@ -22,7 +22,7 @@ What I can confirm though, is that the dongle emulation won’t work with 64bits
 5. Run `abhrelease.exe` to start the game
 
 6. The first time you play the game, you need to run a gun calibration for each player.
-Enter the `TEST` menu, go to `SYSTEM TESTS MENU` > `GUN TEST & CALIBRATE` and follow the procedure (Make sure that `LEFT` and `UP` values are set to `0` and `RIGHT` and `DOWN` to `65535`
+Enter the `TEST` menu, go to `SYSTEM TESTS MENU` > `GUN TEST & CALIBRATE` and follow the procedure (Make sure that `LEFT` and `UP` values are set to `0`, and `RIGHT` and `DOWN` to `65535`
 
 According to the VirtualBox image you got, you may have some pre-made scripts on the desktop to run the game directly
 
@@ -66,7 +66,7 @@ This release (`aliens dehasped.exe`) can be run directly without the need of a V
 3. Run `aliens dehasped.exe` to start the game
 
 4. The first time you play the game, you need to run a gun calibration for each player.
-Enter the `TEST` menu, go to `SYSTEM TESTS MENU` > `GUN TEST & CALIBRATE` and follow the procedure (Make sure that `LEFT` and `UP` values are set to `0` and `RIGHT` and `DOWN` to `65535`
+Enter the `TEST` menu, go to `SYSTEM TESTS MENU` > `GUN TEST & CALIBRATE` and follow the procedure (Make sure that `LEFT` and `UP` values are set to `0`, and `RIGHT` and `DOWN` to `65535`
 
 ### Controls:
 
