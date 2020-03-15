@@ -55,6 +55,7 @@ Enjoy !
 </table>
 
 ### Misc. Notes :
+* Make sure to use the Rev-C version of HOD4. Older (first dump) not supported anymore.  
 * If you check "use mouse for gun games" in teknoparrot, START, SERVICE and TEST buttons will be forced to your mouse clicks and whatever controls you choosed in the game's menu will not be used
 
 * Autofire will not work for 2Spicy bevause of Demulshooter, and you won't be able to shoot if you choose to play with the character handling the automatic gun (all others are OK)
