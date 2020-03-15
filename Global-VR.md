@@ -62,6 +62,10 @@ This release (`aliens dehasped.exe`) can be run directly without the need of a V
 
 3. Run `aliens dehasped.exe` to start the game
 
+4. The first time you play the game, you need to run a gun calibration for each player.
+Enter the `TEST` menu, go to `SYSTEM TESTS MENU` > `GUN TEST & CALIBRATE` and follow the procedure.
+Make sure that both axis min. values are `00000` and max. values are `65535`
+
 ### Controls:
 
 <table>
