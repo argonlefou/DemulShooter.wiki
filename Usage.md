@@ -1,23 +1,21 @@
 ## Warning !
-DemulShooter must be run as an Administrator (or you can disable UAC in Windows)
+### DemulShooter must be run as an Administrator (or you can disable UAC in Windows)
 
 ## Command line usage
-DemulShooter is a command line based executable :  
+DemulShooter.exe is a command line based executable :  
 `DemulShooter.exe -target=[target] -rom=[rom] [options]`
 
 ### Supported [target] :
 | -target=        | Software           | 
 | -------------   |-------------       |
-| `chihiro`       | Cxbx-Reloaded  00110eaf (30 Oct 2018)    |
+| `chihiro`       | Cxbx-Reloaded      |
 | `demul057`      | Demul 0.57         |
 | `demul058`      | Demul 0.582        |
 | `demul07a`      | Demul 0.7a 180428  |
-| `dolphin4`      | Dolphin x86 v4.0.2 |
 | `dolphin5`      | Dolphin x64 v5.0   |
 | `globalvr`      | Global VR Games    |
 | `lindbergh`     | TeknoParrot Loader |
-| `model2`        | Model2 Emulator v1.1a (EMULATOR.EXE) |
-| `model2m`       | Model2 Emulator v1.1a (emulator_multicpu.exe) |
+| `model2`        | Model2 Emulator v1.1a |
 | `ringwide`      | TeknoParrot Loader |
 | `ttx`           | Taito Type X Games |
 | `windows`       | Windows Games      |
@@ -62,7 +60,6 @@ DemulShooter is a command line based executable :
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
-| `alienshasp`    |Aliens Extermination (Original dump, x86 only and dongle emulation) |
 | `aliens`        |Aliens Extermination (2nd dump, x86 and x64, dongle check removed) |
 | `fearland`      |Fright Fear Land                         |
     
@@ -73,6 +70,7 @@ DemulShooter is a command line based executable :
 | `2spicy`         | Too Spicy|              |
 | `hotd4`         | House of the dead 4|              |
 | `lgj`         | Let's Go Jungle|              |
+| `lgjsp`         | Let's Go Jungle|              |
 | `rambo`         | Rambo|              |
     
 #### For Model2:
@@ -114,14 +112,11 @@ DemulShooter is a command line based executable :
 | -rom=           | Game                                            | 
 | -------------   |-------------                                    |
 | `artdead`       | Art Is Dead                                     |
+| `friction`      | Friction                                        |
 | `hfa`           | Heavy Fire Afghanistan                          |
 | `hfa2p`         | Heavy Fire Afghanistan (Dual Player)            |
-| `hfa_s`         | Heavy Fire Afghanistan [STEAM]                  |
-| `hfa2p_s`       | Heavy Fire Afghanistan (Dual Player) [STEAM]    |
 | `hfss`          | Heavy Fire Shattered Spear                      |
 | `hfss2p`        | Heavy Fire Shattered Spear (Dual Player)        |
-| `hfss_s`        | Heavy Fire Shattered Spear [STEAM]              |
-| `hfss2p_s`      | Heavy Fire Shattered Spear (Dual Player) [STEAM]|
 | `hod2pc`        | House of The Dead II                            |
 | `hod3pc`        | House of The Dead III                           |
 | `hodo`          | House of The Dead : Overkill                    |
@@ -134,9 +129,8 @@ DemulShooter is a command line based executable :
 `-widescreen` --> Demul widescreen hack, works for some games.  
 `-noautoreload` --> Disable ingame auto-reload when last bullet is fired in hod3pc  
 `-noguns` --> Hide guns display in hod3pc during gameplay (just like real arcade machine)
-`-nocrosshair` --> Hide in-game crosshair (for the game “Reload” only)  
+`-nocrosshair` --> Hide in-game crosshair (for “Reload” on windows and "Rambo" on Lindbergh)  
 `-ddinumber` --> Dolphin's DirectInput number for P2 device (optional, default = 2)  
-~~`-parrotloader`~~ --> ~~Temporary option to enable full hack of parrotloader for frontend integration (see [RingWide wiki page](./RingWide))~~ (deprecated)    
 `-v` --> Verbose ON (debug information written to a text file)  
 
 ### Exemple :  
