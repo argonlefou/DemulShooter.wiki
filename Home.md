@@ -1,4 +1,8 @@
-# DemulShooter 8.7.0
+### Warning ! Wiki update in progress 
+
+
+
+# DemulShooter 10.0.0
 
 DemulShooter is a software interfering with (mostly) emulators to allow users to play railshooter games with up to 4 lightguns or XInput-based devices.  
 Except for some emulators (MAME, supermodel), most of them do not support RawInput protocol and thus dual player mode with mouse-alike devices.  
