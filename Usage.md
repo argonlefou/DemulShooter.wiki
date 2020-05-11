@@ -1,7 +1,7 @@
 ## Warning !
 ### DemulShooter must be run as an Administrator (or you can disable UAC in Windows)
 
-## Command line usage
+## DemulShooter.exe Command line usage
 DemulShooter.exe is a command line based executable :  
 `DemulShooter.exe -target=[target] -rom=[rom] [options]`
 
@@ -141,3 +141,39 @@ DemulShooter will shut itself down as soon as the target process is closed.
 
 ### Display Help :  
 `DemulShooter.exe -h`
+  
+  
+
+## DemulShooterX64.exe Command line usage
+DemulShooterX64.exe is a command line based executable :  
+`DemulShooterX64.exe -target=[target] -rom=[rom] [options]`  
+
+### Supported [target] :
+| -target=        | Software           | 
+| -------------   |-------------       |
+| `seganu`        | Sega Nu (Teknoparrot)      |
+
+
+### Supported [rom] :
+
+#### For Seha Nu:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `lma`         | Luigi Mansion Arcade                           |
+
+    
+### Supported [options] :
+
+`-v` --> Verbose ON (debug information written to a text file)  
+
+### Exemple :  
+`DemulShooterX64.exe -target=seganu -rom=lma -v`
+
+Once executed, a notification icon will be shown in the systray.  
+DemulShooterX64 will shut itself down as soon as the target process is closed.
+
+### Display Help :  
+`DemulShooterX64.exe -h`
+  
+  
