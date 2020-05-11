@@ -52,7 +52,6 @@ To solve this, use the DemulShooter’s GUI to install the `dinput8.dll` that wi
 This will also install the needed `xinput1_3.dll` in the game’s folder in order to be able to simulate a Gamepad for Player2.  
 
 For all the reasons above, there are 2 commands available to run the game with DemulShooter : one for single player and another one for 2 players mode.  
-As there are 2 releases of this game available so far (SKIDROW and Steam), this makes a total of 4 different commands in DemulShooter just for this game.  
 
 Obviously, DemulShooter will not work for this game with any Xinput device (TouchMote, etc…..)
 
@@ -67,11 +66,9 @@ Obviously, DemulShooter will not work for this game with any Xinput device (Touc
 4. Run DemulShooter **FIRST** ! This is very important as a file has to be modified for 1P/2P before the game starts  
    * For a single player mode :   
    `DemulShooter.exe -target=windows -rom=hfa`  
-   `DemulShooter.exe -target=windows -rom=hfa_s`
 
    * For dual player mode :  
    `DemulShooter.exe -target=windows -rom=hfa2p`  
-   `DemulShooter.exe -target=windows -rom=hfa2p_s`
 
 5. Then run the game
 
@@ -105,7 +102,6 @@ To solve this, use the DemulShooter’s GUI to install the `dinput8.dll` that wi
 This will also install the needed `xinput1_3.dll` in the game’s folder in order to be able to simulate a Gamepad for Player2.
 
 For all the reasons above, there are 2 commands available to run the game with DemulShooter : one for single player and another one for 2 players mode.  
-As there are 2 releases of this game available so far (SKIDROW and Steam), this makes a total of 4 different commands in DemulShooter just for this game.  
 
 Obviously, DemulShooter will not work for this game with any Xinput device (TouchMote, etc…..)
 
@@ -120,11 +116,9 @@ Obviously, DemulShooter will not work for this game with any Xinput device (Touc
 4. DemulShooter **FIRST** ! This is very important as a file has to be modified for 1P/2P before the game starts
    * For a single player mode :  
    `DemulShooter.exe -target=windows -rom=hfss`  
-   `DemulShooter.exe -target=windows -rom=hfss_s`  
 
    * For dual player mode :  
-   `DemulShooter.exe -target=windows -rom=hfss2p`  
-   `DemulShooter.exe -target=windows -rom=hfss2p_s`  
+   `DemulShooter.exe -target=windows -rom=hfss2p`   
 
 5. Then run the game
 
@@ -190,13 +184,7 @@ DemulShooter support for this game is just to make it playable solo/multi with A
 ## House of The Dead II
 ### Usage :
 
-1. Install the game, and run the config application (`Config.exe`) and set both players controls to Keyboard. Keys seem to be hardcoded :  
-P1 Start = ENTER  
-P1 Trigger = R.SHIFT  
-P1 Reload = R.CTRL  
-P2 Start = TAB  
-P2 Trigger = L.SHIFT  
-P2 Reload = L.CTRL
+1. Install the game, and run the config application (`Config.exe`) and set both players controls to Keyboard. Keys are hardcoded and change with every different dump of the game 
 
 2. Run the game
 
