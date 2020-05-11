@@ -1,13 +1,15 @@
-Executing `Ds_Diag.exe` will display a window in which you can choose a RawInput device in the drop-down list.  
+Executing `Ds_Diag.exe` will display a window in which you can choose a device in the drop-down list.   
+If the device is HID device (Jotstick, etc....) it may have differents available axis so you will have to try different ones to find the desired X and Y axis. 
 You’ll then see a crosshair and pushed buttons when you use this device, as well as detailed information.  
 Use this utility to :
-* Find your wanted devices in the list.
+* Find your wanted devices in the list.  
+* Find desired buttons/axis for your device.  
 * Make sure your devices are working as wanted with DemulShooter
 <br/>
 <br/>
 
 
-Executing `DemulShooter.exe` without any command line argument (or double clicking it in the explorer) will display a very simple GUI. You can access a few pages with the dropdown list :
+Executing `DemulShooter_GUI.exe` will display a very simple GUI. You can access a few pages with the dropdown list :
     
 * P1 Config / P2 Config / P3 Config / P4 Config :  
 To choose devices to use for each player.
