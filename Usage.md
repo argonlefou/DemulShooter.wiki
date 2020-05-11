@@ -140,10 +140,10 @@ Once executed, a notification icon will be shown in the systray.
 DemulShooter will shut itself down as soon as the target process is closed.
 
 ### Display Help :  
-`DemulShooter.exe -h`
+`DemulShooter.exe -h`  
   
   
-
+  
 ## DemulShooterX64.exe Command line usage
 DemulShooterX64.exe is a command line based executable :  
 `DemulShooterX64.exe -target=[target] -rom=[rom] [options]`  
