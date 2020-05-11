@@ -1,0 +1,36 @@
+If you checked the option to use outputs from games (See the [Configuration wiki page](./Configuration) for details), DemulShooter will retrieve and send out the game outputs status in order to command various lamp, motors, recoils etc....  
+
+To do so, DemulShooter will behave just like MAME so that you can use the well known [Mame Hooker](http://dragonking.arcadecontrols.com/static.php?page=aboutmamehooker) software to use outputs.  
+
+N.B: This wiki will not cover how to use Mame Hooker (Tutorials are already available [Here](http://dragonking.arcadecontrols.com/static.php?page=mhtutorials))
+<br><br>
+## Enabling Outputs  
+Run DemulShooter_GUI.exe to be able to enable Outputs.  
+You will be able (for supported games) to get 2 types of outputs :
+* original/genuine outputs status, just as the game was designed to.  
+* custom outputs status computed by DemulShooter.
+<br><br>
+## Custom Outputs
+Some games were designed to send force feedback to a recoil mechanism, others to rumble motors in the gun, and some without any gun feedback at all.  
+Recoil feedback is enabled/disabled with every bullet fired and can be used with a recoil mechanism.  
+Rumble feedback stays enabled once the trigger is pressed and is made to be used with a continuous rumble motor.  
+<br/>
+That's why I decided to - when it's possible - to compute a custom "Recoil" output that should work the same with every game, whatever it was designed for.  
+You'll also be able to get remaining ammo, life, etc...and, at last, a "Dammaged" output when the player gets hit. 
+<br><br> 
+## Tweaking outputs  
+You can tweak 2 specific custom outputs in DemulShooter_GUI.exe :  
+  * The duration of the "Recoil" pulse according to your gun feedback hardware and how strong you want your recoil.  
+  * The duration of the "Dammaged" output (example : how long you want to light a lamp or rumble a motor when you get hit)
+<br><br>
+## Monitoring Outputs  
+Just make sure Mame Hooker is running **BEFORE** DemulShooter, and display Mame Hooker debug window.  
+Then run DemulShooter with the game and outputs will be displayed simply and directly in Mame Hooker window as soon as the game is hooked. 
+<br/>
+You'll see in Mame Hooker, for each available output for the running game, an ID and a Name.
+All IDs below 1000 will be original/genuine outputs.  
+All IDs higher than 1000 will be custom generated outputs.
+<br><br>
+## Outputs compatibility  
+This will be updated soon to display supported games and their outputs
+
