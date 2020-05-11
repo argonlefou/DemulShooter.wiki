@@ -8,7 +8,6 @@
 * [Demul](./Demul)
 * [Dolphin](./Dolphin)
 * [Global VR](./Global-VR)
-  * [Aliens: Extermination (protected release)](./Global-VR#aliens--extermination-dongle-protected-release)
   * [Aliens: Extermination (dehasped release)](./Global-VR#aliens--extermination-dehasped-release)
   * [Fright Fear Land](./Global-VR#fright-fear-land)
 * [Lindbergh](./Lindbergh)
