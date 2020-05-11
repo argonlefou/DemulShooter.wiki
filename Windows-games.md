@@ -14,7 +14,7 @@
 `DemulShooter.exe -target=windows -rom=artdead`
 
 2. Run the game, select 2P mode and set both player to "LightGun".  
-LightGun separation is effective only "in-stage", both player can control the cursors in menu screens with or without DemulShooter enabled.
+LightGun separation is effective only "in-stage", both player can control the cursors in menu screens with or without DemulShooter enabled, but you'll need a plugged mouse-alike device to do so.
 
 ### Controls :
 
