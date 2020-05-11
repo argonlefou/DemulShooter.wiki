@@ -1,3 +1,8 @@
+**Important Note :**  
+You may encounter different version of these games, some as standalone, and some with Jconfig.  
+All these different releases are working with DemulShooter, but you have to make sure that `GUNENABLE` is set to `0` in the game's INI file.
+
+
 ## Elevator Action Death Parade
 This game is meant to run on a dual screen setup, with both of them set as 1280x720 portrait mode.
 
