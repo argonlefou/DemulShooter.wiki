@@ -7,7 +7,6 @@ Use this utility to :
 * Find desired buttons/axis for your device.  
 * Make sure your devices are working as wanted with DemulShooter
 <br/>
-<br/>
 
 
 ## DemulShooter_GUI.exe  
