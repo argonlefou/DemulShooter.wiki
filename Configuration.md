@@ -1,4 +1,5 @@
-Executing `DsDiag.exe` will display a window in which you can choose a device in the drop-down list.   
+## DsDiag.exe  
+This software will display a window in which you can choose a device in the drop-down list.   
 If the device is HID device (Jotstick, etc....) it may have differents available axis so you will have to try different ones to find the desired X and Y axis. 
 You’ll then see a crosshair and pushed buttons when you use this device, as well as detailed information.  
 Use this utility to :
@@ -9,7 +10,8 @@ Use this utility to :
 <br/>
 
 
-Executing `DemulShooter_GUI.exe` will display a very simple GUI. You can access a few pages with the dropdown list :
+## DemulShooter_GUI.exe  
+This software will display a very simple GUI. You can access a few pages with the dropdown list :
     
 * P1 Config / P2 Config / P3 Config / P4 Config :  
 To choose devices to use for each player.
