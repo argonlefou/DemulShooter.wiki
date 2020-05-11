@@ -9,5 +9,5 @@ In the package are several files :
 * DsCore.dll : Shared library, need to be in the directory for all other programs to work.
 
 
-## Please make sure you run it as an **Administrator**, or that you have disabled **UAC** in windows
+## Please make sure you run them as an **Administrator**, or that you have disabled **UAC** in windows
 
