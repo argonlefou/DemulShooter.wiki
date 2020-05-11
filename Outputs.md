@@ -318,6 +318,89 @@ This will be updated soon to display supported games and their outputs
 <br>
 <table>
   <tr>
+     <td colspan="6" align="center"><b>TTX Games</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>        
+    <td colspan="4" align="center"><b>Custom Outputs</b></td>
+  </tr>
+  <tr>   
+    <td><b>-rom</b></td>
+    <td><b>Genuine Outputs</b></td>    
+    <td>Recoil</td>
+    <td>Dammage</td>
+    <td>Life</td>
+    <td>Ammo</td>
+  </tr>
+  <tr>
+    <td align="center">eadp</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">gattack4</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">gsoz</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">hmuseum</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">hmuseum2</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">hod3pc</td>
+    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr>  
+  <tr>
+    <td align="center">mgungun2</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>   
+  <tr>
+    <td align="center">sha</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>     
+</table>
+<br>
+<table>
+  <tr>
      <td colspan="6" align="center"><b>Windows Games</b></td>
   </tr>
   <tr>
