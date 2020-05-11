@@ -4,6 +4,7 @@
 * [Usage](./Usage)  
   * [DemulShooter.exe](./Usage##demulshooter.exe-command-line-usage)  
   * [DemulShooterX64.exe](./Usage##demulshooterx64.exe-command-line-usage)  
+* [Outputs](./Outputs)
 * [Chihiro](./Chihiro)
 * [Demul](./Demul)
 * [Dolphin](./Dolphin)
