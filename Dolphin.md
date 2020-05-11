@@ -1,4 +1,4 @@
-DemulShooter is compatible with  the latest stable version [Dolphin 5.0](https://dl-mirror.dolphin-emu.org/5.0/dolphin-x64-5.0.exe) 
+DemulShooter is compatible with  the latest stable version [Dolphin 5.0](https://dl-mirror.dolphin-emu.org/5.0/dolphin-x64-5.0.exe)  
 All games are supported, there is no game-specific command option.
 
 DemulShooter generates the following keys for Player1 device :  
