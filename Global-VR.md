@@ -41,9 +41,9 @@ Enter the `TEST` menu, go to `SYSTEM TESTS MENU` > `GUN TEST & CALIBRATE` and fo
 `[5]` TEST  
 `[6]` SELECT  
 `[9]` VOLUME UP (Move up in TEST menu)  
-`[0]` VOLUME DOWN (Move down in TEST menu) 
-`[SHIFT]` COIN
-`[CTRL]` COIN
+`[0]` VOLUME DOWN (Move down in TEST menu)   
+`[SHIFT]` COIN  
+`[CTRL]` COIN  
 
 * The exe name is important, it **HAS TO BE** `aliens dehasped.exe` for DemulShooter to be able to find the process and hook it.
 
