@@ -1,4 +1,4 @@
-DemulShooter is compatible with  the latest stable version of Dolphin x86 4.0 : http://dl-mirror.dolphin-emu.org/4.0.2/dolphin-x86-4.0.2.exe  
+DemulShooter is compatible with  the latest stable version [Dolphin 5.0](https://dl-mirror.dolphin-emu.org/5.0/dolphin-x64-5.0.exe)  
 and with the latest stable version of Dolphin 5.0 : https://dl-mirror.dolphin-emu.org/5.0/dolphin-x64-5.0.exe  
 All games are supported, there is no game-specific command option.
 
