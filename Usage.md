@@ -1,7 +1,8 @@
 ## Warning !
 ### DemulShooter must be run as an Administrator (or you can disable UAC in Windows)
+<br>  
 
-## DemulShooter.exe Command line usage
+## DemulShooter.exe Command line usage  
 DemulShooter.exe is a command line based executable :  
 `DemulShooter.exe -target=[target] -rom=[rom] [options]`
 
@@ -141,9 +142,7 @@ DemulShooter will shut itself down as soon as the target process is closed.
 
 ### Display Help :  
 `DemulShooter.exe -h`  
-  
-  
-  
+<br><br><br>
 ## DemulShooterX64.exe Command line usage
 DemulShooterX64.exe is a command line based executable :  
 `DemulShooterX64.exe -target=[target] -rom=[rom] [options]`  
