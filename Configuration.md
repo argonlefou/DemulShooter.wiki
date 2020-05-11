@@ -1,4 +1,4 @@
-Executing `Ds_Diag.exe` will display a window in which you can choose a device in the drop-down list.   
+Executing `DsDiag.exe` will display a window in which you can choose a device in the drop-down list.   
 If the device is HID device (Jotstick, etc....) it may have differents available axis so you will have to try different ones to find the desired X and Y axis. 
 You’ll then see a crosshair and pushed buttons when you use this device, as well as detailed information.  
 Use this utility to :
@@ -13,9 +13,9 @@ Executing `DemulShooter_GUI.exe` will display a very simple GUI. You can access 
     
 * P1 Config / P2 Config / P3 Config / P4 Config :  
 To choose devices to use for each player.
-Only mice-like devices, supporting RawInput data will be listed (such as Aimtrak, ArcadeGuns, maybe Act Labs guns....) as well as XInput based gamepads (XBox controller, TouchMote driver for Wiimotes, etc...).  
-If a Gamepad is selected, you will be able to configure buttons used to simulate left/middle/right clicks in games as well as other parameters like "recoil" vibration on shoot (if your device support it).  
-If a RawInput device is selected, you will be able to configure keyboard keys to act as MiddleClick or RightClick. The main purpose is to allow One-Button-Aimtrak users (usually set to LeftClick/RightClick) to acces MiddleClick/RightClick functions.    
+Only devices supporting RawInput data will be listed (such as Aimtrak, ArcadeGuns, Act Labs guns, HID compatible devices....).  
+If a HID device is selected, you will be able to configure buttons used to simulate left/middle/right clicks in games as well as desired axis for X and Y.   
+If a Lightgun/mouse device is selected, you will be able to configure keyboard keys to act as MiddleClick or RightClick. The main purpose is to allow One-Button-Aimtrak users (usually set to LeftClick/RightClick) to acces MiddleClick/RightClick functions.    
      
 * Calibration :  
 Some Act Labs Gun users may have calibration issue with their gun not outputing correct raw input data.  
@@ -33,7 +33,6 @@ Click the install button and select m2emulator .exe folder to install the script
 * Silent Hill the Arcade:  
 To set keyboard keys used by the Taito Type X "Silent Hill The Arcade" game.  
 These keys need to be set for the game to be playable (with or without DemulShooter)  
-A 2nd button is here to install a transparent cursor image, so that crosshair becomes invisible.
     
 * Gundam : SoZ :  
 To activate "Pedal-Mode" hack and set keyboard keys for the Pedal.  
@@ -51,3 +50,7 @@ To set the game’s folder path (mandatory), install needed DLLs (mandatory)
 You will also have informations on your game’s release (to know the DemulShooter command line parameter to use)  
 And you will be able to enlarge or shrink the border-screen-zone in which you have to aim to Cover / QTE :
 the more you’ll put it on the right, the larger the zone will be.
+
+* Outputs
+To enable outputs (Lamp and recoil mostly).  
+Outputs are compatible with MameHooker and DemulShooter will simply behave like MAME.
