@@ -54,4 +54,4 @@ the more you’ll put it on the right, the larger the zone will be.
 * Outputs  
 To enable outputs (mostly lamps and recoil).  
 Outputs are compatible with MameHooker, and DemulShooter will simply behave like MAME.  
-See the [Outputs section](./Configuration) for more details. 
+See the [Outputs section](./Outputs) for more details. 
