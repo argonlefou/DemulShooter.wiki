@@ -1,11 +1,13 @@
-Zip package can be downloaded on [http://forum.arcadecontrols.com/index.php/topic,149714.0.html](http://forum.arcadecontrols.com/index.php/topic,149714.0.html) or on [GitHub](http://forum.arcadecontrols.com/index.php/topic,149714.0.html)  
+Zip package can be downloaded on [http://forum.arcadecontrols.com/index.php/topic,149714.0.html](http://forum.arcadecontrols.com/index.php/topic,149714.0.html) or on [GitHub](https://github.com/argonlefou/DemulShooter/releases)  
 Just unzip it in whatever directory you want.
 
-There are 2 ways to run the software :
+In the package are several files :
+* DemulShooter.exe : Use it as a command line application in background with appropriate parameters to hook the desired 32bits game.  
+* DemulShooterX64.exe : Use it as a command line application in background with appropriate parameters to hook the desired 64bits game.
+* DemulShooter_GUI.exe : Run it as a Window application to configure DemulShooter. See the [Configuration wiki page](./Configuration) for details. 
+* DsDiag.exe : Run it as a Window application to test your devices.
+* DsCore.dll : Shared library, need to be in the directory for all other programs to work.
 
-* By double-clicking the executable or running DemulShooter.exe without any parameters, this will display the configuration GUI. See the [Configuration wiki page](./Configuration) for details. Just save and close once done.    
 
-
-* By running the DemulShooter.exe with appropriate parameters to run it in the background according to the game you want to play. The program has to run in background with the game to work.
-    Please make sure you run it as an **Administrator**, or that you have disabled **UAC** in windows
+## Please make sure you run it as an **Administrator**, or that you have disabled **UAC** in windows
 
