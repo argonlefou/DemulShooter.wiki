@@ -51,7 +51,7 @@ You will also have informations on your game’s release (to know the DemulShoot
 And you will be able to enlarge or shrink the border-screen-zone in which you have to aim to Cover / QTE :
 the more you’ll put it on the right, the larger the zone will be.
 
-* Outputs
-To enable outputs (Lamp and recoil mostly).  
-Outputs are compatible with MameHooker and DemulShooter will simply behave like MAME.  
+* Outputs  
+To enable outputs (mostly lamps and recoil).  
+Outputs are compatible with MameHooker, and DemulShooter will simply behave like MAME.  
 See the [Outputs section](./Configuration) for more details. 
