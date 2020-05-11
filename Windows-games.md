@@ -39,6 +39,7 @@ LightGun separation is effective only "in-stage", both player can control the cu
 ### Misc. Notes :
 
 * You will **NEED** a keyboard as the game asks for player names before you can start a game.  
+* You will **NEED** a mouse to navigate and choose mini-game to play.  
 * Don't bother with LightGun Calibration "Options" menu, it won't work as the game is waiting for old ActLabs CRT guns.
 
 <br/><br/>
