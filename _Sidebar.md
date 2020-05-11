@@ -2,7 +2,7 @@
 * [Installation](./Installation)
 * [Configuration](./Configuration)
 * [Usage](./Usage)  
-  * [DemulShooter.exe](./Usage#DemulShooter.exe-Command-line-usage)  
+  * [DemulShooter.exe](./Usage#demulshooter.exe-command-line-usage)  
   * [DemulShooterX64.exe](./Usage#DemulShooterX64.exe-Command-line-usage)  
 * [Chihiro](./Chihiro)
 * [Demul](./Demul)
