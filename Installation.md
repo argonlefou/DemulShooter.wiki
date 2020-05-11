@@ -8,7 +8,6 @@ In the package are several files :
 * `DemulShooter_GUI.exe` : Run it as a Window application to configure DemulShooter. See the [Configuration wiki page](./Configuration) for details. 
 * `DsDiag.exe` : Run it as a Window application to test your devices.
 * `DsCore.dll` : Shared library, need to be in the directory for all other programs to work.
-
-
+<br><br>
 ## Please make sure you run them as an **Administrator**, or that you have disabled **UAC** in windows
 
