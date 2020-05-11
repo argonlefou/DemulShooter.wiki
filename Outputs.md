@@ -92,7 +92,7 @@ This will be updated soon to display supported games and their outputs
     <td align="center">:x:</td>
   </tr>  
 </table>  
-
+<br>
 <table>
   <tr>
      <td colspan="6" align="center"><b>Windows Games</b></td>
@@ -143,7 +143,7 @@ This will be updated soon to display supported games and their outputs
     <td align="center">:x:</td>
   </tr>  
   <tr>
-    <td align="center">hod2pc4</td>
+    <td align="center">hod2pc</td>
     <td align="center">:x:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
