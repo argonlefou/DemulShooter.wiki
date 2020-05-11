@@ -34,3 +34,63 @@ All IDs higher than 1000 will be custom generated outputs.
 ## Outputs compatibility  
 This will be updated soon to display supported games and their outputs
 
+<table>
+  <tr>
+    <td colspan="3" align="center"></td>
+    <td colspan="4" align="center"><b>Custom Outputs</b></td>
+  </tr>
+  <tr>
+    <td><b>-target</b></td>
+    <td><b>-rom</b></td>
+    <td><b>Genuine Outputs</b></td>
+    <td><b>Recoil</b></td>
+    <td><b>Dammage</b></td>
+    <td><b>Life</b></td>
+    <td><b>Ammo</b></td>
+  </tr>
+  <tr>
+    <td align="center">lindbergh</td>
+    <td align="center">2spicy</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center"></td>
+    <td align="center">hotd4</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center"></td>
+    <td align="center">lgj</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center"></td>
+    <td align="center">lgjsp</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center"></td>
+    <td align="center">rambo</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+</table>
