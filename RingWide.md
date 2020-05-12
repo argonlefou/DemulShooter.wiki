@@ -1,11 +1,10 @@
-This guide is written for TeknoParrot 1.20  
-Other version will work too but executable names, option windows and procedure to run game may be different.
 ### Usage :
 
 1. Get TeknoParrot loader, run TeknoParrotUi.exe
 
-2. You can uncheck “Use Mouse for gun games” and let joysticks with nothing under Emulator Settings  
-For each game you can set Keyboard keys for Start/Service/Test (though not everything will work natively…) ~~or let them empty and use DemulShooter’s harcoded keys by adding `-parrotloader` option~~(deprecated)
+2. For each game in your Library, uncheck `General - USeMouseForGun` option.  
+
+3. For each game in your Library, set Start/Service/Test/Coin keys as you want.
 
 3. Run DemulShooter for this system, for example:  
 `DemulShooter.exe -target=ringwide -rom=lgi`
@@ -15,8 +14,8 @@ For each game you can set Keyboard keys for Start/Service/Test (though not every
 5. For LGI, you will have to run calibration : make sure **MIN X** and **MIN Y** are set to **00h** and **MAX X** and **MAX Y** to **FFh**  
 For SDR, just follow the calibration procedure and shoot a the target  
 For SGG, just don’t use “windowed” mode (there is no **TEST** menu available)  
-Save settings and exit when you’re done  
-For THA, no cazlibration is needed (there is no **TEST** menu available)
+For THA, no calibration is needed (there is no **TEST** menu available)  
+Save settings and exit when you’re done.
 
 6. Re-run DemulShooter
 
