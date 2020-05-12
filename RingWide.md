@@ -11,7 +11,8 @@
 
 4. Run the game **TEST MODE** via `TeknoParrotUi.exe`, or directly with a command line.  
 
-5. For LGI, you will have to run calibration : make sure **MIN X** and **MIN Y** are set to **00h** and **MAX X** and **MAX Y** to **FFh**  
+5. Optionnal : follow below steps for the first time you're running a game.  
+For LGI, you will have to run calibration : make sure **MIN X** and **MIN Y** are set to **00h** and **MAX X** and **MAX Y** to **FFh**  
 For SDR, just follow the calibration procedure and shoot a the target  
 For SGG, just don’t use “windowed” mode (there is no **TEST** menu available)  
 For THA, no calibration is needed (there is no **TEST** menu available)  
