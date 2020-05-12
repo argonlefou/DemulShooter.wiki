@@ -10,12 +10,10 @@ Last version of TeknoParrot tested : 1.0.0.287
 
 4. For each game, go to **CONTROLLER SETUP** and can set Keyboard keys for Start/Service/Test/Coin or other extra buttons as you want
 
-3. Run DemulShooter for this system, for example:  
+5. Run DemulShooter for this system, for example:  
 `DemulShooter.exe -target=lindbergh -rom=hotd4`
 
-4. Run the game via `TeknoParrotUi.exe`, or directly with a command line.
-
-Enjoy !
+6. Run the game via `TeknoParrotUi.exe`, or directly with a command line.
 
 ### Controls :
 <table>
