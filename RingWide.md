@@ -2,7 +2,7 @@
 
 1. Get TeknoParrot loader, run TeknoParrotUi.exe
 
-2. For each game in your Library, uncheck `General - USeMouseForGun` option.  
+2. For each game in your Library, uncheck `General - UseMouseForGun` option.  
 
 3. For each game in your Library, set Start/Service/Test/Coin keys as you want.
 
