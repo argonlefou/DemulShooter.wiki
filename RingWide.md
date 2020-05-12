@@ -18,9 +18,7 @@ For SGG, just don’t use “windowed” mode (there is no **TEST** menu availab
 For THA, no calibration is needed (there is no **TEST** menu available)  
 Save settings and exit when you’re done.
 
-6. Re-run DemulShooter
-
-7. Run the game via `TeknoParrotUi.exe`, or directly with a command line.
+Re-run DemulShooter, run the game via `TeknoParrotUi.exe`, or directly with a command line.
 
 Enjoy !
 
