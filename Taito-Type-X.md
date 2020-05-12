@@ -157,6 +157,10 @@ off-screen trigger, making the change of weapon impossible...
 
 ### Usage :
 
+2. Open the game MUSEUM.INI file make sure you have :  
+`JVSENABLE 0`  
+`GUNENABLE 0`  
+
 1. Run DemulShooter for this game:  
 `DemulShooter.exe -target=ttx -rom=hmuseum`
 
