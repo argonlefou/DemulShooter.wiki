@@ -1,6 +1,6 @@
 **Important Note :**  
 You may encounter different version of these games, some as standalone, and some with Jconfig.  
-All these different releases are working with DemulShooter, but you have to make sure that `GUNENABLE` is set to `0` in the game's INI file.
+All these different releases are working with DemulShooter.
 
 
 ## Elevator Action Death Parade
