@@ -272,7 +272,7 @@ There are 2 .exe available : `KSHA.exe` and `KSHA_no_cursor.exe`, but only `KSHA
 3.  Run DemulShooter for this game:  
 `DemulShooter.exe -target=ttx -rom=sha`
 
-4. Run KSHA_no_cursor.exe`
+4. Run `KSHA_no_cursor.exe`
 
 5. Just play the game WITHOUT doing any calibration, aim is completely off in **SERVICE** menu but will work as expected in game.
 
