@@ -73,25 +73,12 @@
 
 * Loader version should not be important as I'm hooking directly to the game's executable, not the loader.
 
-* ~~Some keyboard keys you can set in `TeknoParrotUi.exe` won’t work (mainly P2 Start, and some others)  
-While this issue remains, you can run DemulShooter like this :  
-`DemulShooter.exe -target=ringwide -rom=lgi -parrotloader`  
-This will block **ALL** inputs from ParrotLoader, and you will have access to these buttons on the keyboard (hardcoded on DemulShooter):~~ (deprecated)  
-
-|Keyboard Key(s)|Action     |
-|---------------|-----------| 
-|1              | Start P1  |
-|2              | Start P2  |
-|8              | Service   |
-|9              | Test      |
-
-* Operation G.H.O.S.T is running without Teknoparrot. Just open the `gs2.ini` file and change the following lines to :  
+* Operation G.H.O.S.T is working without Teknoparrot. Just open the `gs2.ini` file and change the following lines to :  
 `EnableJvs=0`  
 `EnableAMLib=0`  
 `EnableLedBoard=0`  
 `EnableInputDevices=1`  
-You can then run the game (`gs2.exe`) as a standalone or with GameLoaderAllRH to get it fullscreen.  
-As the game is handled as a stadalone, `-parrotloader` option will have no effect on this one.
+You can then run the game (`gs2.exe`) as a standalone.  
 Operation G.H.O.S.T original keys control are :  
 
 |Keyboard Key(s)|Action     |
