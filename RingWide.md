@@ -16,8 +16,7 @@ For LGI, you will have to run calibration : make sure **MIN X** and **MIN Y** ar
 For SDR, just follow the calibration procedure and shoot a the target  
 For SGG, just don’t use “windowed” mode (there is no **TEST** menu available)  
 For THA, no calibration is needed (there is no **TEST** menu available)  
-Save settings and exit when you’re done.
-<br>
+Save settings and exit when you’re done.  
 Re-run DemulShooter, run the game via `TeknoParrotUi.exe`, or directly with a command line.
 
 Enjoy !
