@@ -42,8 +42,10 @@ Enter the `TEST` menu, go to `SYSTEM TESTS MENU` > `GUN TEST & CALIBRATE` and fo
 `[6]` SELECT  
 `[9]` VOLUME UP (Move up in TEST menu)  
 `[0]` VOLUME DOWN (Move down in TEST menu)   
-`[SHIFT]` COIN  
-`[CTRL]` COIN  
+`[LSHIFT]` COIN  
+`[LCTRL]` COIN  
+
+* If you're using a tool like ReShade to unstretch full screen and force a 4/3 display ratio, youmay want to do a new calibration with the following Min and Max values for X axis : [8623, 56911] (intead of [0, 65535]).  
 
 * The exe name is important, it **HAS TO BE** `aliens dehasped.exe` for DemulShooter to be able to find the process and hook it.
 
