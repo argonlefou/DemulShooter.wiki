@@ -261,10 +261,7 @@ If the game is asking for calibration on 1st start, just press ENTER button to s
 <br/><br/>
 
 ## Silent Hill : The Arcade
-Please use this link to download and install it : 
-http://assemblergames.com/l/threads/pc-silent-hill-the-arcade-playable-on-windows-tutorial.50161/
-
-There are 2 .exe available too : `KSHA.exe` and `KSHA_no_cursor.exe`, but only `KSHA_no_cursor.exe` is compatible with DemulShooter.
+There are 2 .exe available : `KSHA.exe` and `KSHA_no_cursor.exe`, but only `KSHA_no_cursor.exe` is compatible with DemulShooter.
 
 ### Usage :
 
