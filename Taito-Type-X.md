@@ -63,7 +63,7 @@ You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with
 ### Usage :
 1. Unzip the game and make sure it’s working correctly (audio & video codecs)
 
-2. In the MINIGUN.INI make sure you have :  
+2. Open the game MINIGUN.INI file make sure you have :  
 `JVSENABLE 0`  
 `GUNENABLE 0`  
 
@@ -190,10 +190,14 @@ You can find on the DemulShooter’s thread (http://forum.arcadecontrols.com/ind
 
 ### Usage :
 
-1. Run DemulShooter for this game :  
+1. Open the game HAUNTED2.INI file and make sure you have :  
+`JVSENABLE 0`  
+`GUNENABLE 0`  
+
+2. Run DemulShooter for this game :  
 `DemulShooter.exe -target=ttx -rom=hmuseum2`
 
-2. If you want to make the game harder (funnier ?) you can run it like this instead :  
+3. If you want to make the game harder (funnier ?) you can run it like this instead :  
 `DemulShooter.exe -target=ttx -rom=hmuseum2 -hardffl`  
 With the -hardffl option, you'll play by default with the rifle pistol and pressing the change weapon button will make you use the machinegun
 
