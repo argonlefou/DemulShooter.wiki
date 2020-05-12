@@ -272,10 +272,7 @@ There are 2 .exe available : `KSHA.exe` and `KSHA_no_cursor.exe`, but only `KSHA
 3.  Run DemulShooter for this game:  
 `DemulShooter.exe -target=ttx -rom=sha`
 
-4. Then you'll have 2 ways to run the game : 
-   * Run `KSHA_no_cursor.exe` and that's all
-   * Use the loader `Game Loader All RH.exe` to run the game with enhanced graphics but in that case you will have to  
- uncheck "enable hotkeys" : it uses right click to pause the game so each time you'll reload manually it will stop the game.
+4. Run KSHA_no_cursor.exe`
 
 5. Just play the game WITHOUT doing any calibration, aim is completely off in **SERVICE** menu but will work as expected in game.
 
@@ -300,8 +297,4 @@ There are 2 .exe available : `KSHA.exe` and `KSHA_no_cursor.exe`, but only `KSHA
 </table>
 
 ### Misc. Notes:
-
-* Left-click will send Trigger keys to the game, right-click will reload  
 * Aim is totally off in the **SERVICE** menu for gun calibration, don't use it !  
-* Some versions of `Game Loader All RH.exe` are not executing the good Silent Hill exe  
-* `Game Loader All RH.exe` adds his  own crosshair cursor, to make it disappear and play as in Arcade, just create a totally transparent cursor and overwrite the `CrossHair.cur` file in the sv subdirectory
