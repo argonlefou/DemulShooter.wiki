@@ -4,7 +4,7 @@ Last version of TeknoParrot tested : 1.0.0.287
 
 1. Get TeknoParrot loader, run TeknoParrotUi.exe and add games to library
 
-2. For each game, go to **GAME SETTINGS** and uncheck `General - UseMouseForGun`.
+2. For each game, go to **GAME SETTINGS** and uncheck `General - UseMouseForGun`  
 
 3. For HOTD4 you also will have to check `General - OffScreenReloadHack`
 
@@ -13,7 +13,7 @@ Last version of TeknoParrot tested : 1.0.0.287
 5. Run DemulShooter for this system, for example:  
 `DemulShooter.exe -target=lindbergh -rom=hotd4`
 
-6. Run the game via `TeknoParrotUi.exe`, or directly with a command line.
+6. Run the game via `TeknoParrotUi.exe`, or directly with a command line  
 
 ### Controls :
 <table>
