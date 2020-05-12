@@ -2,16 +2,16 @@
 
 1. Get TeknoParrot loader, run TeknoParrotUi.exe
 
-2. For each game in your Library, uncheck `General - UseMouseForGun` option.  
+2. For each game, go to **GAME SETTINGS** and uncheck `General - UseMouseForGun`.   
 
-3. For each game in your Library, set Start/Service/Test/Coin keys as you want.
+3. For each game, go to **CONTROLLER SETUP** and can set Keyboard keys for Start/Service/Test/Coin or other extra buttons as you want.  
 
-3. Run DemulShooter for this system, for example:  
+4. Run DemulShooter for this system, for example:  
 `DemulShooter.exe -target=ringwide -rom=lgi`
 
-4. Run the game **TEST MODE** via `TeknoParrotUi.exe`, or directly with a command line.  
+5. Run the game **TEST MODE** via `TeknoParrotUi.exe`, or directly with a command line.  
 
-5. Optionnal : follow below steps for the first time you're running a game.  
+6. Optionnal : follow below steps for the first time you're running a game.  
     * For LGI, you will have to run calibration : make sure **MIN X** and **MIN Y** are set to **00h** and **MAX X** and **MAX Y** to **FFh**    
     * For SDR, just follow the calibration procedure and shoot a the target  
     * For SGG, just don’t use “windowed” mode (there is no **TEST** menu available)  
