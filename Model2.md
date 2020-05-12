@@ -77,5 +77,4 @@ to:
 ### Misc. Notes :
 
 * Everygame is based on LeftCLick = Fire, RightClick = Reload. Except for Behind Enemy Lines for which secondary click is a grenade : I made it launch by a MiddleClick, so that it can be used aiming at a target on-screen (as right-click usually is firing out of screen borders)
-* If guns are not recognized and/or stay in a corner of the screen without moving, try to edit model2's `EMULATOR.INI` file to change `RawDevP1` and `RawDevP1` parameters to some random numbers not beeing 0 or 1 (8 and 9 usually do the trick)  
-* DemulShooter 7.6 may be the best version to use for Model2. More recent build had changes that may work better for some model2 users but not a all for others
+* Rail Chase 2 aiming is.....weird. So you may have some offset between your aiming and the cursor position.
