@@ -54,10 +54,10 @@ This will be updated soon to display supported games and their outputs
   <tr>
     <td align="center">vcop3</td>
     <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
   </tr> 
 </table>
 <br>
