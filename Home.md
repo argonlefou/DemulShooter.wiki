@@ -1,8 +1,3 @@
-# ! Warning : Wiki update in progress !  
-# .  
-
-
-
 # DemulShooter 10.0.0
 
 DemulShooter is a software interfering with (mostly) emulators to allow users to play railshooter games with up to 4 lightguns or HID devices (Joystick, analog controllers...).  
