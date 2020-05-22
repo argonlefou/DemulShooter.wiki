@@ -1,1 +1,1 @@
-DemulShooter v10.0.0 Wiki - 2020/05/12
+DemulShooter v10.0.0 Wiki - 2020/05/22
