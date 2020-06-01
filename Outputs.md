@@ -63,6 +63,137 @@ This will be updated soon to display supported games and their outputs
 <br>
 <table>
   <tr>
+     <td colspan="6" align="center"><b>Demul Games</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>        
+    <td colspan="4" align="center"><b>Custom Outputs</b></td>
+  </tr>
+  <tr>   
+    <td><b>-rom</b></td>
+    <td><b>Genuine Outputs</b></td>    
+    <td>Recoil</td>
+    <td>Dammage</td>
+    <td>Life</td>
+    <td>Ammo</td>
+  </tr>
+  <tr>
+    <td align="center">braveff</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">claychal</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">confmis</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">deathcox</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">hotd2</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">lupinsho</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">manicpnc</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">mok</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">ninjaslt</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">pokasuka</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">rangrmsn</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">sprtshot</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">xtrmhunt</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">xtrmhunt2</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>    
+</table>
+<br>
+<table>
+  <tr>
      <td colspan="6" align="center"><b>Global VR Games</b></td>
   </tr>
   <tr>
