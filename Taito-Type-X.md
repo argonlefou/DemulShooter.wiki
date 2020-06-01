@@ -101,7 +101,7 @@ http://www.emuline.org/topic/818-gundam-zion-taito-typex-released/
 ### Usage :
 
 1. Install the game and make sure it's working correctly.  
-If you want to play with the Dual Screen modified exe, you'll have to add the following custom resolution to your computer : 1280x640  
+If you want to play with the Dual Screen modified exe, you'll have to add the following custom resolution to your computer : 1280x480  
 If you can't, you'll have to try and rely on GameLoader All RH, knowing that it can mess with DemulShooter
 
 2. If you want to play like the arcade game (you're hiding when the gun is pointed out of the screen), jump to step 3.  
