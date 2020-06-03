@@ -49,15 +49,16 @@ This is my preference but it’s optionnal...
   </tr>  
 </table>
 
-### Misc. Notes:
-- To enable Fullscreen support, and if your screen is 1080p compliant, follow these steps :  
+### Misc. Notes:  
+
+To enable Fullscreen support, and if your screen is 1080p compliant, follow these steps :  
 1. At Step 4, uncheck Dx Window Mode in Jconfig  
 2. Use DgVoodoo with the following setting in "Appearance" : Full Screen / Stretched, keep aspect ratio  
 3. You'll have to go to the game's TEST menu and run a gun calibration to set the aim correctly  
-<br> 
-- Screen is black during cinematics: that’s normal ! On the arcade machine, elevator doors are closed and cinematics are playing in another monitor which is not shown here on the single-windowed-mode  
-<br>
--Y ou can map keyboard keys in Jconfig then use AHK to bind your devices/buttons afterward, or if it’s beeing recognized by Jconfig as a gamepad, you can directly bind your gamepad’s button.  
+<br/><br/>  
+Screen is black during cinematics: that’s normal ! On the arcade machine, elevator doors are closed and cinematics are playing in another monitor which is not shown here on the single-windowed-mode  
+<br/><br/> 
+You can map keyboard keys in Jconfig then use AHK to bind your devices/buttons afterward, or if it’s beeing recognized by Jconfig as a gamepad, you can directly bind your gamepad’s button.  
 You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with DemulShooter.
 
 <br/><br/>
