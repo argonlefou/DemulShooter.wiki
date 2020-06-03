@@ -50,10 +50,10 @@ This is my preference but it’s optionnal...
 </table>
 
 ### Misc. Notes:  
-Screen is black during cinematics: that’s normal ! On the arcade machine, elevator doors are closed and cinematics are playing in another monitor which is not shown here on the single-windowed-mode  
+* Screen is black during cinematics: that’s normal ! On the arcade machine, elevator doors are closed and cinematics are playing in another monitor which is not shown here on the single-windowed-mode  
 <br/>
-You can map keyboard keys in Jconfig then use AHK to bind your devices/buttons afterward, or if it’s beeing recognized by Jconfig as a gamepad, you can directly bind your gamepad’s button.  
-You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with DemulShooter.
+* You can map keyboard keys in Jconfig then use AHK to bind your devices/buttons afterward, or if it’s beeing recognized by Jconfig as a gamepad, you can directly bind your gamepad’s button.  
+You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with DemulShooter.  
 <br/>
 To enable Fullscreen support, and if your screen is 1080p compliant, follow these steps :  
 1. At Step 4, uncheck Dx Window Mode in Jconfig  
