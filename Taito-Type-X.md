@@ -50,7 +50,6 @@ This is my preference but it’s optionnal...
 </table>
 
 ### Misc. Notes:
-
 * To enable Fullscreen support, and if your screen is 1080p compliant, follow these steps :  
 1. At Step 4, uncheck Dx Window Mode in Jconfig  
 2. Use DgVoodoo with the following setting in "Appearance" : Full Screen / Stretched, keep aspect ratio  
