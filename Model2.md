@@ -11,9 +11,9 @@ You don't have to change anything about your controls in Model2 settings.
 `UseRawInput=0`  
 
 3. Genuine emulator crosshairs are not working anymore, so change :  
-`DrawCross=0`  
-to:  
 `DrawCross=1`  
+to:  
+`DrawCross=0`  
 
 4. If you want to use crosshairs, just install custom crosshairs with LUA scripts (see [Configuration wiki page](./Configuration))  
 
