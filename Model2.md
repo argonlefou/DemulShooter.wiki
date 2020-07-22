@@ -10,12 +10,12 @@ You don't have to change anything about your controls in Model2 settings.
 2. Edit the file `EMULATOR.INI` to make sure that RawInput is disabled :  
 `UseRawInput=0`  
 
-3. If you want to display genuine emulator crosshair, change :  
+3. Genuine emulator crosshairs are not working anymore, so change :  
 `DrawCross=0`  
 to:  
 `DrawCross=1`  
 
-4. If you don’t want any crosshair **OR** if you want to use custom crosshairs installed with LUA scripts (see [Configuration wiki page](./Configuration)) just set `DrawCross=0`
+4. If you want to use crosshairs, just install custom crosshairs with LUA scripts (see [Configuration wiki page](./Configuration))  
 
 5. Run DemulShooter for model2 and the wanted rom. For example :  
 `DemulShooter.exe -target=model2 -rom=bel`
