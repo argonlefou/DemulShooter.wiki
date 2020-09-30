@@ -29,6 +29,7 @@ All changes on this tab are effective without saving or reloading.
 * m2emulator :  
 To install LUA scripts allowing the use of custom crosshairs for P1 and P2. Scripts are the same ones used in Howard's Troubleshooters2.  
 You can set the keyboard keys used to change P1/P2 crosshair and to display/hide crosshairs.  
+You can also choose to remove he original white flash on screen, created by the game with each trigger press. (All credits goes to [ egregiousguy](https://www.youtube.com/channel/UCYI8g7heSbskZet14VwpXFA)  
 Click the install button and select m2emulator .exe folder to install the scripts.  
     
 * Silent Hill the Arcade:  
