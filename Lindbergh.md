@@ -43,6 +43,12 @@ Last version of TeknoParrot tested : 1.0.0.287
     <td align="center">Trigger</td>
     <td align="center">Trigger</td>
     <td align="center">/</td>
+  </tr> 
+  <tr>
+    <td>lgjsp</td>
+    <td align="center">Trigger</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
   </tr>  
   <tr>
     <td>rambo</td>
