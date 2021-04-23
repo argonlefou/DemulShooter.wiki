@@ -9,9 +9,9 @@ There are no difference between different players (score, life, etc....) so you 
 
 ### Usage :
 
-1. Unpack the game and run the JconfigEA.exe
+1. Unpack the game and run the Jconfig.exe
 
-2. Run Jconfig and set set your Start, Service, and other buttons as needed. DemulShooter will handle the Trigger button so you can leave it empty. 
+2. Set your Start, Service, and other buttons as needed in Jconfig. DemulShooter will handle the Trigger button so you can leave it empty. 
 
 3. Go to JConfig “Settings” and make sure “Mouse Active” is unchecked.  
 This does not prevent DemulShooter to work but if the mouse is active it will stay captured in the window and it may be disturbing later if some kind of wrapping/full-screen program is created.  
@@ -42,6 +42,7 @@ This is my preference but it’s optionnal...
   </tr>  
 </table>
 
+<br/><br/> 
 
 ## Elevator Action Death Parade
 This game is meant to run on a dual screen setup, with both of them set as 1280x720 portrait mode.
