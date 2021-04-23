@@ -13,6 +13,7 @@
   * [Fright Fear Land](./Global-VR#fright-fear-land)
 * [Lindbergh](./Lindbergh)
 * [Model2](./Model2)
+* [Namco ES3](./Namco-ES3)
 * [RingWide](./RingWide)
 * [SEGA Nu](./SEGA-Nu)
 * [Taito Type X](./Taito-Type-X)
