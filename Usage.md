@@ -152,12 +152,19 @@ DemulShooterX64.exe is a command line based executable :
 ### Supported [target] :
 | -target=        | Software           | 
 | -------------   |-------------       |
+| `es3`           | Namco ES3 System     |
 | `seganu`        | Sega Nu (Teknoparrot)      |
 
 
 ### Supported [rom] :
 
-#### For Seha Nu:
+#### For Namco ES3:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `tc5`           | Time Crisis 5                         |
+
+#### For Sega Nu:
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
