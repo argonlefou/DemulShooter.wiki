@@ -3,6 +3,46 @@ You may encounter different version of these games, some as standalone, and some
 All these different releases are working with DemulShooter.
 
 
+## Block King Ball Shooter
+This game is not a real lightgun game, but a tactile screen hardware and balls to send on it.  
+There are no difference between different players (score, life, etc....) so you can play up to 4 players coop with DemulShooter.  
+
+### Usage :
+
+1. Unpack the game and run the JconfigEA.exe
+
+2. Run Jconfig and set set your Start, Service, and other buttons as needed. DemulShooter will handle the Trigger button so you can leave it empty. 
+
+3. Go to JConfig “Settings” and make sure “Mouse Active” is unchecked.  
+This does not prevent DemulShooter to work but if the mouse is active it will stay captured in the window and it may be disturbing later if some kind of wrapping/full-screen program is created.  
+This is my preference but it’s optionnal...
+
+4. Run DemulShooter for this game:  
+`DemulShooter.exe -target=ttx -rom=bkbs`
+    
+7. Play the game, no need for calibration
+
+### Controls:
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Block King Ball Shooter</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">/</td>
+  </tr>  
+</table>
+
+
 ## Elevator Action Death Parade
 This game is meant to run on a dual screen setup, with both of them set as 1280x720 portrait mode.
 
