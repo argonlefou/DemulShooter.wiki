@@ -100,6 +100,7 @@ DemulShooter.exe is a command line based executable :
 
 | -rom=           | Game                                | 
 | -------------   |-------------                        |
+| `bkbs`          | Block King Ball Shooter             |
 | `eapd`          | Elevator Action Death Parade        |
 | `sha`           | Silent Hill the Arcade              |
 | `gattack4`      | Gaia Attack 4                       |
