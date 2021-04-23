@@ -16,6 +16,7 @@
 * [RingWide](./RingWide)
 * [SEGA Nu](./SEGA-Nu)
 * [Taito Type X](./Taito-Type-X)
+  * [Block King Ball Shooter](./Taito-Type-X#block-king-ball-shooter)
   * [Elevator Action: Death Parade](./Taito-Type-X#elevator-action-death-parade)
   * [Gaia attack 4](./Taito-Type-X#gaia-attack-4)
   * [Gundam: Spirit Of Zeon](./Taito-Type-X#gundam--spirit-of-zeon)
