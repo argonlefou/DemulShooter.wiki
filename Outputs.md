@@ -464,6 +464,14 @@ This will be updated soon to display supported games and their outputs
     <td>Life</td>
     <td>Ammo</td>
   </tr>
+<tr>
+    <td align="center">bkbs</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+    <td align="center">:x:</td>
+  </tr>  
   <tr>
     <td align="center">eadp</td>
     <td align="center">:heavy_check_mark:</td>
