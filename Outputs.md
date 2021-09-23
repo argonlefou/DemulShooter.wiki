@@ -20,8 +20,11 @@ You'll also be able to get remaining ammo, life, etc...and, at last, a `Dammaged
 <br><br> 
 ## Tweaking outputs  
 You can tweak 2 specific custom outputs in DemulShooter_GUI.exe :  
-  * The duration of the `Recoil` pulse according to your gun feedback hardware and how strong you want your recoil.  
-  * The duration of the `Dammaged` output (example : how long you want to light a lamp or rumble a motor when you get hit)
+* The duration of the `Custom Recoil` pulse, according to your gun feedback hardware and how strong you want your recoil, will be modified by changing 2 values :  
+  * `ON` State pulse lenght : Higher values will result in stronger feedback, but the coil may heat quicker.   
+  *   `OFF` State pulse lenght : Mainly use for machinegun-like weapons. Lower values will result in quicker feedbacks, but if the value is not high enough, the coil may not be able to get back completely to it's previous state when a new pulse will come, and will seem to be stuck activated. 
+   
+* The duration of the `Dammaged` output (example : how long you want to light a lamp or rumble a motor when you get hit)
 <br><br>
 ## Monitoring Outputs  
 Just make sure Mame Hooker is running **BEFORE** DemulShooter, and display Mame Hooker debug window.  
@@ -397,7 +400,7 @@ This will be updated soon to display supported games and their outputs
   <tr>
     <td align="center">sdr</td>
     <td align="center">:heavy_check_mark:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:x:</td>
