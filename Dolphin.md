@@ -11,6 +11,19 @@ And for Player2 device:
 * MiddleClick     =>     D (DInput/0/Keyboard Mouse)  
 * RightClick     =>     F (DInput/0/Keyboard Mouse)  
 
+### Configuration :  
+  
+To change the keyboard keys used for Player2 gun buttons, edit the following values in Demulshooter's `config.ini` file :  
+* `DOLPHIN_P2_LCLICK`
+* `DOLPHIN_P2_MCLICK`
+* `DOLPHIN_P2_RCLICK`
+
+Default values are :  
+`DOLPHIN_P2_LCLICK = DIK_S`  
+`DOLPHIN_P2_MCLICK = DIK_D`  
+`DOLPHIN_P2_RCLICK = DIK_F`   
+  
+  
 ### Usage :
 
 1. Download Dolphin, install, execute it a first time (to make it create it's config folder) then close it (usually `MyDocuments\Dolphin Emulator\Config\WiimoteNew.ini`). This is a generic Wiimote config file working with most games. You'll be able to modify it later if needed.   
