@@ -15,7 +15,10 @@ Some games were designed to send force feedback to a recoil mechanism, others to
 Recoil feedback is enabled/disabled with every bullet fired and can be used with a recoil mechanism.  
 Rumble feedback stays enabled once the trigger is pressed and is made to be used with a continuous rumble motor.  
 <br/>
-That's why I decided to - when it's possible - to compute a custom `Recoil` output that should work the same with every game, whatever it was designed for.  
+That's why I decided to - when it's possible - to compute a custom `Recoil` output that should work the same with every game, whatever it was designed for. That way you will be able to :  
+* Use custom recoil output on game with no genuine outputs.
+* Use custom recoil output to transform continuous rumble output to sequential separated outputs for recoils.  
+  
 You'll also be able to get remaining ammo, life, etc...and, at last, a `Dammaged` output when the player gets hit. 
 <br><br> 
 ## Tweaking outputs  
