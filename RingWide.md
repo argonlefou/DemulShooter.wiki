@@ -96,7 +96,7 @@ This is my preference but it’s optionnal...
 ## Operation G.H.O.S.T
 Last JConfig version tested : _**OperationG.H.O.S.T_2020_01_09**_  
 
-### Coins Ccnfiguration :  
+### Coins configuration :  
 
 DemulShooter can change the *COINS* settings for that game.  
 As there is no GUI option available yet, you can just edit DemulShooter's `config.ini` and modify these values :  
