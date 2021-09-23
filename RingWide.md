@@ -8,9 +8,9 @@ TeknoParrot has now built-in RAW input support, DemulShooter is not needed anymo
   
 Following guide will be for JConfig usage and configuration.  
 As JConfig can't save changed from SYSTEM and TEST menus in these game, I've made quick tools to replace these SERVICE and TEST menus. You can find it here
-  
-  
-  
+
+<br><br>
+
 ## Let's go Island
 Last JConfig version tested : _**LetsGoIsland_2020_02_05**_  
 
