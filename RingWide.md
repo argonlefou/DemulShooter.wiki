@@ -7,7 +7,7 @@ TeknoParrot has now built-in RAW input support, DemulShooter is not needed anymo
 **That's why TeknoParrot compatibility was removed since 10.3.0 update of DemulShooter**  
   
 Following guide will be for JConfig usage and configuration.  
-As JConfig can't save changed from SYSTEM and TEST menus in these game, I've made quick tools to replace these SERVICE and TEST menus. You can find it here
+As JConfig can't save changed from SYSTEM and TEST menus in these game, I've made quick tools to replace these SERVICE and TEST menus. You can find them [here](https://github.com/argonlefou/RingSystem_ServiceMenu/releases/tag/v1.0)
 
 <br><br>
 
