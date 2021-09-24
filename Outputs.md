@@ -102,27 +102,27 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">confmis</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
   </tr>  
   <tr>
     <td align="center">deathcox</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
   </tr>  
   <tr>
     <td align="center">hotd2</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
   </tr>  
   <tr>
     <td align="center">lupinsho</td>
@@ -142,11 +142,11 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">mok</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
   </tr>  
   <tr>
     <td align="center">ninjaslt</td>
