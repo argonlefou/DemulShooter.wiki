@@ -94,10 +94,10 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">claychal</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:x:</td>
   </tr>  
   <tr>
@@ -166,7 +166,7 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">rangrmsn</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
@@ -184,16 +184,16 @@ This will be updated soon to display supported games and their outputs
     <td align="center">xtrmhunt</td>
     <td align="center">:heavy_minus_sign:</td>
     <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:x:</td>
   </tr>  
   <tr>
     <td align="center">xtrmhunt2</td>
     <td align="center">:heavy_minus_sign:</td>
     <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:x:</td>
   </tr>    
 </table>
