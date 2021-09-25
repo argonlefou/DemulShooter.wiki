@@ -174,7 +174,7 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">sprtshot</td>
-    <td align="center">:x:</td>
+    <td align="center">:no_entry_sign:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
@@ -182,7 +182,7 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">xtrmhunt</td>
-    <td align="center">:x:</td>
+    <td align="center">:no_entry_sign:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
@@ -190,7 +190,7 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">xtrmhunt2</td>
-    <td align="center">:x:</td>
+    <td align="center">:no_entry_sign:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
