@@ -555,7 +555,7 @@ This will be updated soon to display supported games and their outputs
   </tr>
   <tr>
     <td align="center">artdead</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
@@ -563,7 +563,7 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">friction</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
@@ -571,7 +571,7 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">hfa</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
@@ -579,7 +579,7 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">hfss</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
     <td align="center">:x:</td>
@@ -587,7 +587,7 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">hod2pc</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
@@ -595,7 +595,7 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">hod3pc</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
@@ -603,7 +603,7 @@ This will be updated soon to display supported games and their outputs
   </tr>  
   <tr>
     <td align="center">hodo</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
