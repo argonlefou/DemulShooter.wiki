@@ -492,7 +492,7 @@ This will be updated soon to display supported games and their outputs
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
   </tr>  
   <tr>
     <td align="center">gsoz</td>
@@ -508,7 +508,7 @@ This will be updated soon to display supported games and their outputs
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
   </tr>  
   <tr>
     <td align="center">hmuseum2</td>
