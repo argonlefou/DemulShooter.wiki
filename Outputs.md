@@ -38,7 +38,11 @@ All IDs below 1000 will be original/genuine outputs.
 All IDs higher than 1000 will be custom generated outputs.
 <br><br>
 ## Outputs compatibility  
-This will be updated soon to display supported games and their outputs
+This will be updated soon to display supported games and their outputs  
+Satus legend:  
+ - :x: : Not working
+ - :heavy_check_mark: Working
+ - :heavy_minus_sign: Does not exist (or Unused)
 
 <table>
   <tr>
