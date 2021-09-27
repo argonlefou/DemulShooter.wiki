@@ -38,9 +38,10 @@ All IDs below 1000 will be original/genuine outputs.
 All IDs higher than 1000 will be custom generated outputs.
 <br><br>
 ## Outputs compatibility  
-:x: Not working
-:heavy_check_mark: Working
-:heavy_minus_sign: Does not exist 
+:x: Not working  
+:heavy_check_mark: Working  
+:heavy_minus_sign: Does not exist (Genuine outputs), or Unused/Unnecessary(Custom outputs)  
+<br> 
 
 <table>
   <tr>
