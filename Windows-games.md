@@ -254,12 +254,18 @@ _* Used to send "left" or "right" keyboard keys to choose  path in levels.  _
 
 ### Misc. Notes:
 
-* To run directly the game and  bypass the launcher screen, you have to set a register value before running the main `hod3pc.exe`. It can be done with an Autohotkey script for example : 
+* To run directly the game and  bypass the launcher screen, you have to set a register value before running the main `hod3pc.exe`. It can be done with an Autohotkey script for example (adapt according to your version of the game and the path in your registry) : 
 
 `----- AHK script -----`  
 `RegWrite, REG_DWORD, HKEY_LOCAL_MACHINE, SOFTWARE\Wow6432Node\SEGA\hod3\Settings, Played, 1`   
 `Run, C:\Program Files (x86)\SEGA\THE HOUSE OF THE DEAD3_EU\exe\hod3pc.exe`   
 `----------------------`  
+or :  
+  
+`----- AHK script -----`  
+`RegWrite, REG_DWORD, HKEY_CLASSES_ROOT, VirtualStore\MACHINE\SOFTWARE\WOW6432Node\SEGA\hod3\Settings, Played, 1`   
+`Run, C:\Program Files (x86)\SEGA\THE HOUSE OF THE DEAD3_EU\exe\hod3pc.exe`   
+`----------------------` 
 
 * A No-Crosshair patch is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0  
 
