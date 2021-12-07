@@ -249,8 +249,9 @@ DemulShooter support for this game is just to make it playable solo/multi with A
     <td align="center">Reload</td>
   </tr>  
 </table>
-_* Used to send "left" or "right" keyboard keys to choose  path in levels.  _
-  _Aim at the left half of the screen and push button to go "Left", and aim at the right half screen and press button to go "Right"_
+*Used to send "left" or "right" keyboard keys to choose  path in levels:<br>
+ - Aim at the left half of the screen and push button to go "Left" on the list.<br>
+ - Aim at the right half screen and press button to go "Right" on the list.<br>
 
 ### Misc. Notes:
 
