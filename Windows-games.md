@@ -181,7 +181,7 @@ DemulShooter support for this game is just to make it playable solo/multi with A
 
 <br/><br/>
 
-## House of The Dead II
+## The House of The Dead II
 ### Usage :
 
 1. Install the game, and run the config application (`Config.exe`) and set both players controls to Keyboard. Keys are hardcoded and change with every different dump of the game 
@@ -217,10 +217,6 @@ DemulShooter support for this game is just to make it playable solo/multi with A
 <br/><br/>
 
 ## The House of The Dead III
-Controls for Aimtrak are :  
-* Left click     =     Shoot
-* Right click     =     Reload
-* Middle click     =     Left / Right (for when the game is asking you to choose a path)
 
 ### Usage :
 1. Install the game
