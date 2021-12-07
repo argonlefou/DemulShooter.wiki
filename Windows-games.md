@@ -216,7 +216,7 @@ DemulShooter support for this game is just to make it playable solo/multi with A
 
 <br/><br/>
 
-## House of The Dead III
+## The House of The Dead III
 Controls for Aimtrak are :  
 * Left click     =     Shoot
 * Right click     =     Reload
@@ -277,7 +277,7 @@ Please make sure you don’t choose this key for anything else in the game’s k
 
 <br/><br/>
 
-## House of The Dead : Overkill
+## The House of The Dead : Overkill
 This game can be played in Typing of the dead : Overkill  
 Use demulshooter only to be able to add Credits with the keyboard key [5]  
 To be able tu play with credit, you first have to finish the campaign and unlock Director's Cut mode
