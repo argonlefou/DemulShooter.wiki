@@ -225,18 +225,7 @@ Controls for Aimtrak are :
 ### Usage :
 1. Install the game
 
-2. Launch the config window (`hod3launch.exe`) and set both players controls to keyboard.  
-Keys can be changed as needed, as I read chosen values directly into Windows Registry to send needed key codes.
-To avoid any trouble, it's better to choose keys that may not be inverted between AZERTY/QWERTY layouts  
-In case the registry cannot be read, DemulShooter will use a default configuration so if you're in trouble please set HOD3 keys to (for an AZERTY keyboard) :  
-P1 Trigger = X  
-P1 Reload = Z  
-P1 Right = D  
-P1 Left = G    
-P2 Trigger = N  
-P2 Reload = B  
-P2 Right = L  
-P2 Left = J    
+2. Launch the config window (`hod3launch.exe`) and set both players controls to keyboard. Keys settings does not matter anymore.  
 
 3. Run the game
 
@@ -263,7 +252,7 @@ P2 Left = J
   </tr>  
 </table>
 _* Used to send "left" or "right" keyboard keys to choose  path in levels.  _
-  _Alternate between "left" and "right" at each button press. Can be replaced by keyboard or any other input._
+  _Aim at the left half of the screen and push button to go "Left", and aim at the right half screen and press button to go "Right"_
 
 ### Misc. Notes:
 
