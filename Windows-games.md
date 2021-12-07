@@ -212,7 +212,9 @@ DemulShooter support for this game is just to make it playable solo/multi with A
 </table>
 
 ### Misc. Notes :
-* DemulShooter adds one hardcoded key to insert Coins : Keyboard Key [5]
+* DemulShooter adds one hardcoded key to insert Coins : Keyboard Key [5]  
+  
+* A no-crosshair patch is available here : http://forum.arcadecontrols.com/index.php/topic,149714.0.html  
 
 <br/><br/>
 
@@ -259,8 +261,7 @@ _* Used to send "left" or "right" keyboard keys to choose  path in levels.  _
 `Run, C:\Program Files (x86)\SEGA\THE HOUSE OF THE DEAD3_EU\exe\hod3pc.exe`   
 `----------------------`  
 
-* I made a No-Crosshair patch, it is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0  
-Just overwrite the `SPR.AFS` original file which is located on the "fs" folder inside game install folder (for me it's `C:\Program Files (x86)\SEGA\THE HOUSE OF THE DEAD3_EU\fs\SPR.AFS`)
+* A No-Crosshair patch is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0  
 
 * By default, the game automatically reload your gun when you shoot your last bullet.  
 To make it behave like a real arcade game, use the `-noautoreload` option : once your clip is empty, you'll have to use the reload button.
@@ -276,4 +277,6 @@ Please make sure you don’t choose this key for anything else in the game’s k
 ## The House of The Dead : Overkill
 This game can be played in Typing of the dead : Overkill  
 Use demulshooter only to be able to add Credits with the keyboard key [5]  
-To be able tu play with credit, you first have to finish the campaign and unlock Director's Cut mode
+To be able tu play with credit, you first have to finish the campaign and unlock Director's Cut mode  
+
+* A No-Crosshair patch is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0  
