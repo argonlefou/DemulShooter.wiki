@@ -225,7 +225,7 @@ DemulShooter support for this game is just to make it playable solo/multi with A
 
 2. Launch the config window (`hod3launch.exe`) and set both players controls to keyboard. 
 
-3. You can set Players START buttons, all other keys will be ignored.    
+3. You can set Players START buttons, UP and DOWN (to move between items in main menu). All other keys will be ignored.    
 
 3. Run the game
 
