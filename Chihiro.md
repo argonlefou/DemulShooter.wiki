@@ -1,19 +1,17 @@
 For now only Virtua Cop 3 can be played on Cxbx-Reloaded (even with a few sound/graphics/hangs bugs)  
 Aiming is correct in windowed or fullscreen mode
 
-Last tested with Cxbx-Reloaded build 51d5759a (Feb  8 2020)
+Last tested with Cxbx-Reloaded build c9fe07a (Nov  29 2021)
 
 ### Usage :
 
-1. Open Cxbx-Reloaded and go to Settings -> Config Input and add a controller
+1. Open Cxbx-Reloaded and go to Settings -> Config Input and add a controller for Player1 and Player2
 
 2. Configure this contoller Dpad Up, Dpad Down, Start and Back buttons. These key will be used to navigate / select in TEST mode
 
 3. Load and start vc3_t.xbe file to change TEST mode settings as you wish.
 
-4. Restart Cxbx-Reloaded and go to Settings -> Config Input and set all controllers "None". From now on, you can directly start at step 5 next time.
-
-5. Run Demulshooter for this game :  
+4. Run Demulshooter for this game :  
 `DemulShooter.exe -target=chihiro -rom=vcop3`
 
 6. Run Cxbx-Reloaded with the following command line (No need for calibration in game) :  
