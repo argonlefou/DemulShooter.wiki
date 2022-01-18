@@ -1,5 +1,9 @@
 # House of the Dead : Scarlet Dawn
-This game playable with either Teknoparrot or Jconfig
+There are 2 ways to run the game :  
+- With Teknoparrot
+- With JConfig
+  
+
 There is no DemulShooter support for inputs for now, only outputs are supported and working with both emulators. 
 
 ### Usage :
