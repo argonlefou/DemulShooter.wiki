@@ -16,8 +16,8 @@ There is no DemulShooter support for inputs for now, only outputs are supported 
 7. Play the game
 
 
-### Misc. Info :  
+### Notes:  
   
-Only START Lamps from the genuine outputs are working. Other lamps are forced "deactivated" in TEST menu, and original rumble patterns are not emulated.  
-
+Only START Lamps from the genuine outputs are working. Other lamps are forced "deactivated" in TEST menu, and original rumble patterns (original arcade gun device is using a rumble motor as feedback) are not emulated.  
+  
 Custom outputs contains the usual recoil output for solenoid (no rumble mechanism)
