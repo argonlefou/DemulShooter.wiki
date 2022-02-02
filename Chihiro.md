@@ -40,6 +40,5 @@ Last tested with Cxbx-Reloaded build c9fe07a (Nov  29 2021)
 ### Misc. Notes :
   
 * **Do not open Cxbx.exe window alone, to load and run the rom from within : this won't work with DemulShooter !**  
-* P1 and P2 START buttons are mapped to Keyboard [1] and [2] (just like MAME, etc....) and can be simulated with AHK scripts from any other Aimtrak/Joystick button
 * The game may crash on some computers at the end of the second level.
 
