@@ -7,7 +7,7 @@ Last tested with Cxbx-Reloaded build c9fe07a (Nov  29 2021)
 
 1. Open Cxbx-Reloaded and go to `Settings` -> `Config Input` and add a controller (MS GamePad for example) for Player1 and Player2
 
-2. Configure START button as well as [X] gamepad button (Change Weapon) for both controllers.
+2. Configure `START` button as well as `X` gamepad button (Change Weapon) for both controllers.
 
 3. Run Demulshooter for this game :  
 `DemulShooter.exe -target=chihiro -rom=vcop3`
