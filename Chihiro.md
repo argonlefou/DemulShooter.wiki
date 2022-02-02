@@ -9,14 +9,10 @@ Last tested with Cxbx-Reloaded build c9fe07a (Nov  29 2021)
 
 2. Configure START button as well as [X] gamepad button (Change Weapon) for both controllers.
 
-3a. (Optionnal) Configure Dpad Up, Dpad Down, and Back buttons. These key will be used to navigate / select in TEST mode but for now the emulator is not saving changed settings
-
-3b. (Optionnal) Load and start vc3_t.xbe file to change TEST mode settings as you wish. Knowing that for now the emulator is not saving changed settings
-
-4. Run Demulshooter for this game :  
+3. Run Demulshooter for this game :  
 `DemulShooter.exe -target=chihiro -rom=vcop3`
 
-6. Run Cxbx-Reloaded with the following command line (No need for calibration in game) :  
+4. Run Cxbx-Reloaded with the following command line (No need for calibration in game) :  
 `Cxbx.exe /load [_path_to_vc3.xbe_]`
   
 ### Controls :
@@ -42,5 +38,7 @@ Last tested with Cxbx-Reloaded build c9fe07a (Nov  29 2021)
 ### Misc. Notes :
   
 * **Do not open Cxbx.exe window alone, to load and run the rom from within : this won't work with DemulShooter !**  
+* You can configure Dpad Up, Dpad Down, and Back buttons for the emulator controller, these key will be used to navigate in TEST mode (vc3_t.xbe) but for now the emulator is not saving changed settings.  
 * The game may crash on some computers at the end of the second level.
+
 
