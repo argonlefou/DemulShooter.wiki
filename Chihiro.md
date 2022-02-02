@@ -5,11 +5,13 @@ Last tested with Cxbx-Reloaded build c9fe07a (Nov  29 2021)
 
 ### Usage :
 
-1. Open Cxbx-Reloaded and go to Settings -> Config Input and add a controller for Player1 and Player2
+1. Open Cxbx-Reloaded and go to `Settings` -> `Config Input` and add a controller (MS GamePad for example) for Player1 and Player2
 
-2. Configure this contoller Dpad Up, Dpad Down, Start and Back buttons. These key will be used to navigate / select in TEST mode
+2. Configure START button as well as [X] gamepad button (Change Weapon) for both controllers.
 
-3. Load and start vc3_t.xbe file to change TEST mode settings as you wish.
+3a. (Optionnal) Configure Dpad Up, Dpad Down, and Back buttons. These key will be used to navigate / select in TEST mode but for now the emulator is not saving changed settings
+
+3b. (Optionnal) Load and start vc3_t.xbe file to change TEST mode settings as you wish. Knowing that for now the emulator is not saving changed settings
 
 4. Run Demulshooter for this game :  
 `DemulShooter.exe -target=chihiro -rom=vcop3`
