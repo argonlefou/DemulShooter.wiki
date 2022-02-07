@@ -91,6 +91,7 @@ You have to be aiming at the border BEFORE pressing the button. You can still sh
 * Local coop mode is available (up to 4 players), but only 2 players will work with DemulShooter.  
 * You can enlarge or shrink the valid border-screen-zone in which you have to aim to cover in the GUI  
 This is the “Cover Mode Sensibility” : the more you put it to the right, the larger the zone will be
+* The game may not work with DemulShooter on Windows 11
 
 <br/><br/>
 
@@ -141,7 +142,8 @@ You have to be aiming at the border BEFORE pressing the button. You can still sh
 
 * Local coop mode is available (up to 4 players), but only 2 players will work with DemulShooter.  
 * You can enlarge or shrink the valid border-screen-zone in which you have to aim to cover in the GUI  
-This is the “Cover Mode Sensibility” : the more you put it to the right, the larger the zone will be
+This is the “Cover Mode Sensibility” : the more you put it to the right, the larger the zone will be  
+* The game may not work with DemulShooter on Windows 11
 
 <br/><br/>
 
