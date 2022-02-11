@@ -53,7 +53,7 @@
 
 2. Unpack JConfig files
 
-3. Set JConfig keys for SERVICE, TEST, MENU, PEDAL and CHANGE WEAPON buttons
+3. Set JConfig keys for COINS, SERVICE, TEST, MENU, PEDALs buttons
 
 4. Run DemulShooter for this game:  
 `DemulShooterX64.exe -target=es3 -rom=tc5`
@@ -76,17 +76,13 @@
 <tr>
      <td><b>Action</b></td>
     <td align="center">Shoot</td>
-    <td align="center">/</td>
+    <td align="center">Change Weapon</td>
     <td align="center">/</td>
   </tr>  
 </table>
 
 ### Misc.Notes:  
 
-* Default keyboard keys are :  
-`[T]` PEDAL  
-`[Y]` PEDAL 
-`[O]` WEAPON CHANGE   
-`[SHIFT]` + `[T]` COIN  
- 
-* As a standalone, DemulShooter will only be able to support mouse-alike devices (lightguns....), analog guns or gamepad won't work.
+* With JConfig, all devices (lightguns, analog, etc....) should work with DemulShooter.  
+
+* With Jconfig, any resolution and fullscreen/windowed mode should work with DemulShooter.  
