@@ -86,3 +86,5 @@
 * With JConfig, all devices (lightguns, analog, etc....) should work with DemulShooter.  
 
 * With Jconfig, any resolution and fullscreen/windowed mode should work with DemulShooter.  
+
+* If JConfig is working well (axis + buttons) for you, you can run DemulShooter with the `-noinput` option to get outputs support without messing with JConfig original input system
