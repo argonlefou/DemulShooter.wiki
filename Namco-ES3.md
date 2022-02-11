@@ -36,7 +36,7 @@
 
 * Default keyboard keys are :  
 `[T]` PEDAL  
-`[Y]` PEDAL 
+`[Y]` PEDAL   
 `[O]` WEAPON CHANGE   
 `[SHIFT]` + `[T]` COIN  
  
