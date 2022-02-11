@@ -27,7 +27,7 @@ Enter the `TEST` menu, go to `SYSTEM TESTS MENU` > `GUN TEST & CALIBRATE` and fo
   </tr>  
 <tr>
      <td><b>Action</b></td>
-    <td align="center">Shoot</td>
+    <td align="center">Trigger</td>
     <td align="center">Grenade</td>
     <td align="center">FlameThrower</td>
   </tr>  
