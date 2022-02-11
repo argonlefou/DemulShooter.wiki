@@ -26,7 +26,7 @@
   </tr>  
 <tr>
      <td><b>Action</b></td>
-    <td align="center">Shoot</td>
+    <td align="center">Trigger</td>
     <td align="center">/</td>
     <td align="center">/</td>
   </tr>  
@@ -75,7 +75,7 @@
   </tr>  
 <tr>
      <td><b>Action</b></td>
-    <td align="center">Shoot</td>
+    <td align="center">Trigger</td>
     <td align="center">Change Weapon</td>
     <td align="center">/</td>
   </tr>  
