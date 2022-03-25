@@ -290,4 +290,9 @@ This is my preference but it’s optionnal...
     <td align="center">/</td>
   </tr>  
  <tr>
-</table>
+</table>  
+
+### Misc. Bugs :
+
+* Trigger will not validate letters when player is asked to write is name for score at the end  
+* Trigger will not validate path selection in-game (player has to point to the path and wait for the timer to end)
