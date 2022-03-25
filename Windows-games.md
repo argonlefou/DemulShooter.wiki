@@ -181,6 +181,10 @@ DemulShooter support for this game is just to make it playable solo/multi with A
   </tr>  
 </table>
 
+### Misc. Notes :
+
+* You can use the option `-nocrosshair` with this game to hide in-game cursor/crosshair  
+
 <br/><br/>
 
 ## The House of The Dead II
