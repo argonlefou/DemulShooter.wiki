@@ -174,7 +174,7 @@ DemulShooterX64.exe is a command line based executable :
     
 ### Supported [options] :
 
-`-ipcinputs` --> Enable Inter Process Communication with DemulShooter to read gun data from another program
+`-ipcinputs` --> Enable Inter Process Communication with DemulShooterX64 to read gun data from another program  
 `-v` --> Verbose ON (debug information written to a text file)  
 
 ### Exemple :  
