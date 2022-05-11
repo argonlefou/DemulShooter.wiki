@@ -45,6 +45,33 @@ All IDs higher than 1000 will be custom generated outputs.
 
 <table>
   <tr>
+     <td colspan="6" align="center"><b>Coastal Games</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>        
+    <td colspan="4" align="center"><b>Custom Outputs</b></td>
+  </tr>
+  <tr>   
+    <td><b>-rom</b></td>
+    <td><b>Genuine Outputs</b></td>    
+    <td>Recoil</td>
+    <td>Dammage</td>
+    <td>Life</td>
+    <td>Ammo</td>
+  </tr>
+  <tr>
+    <td align="center">wws</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr> 
+</table>
+<br>
+<table>
+  <tr>
      <td colspan="6" align="center"><b>Chihiro Games</b></td>
   </tr>
   <tr>
