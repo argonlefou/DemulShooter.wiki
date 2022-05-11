@@ -133,6 +133,7 @@ DemulShooter.exe is a command line based executable :
 `-noautoreload` --> Disable ingame auto-reload when last bullet is fired in hod3pc  
 `-nocrosshair` --> Hide in-game crosshair (for “Reload” on windows and "Rambo" on Lindbergh)  
 `-noguns` --> Hide guns display in hod3pc during gameplay (just like real arcade machine)  
+`-noinput` --> Disable input hacks on game (used to play games natively but with DemulShooters outputs)
 `-noresize` --> Fix demul bug (exiting fullscreen when shooting upper left corner). This will block all mouse inputs to Demul GUI (menus, etc...)  
 `-widescreen` --> Demul widescreen hack, works for some games.  
 `-v` --> Verbose ON (debug information written to a text file)  
@@ -175,6 +176,7 @@ DemulShooterX64.exe is a command line based executable :
 ### Supported [options] :
 
 `-ipcinputs` --> Enable Inter Process Communication with DemulShooterX64 to read gun data from another program  
+`-noinput` --> Disable input hacks on game (used to play games natively but with DemulShooters outputs)
 `-v` --> Verbose ON (debug information written to a text file)  
 
 ### Exemple :  
