@@ -9,6 +9,7 @@ DemulShooter.exe is a command line based executable :
 ### Supported [target] :
 | -target=        | Software           | 
 | -------------   |-------------       |
+| `coastal`       |     |
 | `chihiro`       | Cxbx-Reloaded      |
 | `demul057`      | Demul 0.57         |
 | `demul058`      | Demul 0.582        |
@@ -23,6 +24,12 @@ DemulShooter.exe is a command line based executable :
 
 
 ### Supported [rom] :
+
+#### For Coastal:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `wws`           | Wild West Shootout                      |
 
 #### For Chihiro:
 
