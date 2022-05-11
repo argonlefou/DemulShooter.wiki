@@ -5,6 +5,8 @@
   * [DemulShooter.exe](./Usage#demulshooterexe-command-line-usage)  
   * [DemulShooterX64.exe](./Usage#demulshooterx64exe-command-line-usage)  
 * [Outputs](./Outputs)
+* [Coastal](./Coastal)
+  * [Wild West Shootout](./Coastal)
 * [Chihiro](./Chihiro)
 * [Demul](./Demul)
 * [Dolphin](./Dolphin)
