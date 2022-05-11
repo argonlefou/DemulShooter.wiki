@@ -39,5 +39,6 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 
 ### Misc. Notes:
 * Once in TEST MENU, navigate with `Q` and `D` keyboard keys, and save with `S`(be carefull of QWERTY/AZERTY mapping)  
-* All TEST MENU settings can be used, except gun calibration (this will have no impact)
+* All TEST MENU settings can be used (Crosshair, autofire, etc..), except gun calibration (this will have no impact)
+* There are known bugs (4/3 resolution on 16/9 fullscreen, DemulShooter must be run after the game, etc...) that will be adressed later
 
