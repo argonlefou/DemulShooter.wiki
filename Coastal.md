@@ -41,4 +41,8 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 * Once in TEST MENU, navigate with `Q` and `D` keyboard keys, and save with `S`(be carefull of QWERTY/AZERTY mapping)  
 * All TEST MENU settings can be used (Crosshair, autofire, etc..), except gun calibration (this will have no impact)
 * There are known bugs (4/3 resolution on 16/9 fullscreen, DemulShooter must be run after the game, etc...) that will be adressed later
+* To change game resolution / fullscreen, edit the following keys in the windows registry editor : 
+- `HKEY_CURRENT_USER\software\yingqi\cowboy\Screenmanager Is Fullscreen mode_hxxxxx` (0 or 1)
+- `HKEY_CURRENT_USER\software\yingqi\cowboy\Screenmanager Resolution Height_hxxxxx`
+- `HKEY_CURRENT_USER\software\yingqi\cowboy\Screenmanager Resolution Width_hxxxxx`
 
