@@ -1,44 +1,43 @@
-For now only Virtua Cop 3 can be played on Cxbx-Reloaded (even with a few sound/graphics/hangs bugs)  
-Aiming is correct in windowed or fullscreen mode
-
-Last tested with Cxbx-Reloaded build c9fe07a (Nov  29 2021)
+## Wild West Shoutout
+This game is a Unity-based arcade game, and the usual hooking procedures of DemulShooter have been replaced by a Unity pluggin to install so that the game can be accessed by DemulShooter :
 
 ### Usage :
 
-1. Open Cxbx-Reloaded and go to `Settings` -> `Config Input` and add a controller (MS GamePad for example) for Player1 and Player2
+1. Unpack the game (do not use any modified dll, especially **_Assembly-CSharp.dll_**, as this can cause issues)
 
-2. Configure `START` button as well as `X` gamepad button (Change Weapon) for both controllers.
+2. Run DemulShooter_GUI and navigate to the Wild West Shootout tab page.
 
-3. Run Demulshooter for this game :  
-`DemulShooter.exe -target=chihiro -rom=vcop3`
+3. Select the folder in which the CowBoy.exe is unpack and install the DemulShooter Unity plugin.
 
-4. Run Cxbx-Reloaded with the following command line (No need for calibration in game) :  
-`Cxbx.exe /load [_path_to_vc3.xbe_]`
-  
-### Controls :
+4. You can also set the system keys to add P1 & P2 coins, and to enter TEST MENU
+    
+5. Run the game
+
+6. Wait for the window to be visible and **_only after_** run DemulShooter. This will be corrected later so that it can be run anytime (after or before) : 
+`DemulShooter.exe -target=coastal -rom=wws`
+
+
+### Controls:
 
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Cxbx-Reloaded Controls</b>
+    <td colspan="4" align="center"><b>Block King Ball Shooter</b>
   </tr>  
   <tr>
-    <td align="center"><b>ROM</b></td>
-    <td align="center"><b>LEFT CLIK</b></td>
-    <td align="center"><b>MIDDLE CLICK</b></td>
-    <td align="center"><b>RIGHT CLICK</b></td>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
   </tr>  
-  <tr>
-    <td>vcop3</td>
+<tr>
+     <td><b>Action</b></td>
     <td align="center">Trigger</td>
-    <td align="center">Bullet Time</td>
+    <td align="center">/</td>
     <td align="center">Reload</td>
   </tr>  
 </table>
 
-### Misc. Notes :
-  
-* **Do not open Cxbx.exe window alone, to load and run the rom from within : this won't work with DemulShooter !**  
-* You can configure Dpad Up, Dpad Down, and Back buttons for the emulator controller, these key will be used to navigate in TEST mode (vc3_t.xbe) but for now the emulator is not saving changed settings.  
-* The game may crash on some computers at the end of the second level.
-
+### Misc. Notes:
+* Once in TEST MENU, navigate with `Q` and `D` keyboard keys, and save with `S`(be carefull of QWERTY/AZERTY mapping)  
+* All TEST MENU settings can be used, except gun calibration (this will have no impact)
 
