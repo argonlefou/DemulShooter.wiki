@@ -21,7 +21,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Block King Ball Shooter</b>
+    <td colspan="4" align="center"><b>Wild West Shootout</b>
   </tr>  
   <tr>
     <td><b>Mouse Buttons</b></td>
