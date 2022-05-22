@@ -237,7 +237,7 @@ There are 2 different versions available of this game :
 - The other one was a Global VR game (Fright Fear Land)  
   
 Here's a link to a patching  utility for FFL/HauntedMuseum 2 : use it to open the `game.exe` file and know which version you have :  
-[https://github.com/argonlefou/FearLand_NoCrosshair_Patcher/releases](FFL+HM2_NoCrosshair_Patcher)  
+[FFL+HM2_NoCrosshair_Patcher](https://github.com/argonlefou/FearLand_NoCrosshair_Patcher/releases)
   
 This part of the Wiki is focusing with Taito Type X version (Haunted Museum. A few different binaries are available and supported :  
 <table>
