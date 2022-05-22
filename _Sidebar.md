@@ -44,4 +44,4 @@
   * [The House of the Dead II](./Windows-games#the-house-of-the-dead-ii)
   * [The House of the Dead III](./Windows-games#the-house-of-the-dead-iii)
   * [The House of the Dead : Overkill](./Windows-games#the-house-of-the-dead--overkill)  
-* [Known bugs](./Known-bugs)
+* [Debugging](./Debugging)
