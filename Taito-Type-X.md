@@ -247,7 +247,7 @@ This part of the Wiki is focusing with Taito Type X version (Haunted Museum. A f
     <td align="center"><b>Game version</b></td>
     <td align="center"><b>Binary name</b></td>
     <td align="center"><b>MD5 Checksum</b></td>
-    <td align="center"><b>No CrosshaiR patch compatible</b></td>
+    <td align="center"><b>No Crosshair patch compatible</b></td>
   </tr>  
   <tr>
     <td align="center">v1.01 JPN - Dump #1</td>
