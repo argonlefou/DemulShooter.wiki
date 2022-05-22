@@ -232,8 +232,57 @@ off-screen trigger, making the change of weapon impossible...
 <br/><br/>
 
 ## Haunted Museum 2
-There are 2 available dumps of this game, one was a Taito game and the other (Fright Fear Land) was a Global VR game.  
-You can find on the DemulShooter’s thread (http://forum.arcadecontrols.com/index.php/topic,149714.0.html) a link to a patching  utility for FFL/HauntedMuseum 2...use it to open the `game.exe` file and know which version you have.
+There are 2 different versions available of this game : 
+- One was a Taito game (Haunted Museum 2) 
+- The other one was a Global VR game (Fright Fear Land)  
+  
+You can find on the DemulShooter’s thread (http://forum.arcadecontrols.com/index.php/topic,149714.0.html) a link to a patching  utility for FFL/HauntedMuseum 2 : use it to open the `game.exe` file and know which version you have.  
+  
+This part of the Wiki is focusing with Taito Type X version (Haunted Museum. A few different binaries are available and supported :  
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Haunted Museum 2 binaries</b>
+  </tr>  
+  <tr>
+    <td align="center"><b>Game version</b></td>
+    <td align="center"><b>Binary name</b></td>
+    <td align="center"><b>MD5 Checksum</b></td>
+    <td align="center"><b>No CrosshaiR patch compatible</b></td>
+  </tr>  
+  <tr>
+    <td align="center">v1.01 JPN - Dump #1</td>
+    <td align="center">game.exe</td>
+    <td align="center">ede2a10fe37221d3994f31553b3a4ef5</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr> 
+  <tr>
+    <td align="center">v1.01 JPN - Dump #2</td>
+    <td align="center">game.exe</td>
+    <td align="center">fb493eda4cbc8a0866fa733fb784f0e5</td>
+    <td align="center">:x:</td>
+  </tr>
+  <tr>
+    <td align="center">Jconfig 1.6, v1.00 BGR</td>
+    <td align="center">game_v1.00_BGR</td>
+    <td align="center">9b5567bda69941923feb3f2e05619c68</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr> 
+  <tr>
+    <td align="center">Jconfig 1.6, v1.01 JPN Dump #1</td>
+    <td align="center">game_v1.01_JPN</td>
+    <td align="center">264d671b83282a09701b27f2249c5d0d</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr> 
+  <tr>
+    <td align="center">Jconfig 1.6, v1.01 JPN Dump #2</td>
+    <td align="center">game_v1.01_JPN_v2</td>
+    <td align="center">0e8f49eb448ff7c9bd448940a53ac16a</td>
+    <td align="center">:x:</td>
+  </tr>   
+</table>  
+
+**The game binary must be named to `game.exe` for DemulShooter to be able to hook it !**
+
 
 ### Usage :
 
