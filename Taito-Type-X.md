@@ -264,19 +264,19 @@ This part of the Wiki is focusing with Taito Type X version (Haunted Museum. A f
   </tr>
   <tr>
     <td align="center">Jconfig 1.6, v1.00 BGR</td>
-    <td align="center">game_v1.00_BGR</td>
+    <td align="center">game_v1.00_BGR.exe</td>
     <td align="center">9b5567bda69941923feb3f2e05619c68</td>
     <td align="center">:heavy_check_mark:</td>
   </tr> 
   <tr>
     <td align="center">Jconfig 1.6, v1.01 JPN Dump #1</td>
-    <td align="center">game_v1.01_JPN</td>
+    <td align="center">game_v1.01_JPN.exe</td>
     <td align="center">264d671b83282a09701b27f2249c5d0d</td>
     <td align="center">:heavy_check_mark:</td>
   </tr> 
   <tr>
     <td align="center">Jconfig 1.6, v1.01 JPN Dump #2</td>
-    <td align="center">game_v1.01_JPN_v2</td>
+    <td align="center">game_v1.01_JPN_v2.exe</td>
     <td align="center">0e8f49eb448ff7c9bd448940a53ac16a</td>
     <td align="center">:x:</td>
   </tr>   
