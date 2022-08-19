@@ -1,3 +1,13 @@
+**Input support for Teknoparrot is now deprecated, as they added their own internal RawInput handling for multiples devices.**
+
+**DemulShooter can still be used to get game outputs without messing with Teknoparrot inputs by using the `-noinput` option :**  
+`DemulShooter.exe -target=lindbergh -rom=hotd4 -noinput` 
+<br>  
+ 
+# 
+
+
+DemulShooter's input hack can still be used with older version of TeknoParrot, but there is no plan to update it to follow newest releases :  
 Last version of TeknoParrot tested : 1.0.0.287
 
 ### Usage :
