@@ -18,6 +18,7 @@ DemulShooter.exe is a command line based executable :
 | `globalvr`      | Global VR Games    |
 | `lindbergh`     | TeknoParrot Loader |
 | `model2`        | Model2 Emulator v1.1a |
+| `rawthrill`     | TeknoParrot Loader |
 | `ringwide`      | TeknoParrot Loader |
 | `ttx`           | Taito Type X Games |
 | `windows`       | Windows Games      |
@@ -91,6 +92,13 @@ DemulShooter.exe is a command line based executable :
 | `rchase2`       | Railchase 2        |
 | `vcop`          | Virtua Cop         |
 | `vcop2`         | Virtua Cop 2       |
+
+#### For RawThrill:
+
+| -rom=           | Game               | 
+| -------------   |-------------       |
+| `aa`            | Aliens Armageddon |
+| `ts`      | Terminator Salvation        |
 
 #### For RingWide:
 
