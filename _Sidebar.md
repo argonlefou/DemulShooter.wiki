@@ -17,6 +17,8 @@
 * [Model2](./Model2)
 * [Namco ES3](./Namco-ES3)
 * [RawThrill](./Raw-Thrill)
+  * [Aliens Armageddon](./Raw-Thrill#aliens--armageddon)
+  * [Terminator Salvation](./Raw-Thrill#terminator-salvation)  
 * [RingWide](./RingWide)
   * [Let's Go Island](./RingWide#lets-go-island)
   * [Let's Go Island 3D](./RingWide#lets-go-island-3d)
