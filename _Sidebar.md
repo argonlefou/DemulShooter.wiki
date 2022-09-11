@@ -16,6 +16,7 @@
 * [Lindbergh](./Lindbergh)
 * [Model2](./Model2)
 * [Namco ES3](./Namco-ES3)
+* [RawThrill](./Raw-Thrill)
 * [RingWide](./RingWide)
   * [Let's Go Island](./RingWide#lets-go-island)
   * [Let's Go Island 3D](./RingWide#lets-go-island-3d)
