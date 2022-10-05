@@ -157,16 +157,16 @@ All IDs higher than 1000 will be custom generated outputs.
   <tr>
     <td align="center">lupinsho</td>
     <td align="center">:heavy_check_mark:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
   </tr>  
   <tr>
     <td align="center">manicpnc</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_minus_sign:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_minus_sign:</td>
   </tr>  
@@ -182,15 +182,15 @@ All IDs higher than 1000 will be custom generated outputs.
     <td align="center">ninjaslt</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
   </tr>  
   <tr>
     <td align="center">pokasuka</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
+    <td align="center">:heavy_minus_sign:</td>
+    <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_minus_sign:</td>
   </tr>  
