@@ -42,8 +42,8 @@
  
 * As a standalone, DemulShooter will only be able to support mouse-alike devices (lightguns....), analog guns or gamepad won't work.  
 * As a standalone, original outputs are not enabled by the game (lights, recoil) but you can still use DemulShooter's custom outputs.  
-* By default, a right-mouse button event can cause the game to permanent-fire machinegun. To avoid such a thing (by accidentaly trigerring the lightgun out of screen and - generally - sending a right click input) you can comment the following line in "TC5\Engine\Config\BaseInput.ini":  
-;Bindings=(Name="RightMouseButton",Command="AltFire")
+* By default, a right-mouse button event can cause the game to permanent-fire machinegun. To avoid such a thing (by accidentaly trigerring the lightgun out of screen and - generally - sending a right click input) you can comment the following line in `TC5\Engine\Config\BaseInput.ini`:  
+`;Bindings=(Name="RightMouseButton",Command="AltFire")`
 
 <br/><br/>  
 
