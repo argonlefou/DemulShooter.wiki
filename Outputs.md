@@ -188,7 +188,7 @@ All IDs higher than 1000 will be custom generated outputs.
   </tr>  
   <tr>
     <td align="center">pokasuka</td>
-    <td align="center">:heavy_minus_sign:</td>
+    <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_minus_sign:</td>
