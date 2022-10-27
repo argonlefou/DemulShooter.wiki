@@ -40,6 +40,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 </table>
 
 ### Misc. Notes:
-* Credits Keys are `C`,`V`,`B`,`N` for P1...P4
+* Credits Keys are `C`, `V`, `B`, `N` for P1...P4
 * Start Keys are `Numpad1`, `Numpad2`, `Numpad3`, `Numpad4` for P1...P4
 * Operator Menu can be accessed with the Key `O`, use `Numpad1`, `Numpad2`, `Numpad3` to navigate and save
+* Quit with `ESC`
