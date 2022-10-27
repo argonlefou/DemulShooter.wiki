@@ -9,7 +9,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 
 3. Select the folder in which the `Game.exe` is unpacked and install the DemulShooter Unity plugin.
 
-4. Go back to the game folder, run `RabbidsHollywood_Operator.exe` to set display options.  
+4. Go back to the game folder, run `RabbidsHollywood_Operator.exe` to set display options.  (You may have to run the game once if the Registry Key is not found)
 
 5. Optionnal : if your release can't save operator menu options, use the `RabbidsHollywood_Operator.exe` to set them.
     
