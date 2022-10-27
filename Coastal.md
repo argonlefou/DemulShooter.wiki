@@ -5,7 +5,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 
 1. Unpack the game (do not use any modified dll, especially **_Assembly-CSharp.dll_**, as this can cause issues)
 
-2. Run DemulShooter_GUI and navigate to the Wild West Shootout tab page.
+2. Run DemulShooter_GUI and navigate to the `Wild West Shootout` tab page.
 
 3. Select the folder in which the CowBoy.exe is unpack and install the DemulShooter Unity plugin.
 
