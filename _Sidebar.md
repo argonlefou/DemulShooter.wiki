@@ -5,6 +5,8 @@
   * [DemulShooter.exe](./Usage#demulshooterexe-command-line-usage)  
   * [DemulShooterX64.exe](./Usage#demulshooterx64exe-command-line-usage)  
 * [Outputs](./Outputs)
+* [Adrenalile Amusement Games](./Adrenaline-Amusement-Arcade)
+  * [Rabbids Hollywood Arcade](./Adrenaline-Amusement-Arcade#rabbids-hollywood-arcade)
 * [Coastal](./Coastal)
   * [Wild West Shootout](./Coastal#wild-west-shoutout)
 * [Chihiro](./Chihiro)
