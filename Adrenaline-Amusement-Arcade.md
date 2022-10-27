@@ -15,7 +15,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
     
 6. Run the game
 
-6. Run DemulShooterfor this game : 
+6. Run DemulShooter for this game :   
 `DemulShooterX64.exe -target=aagames -rom=rha`
 
 
