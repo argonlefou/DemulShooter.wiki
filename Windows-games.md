@@ -278,14 +278,7 @@ or :
 
 * A No-Crosshair patch is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0  
 
-* By default, the game automatically reload your gun when you shoot your last bullet.  
-To make it behave like a real arcade game, use the `-noautoreload` option : once your clip is empty, you'll have to use the reload button.
-
-* By default, guns are displayed and moving during gameplay.  
-To hide them like it is in the arcade game, use the `-noguns` option in the command line
-
-* DemulShooter adds one hardcoded key to insert Coins : Keyboard Key [5]  
-Please make sure you don’t choose this key for anything else in the game’s keyboard configuration..
+* For an Arcade-oriented experience (no registry needed, no guns displayed, no auto reload, credits handling, etc....), use my [Arcade Mod](https://github.com/argonlefou/Hotd3pc_ArcadeMod). It's 100% compatible with demulshooter, as long as you set both player controls as Keyboard.
 
 <br/><br/>
 
