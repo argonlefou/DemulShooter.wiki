@@ -16,7 +16,7 @@ DemulShooter.exe is a command line based executable :
 | `demul07a`      | Demul 0.7a 180428  |
 | `dolphin5`      | Dolphin x64 v5.0   |
 | `globalvr`      | Global VR Games    |
-| `konami`        | KOONAMI Arcade     |
+| `konami`        | KONAMI Arcade      |
 | `lindbergh`     | TeknoParrot Loader |
 | `model2`        | Model2 Emulator v1.1a |
 | `rawthrill`     | TeknoParrot Loader |
