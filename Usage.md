@@ -152,10 +152,8 @@ DemulShooter.exe is a command line based executable :
 
 `-ddinumber` --> Dolphin's DirectInput number for P2 device (optional, default = 2)  
 `-ipcinputs` --> Enable Inter Process Communication with DemulShooter to read gun data from another program
-`-noautofire` --> Disable ingame auto-fire (Sega Golden Gun only)  
-`-noautoreload` --> Disable ingame auto-reload when last bullet is fired in hod3pc  
+`-noautofire` --> Disable ingame auto-fire (Sega Golden Gun only)   
 `-nocrosshair` --> Hide in-game crosshair (for “Reload” on windows and "Rambo" on Lindbergh)  
-`-noguns` --> Hide guns display in hod3pc during gameplay (just like real arcade machine)  
 `-noinput` --> Disable input hacks on game (used to play games natively but with DemulShooters outputs)
 `-noresize` --> Fix demul bug (exiting fullscreen when shooting upper left corner). This will block all mouse inputs to Demul GUI (menus, etc...)  
 `-widescreen` --> Demul widescreen hack, works for some games.  
