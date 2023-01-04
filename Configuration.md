@@ -61,7 +61,7 @@ See the [Outputs section](./Outputs) for more details.
 
 
 ## config.ini  
-This is the config filecreated by the GUI on save. There are some settings that can only be changed by editing the text file manually :  
+This is the config filecreated by the `DemulShooterGUI.exe` on save. There are some settings that can only be changed by editing the text file manually :  
 
 * `OpGhost_EnableFreeplay`  
 Set to `True` or `False` to Enable/Disable Freeplay in Operation Ghost game (TTX)  
