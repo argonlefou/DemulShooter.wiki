@@ -63,14 +63,14 @@ See the [Outputs section](./Outputs) for more details.
 ## config.ini  
 This is the config filecreated by the GUI on save. There are some settings that can only be changed by editing the text file manually :  
 
-`OpGhost_EnableFreeplay`  
+* `OpGhost_EnableFreeplay`  
 Set to `True` or `False` to Enable/Disable Freeplay in Operation Ghost game (TTX)  
-<br>
-`OpGhost_CreditsToStart`, `OpGhost_CreditsToContinue`, `OpGhost_CoinsByCredits`  
+
+* `OpGhost_CreditsToStart`, `OpGhost_CreditsToContinue`, `OpGhost_CoinsByCredits`  
 Put the desired number for Operation Ghost game (TTX)  
-<br>
-`HookTimeout`  
-Put the maximum time (in second) you want DemulShooter to wait for the target game to succesfully hook before it closes itself.
-If the value is `0`, it will wait forever.
+
+* `HookTimeout`  
+Put the maximum time (in second) you want DemulShooter to wait for the target game to succesfully hook before it closes itself.  
+If the value is `0`, it will wait forever.  
 Usefull when running some tests to avoid manually closing DemulShooter in the system tray....
     
