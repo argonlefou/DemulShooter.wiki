@@ -16,6 +16,7 @@ DemulShooter.exe is a command line based executable :
 | `demul07a`      | Demul 0.7a 180428  |
 | `dolphin5`      | Dolphin x64 v5.0   |
 | `globalvr`      | Global VR Games    |
+| `konami`        | KOONAMI Arcade     |
 | `lindbergh`     | TeknoParrot Loader |
 | `model2`        | Model2 Emulator v1.1a |
 | `rawthrill`     | TeknoParrot Loader |
@@ -71,6 +72,13 @@ DemulShooter.exe is a command line based executable :
 | -------------   |-------------                            |
 | `aliens`        |Aliens Extermination (2nd dump, x86 and x64, dongle check removed) |
 | `fearland`      |Fright Fear Land                         |
+
+
+#### For KONAMI Arcade:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `wartran`       |Wartran Troopers |
     
 #### For Lindbergh:
 
