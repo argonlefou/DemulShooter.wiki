@@ -175,11 +175,25 @@ DemulShooterX64.exe is a command line based executable :
 ### Supported [target] :
 | -target=        | Software           | 
 | -------------   |-------------       |
+| `aagames`       | Adrenalime Amusements    |
+| `alls`          | SEGA Amusement Linkage Live System|
 | `es3`           | Namco ES3 System     |
-| `seganu`        | Sega Nu (Teknoparrot)      |
+| `seganu`        | Sega Nu      |
 
 
 ### Supported [rom] :
+
+#### For Adrenaline Amusements:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `rha`           | Rabbids Hollywood Arcade                |
+
+#### For SEGA Amusement Linkage Live System:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `hodsd`           | House of the Dead : Scarlet Dawn      |
 
 #### For Namco ES3:
 
