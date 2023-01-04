@@ -1,6 +1,6 @@
 Multiple versions of Demul are supported, for users stuck with windows XP and an older version of Demul for example.  
 Latest version of Demul (07a) using DX11 is the best to use if you can !  
-The latest supported build of the emulator is Demul 0.7a 180428  
+The latest supported build of the emulator is Demul0.7a 280418  (sometimes found as Demul 0.7a 180428)
 You don't have to change anything about your controls in PadDemul pluggin settings (just be sure to set Player2 Start button, it's empty by default)
 
 ### Usage :
