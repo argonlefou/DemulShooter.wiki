@@ -15,6 +15,8 @@
 * [Global VR](./Global-VR)
   * [Aliens: Extermination (dehasped release)](./Global-VR#aliens--extermination-dehasped-release)
   * [Fright Fear Land](./Global-VR#fright-fear-land)
+* [KONAMI Arcade](./KONAMI-Arcade)
+  * [Wartran Troopers](./Global-VR#wartran-troopers)
 * [Lindbergh](./Lindbergh)
 * [Model2](./Model2)
 * [Namco ES3](./Namco-ES3)
