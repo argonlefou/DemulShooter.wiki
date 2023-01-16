@@ -174,7 +174,7 @@ All IDs higher than 1000 will be custom generated outputs.
     <td align="center">:heavy_check_mark:</td>
   </tr>  
   <tr>
-    <td align="center">hotd2</td>
+    <td align="center">hotd2[o][p]</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
@@ -206,7 +206,7 @@ All IDs higher than 1000 will be custom generated outputs.
     <td align="center">:heavy_check_mark:</td>
   </tr>  
   <tr>
-    <td align="center">ninjaslt</td>
+    <td align="center">ninjaslt[a][j][u]</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
