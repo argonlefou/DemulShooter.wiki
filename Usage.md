@@ -207,7 +207,7 @@ DemulShooterX64.exe is a command line based executable :
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
-| `claychal`      | Sega Clay Challenge (Demul 0.7a only)   |
+| `claychal`      | Sega Clay Challenge  |
 | `confmiss`      | Confidential Mission   |
 | `deathcox`      | Death Crimson OX   |
 | `hotd2`         | House of The Dead II (US)   |
@@ -215,16 +215,22 @@ DemulShooterX64.exe is a command line based executable :
 | `hotd2p`        | House of The Dead II (Prototype)   |
 | `lupinsho`      | Lupin the Third (the shooting)   |
 | `mok`           | The Maze of the kings   |
-| `ninjaslt`      | Ninja Assault (World) (Demul 0.582 and +)   |
-| `ninjaslta`     | Ninja Assault (Asia) (Demul 0.582 and +)   |
-| `ninjasltj`     | Ninja Assault (Japan) (Demul 0.582 and +)   |
-| `ninjasltu`     | Ninja Assault (US) (Demul 0.582 and +)   |
+| `ninjaslt`      | Ninja Assault (World)    |
+| `ninjaslta`     | Ninja Assault (Asia)    |
+| `ninjasltj`     | Ninja Assault (Japan)   |
+| `ninjasltu`     | Ninja Assault (US) |
 
 #### For Sega Nu:
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
-| `lma`         | Luigi Mansion Arcade                           |
+| `lma`         | Luigi Mansion Arcade                           |  
+
+#### For Windows:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `hotdra`      | House of the Dead : Remake (Arcade Plugin)  |
 
     
 ### Supported [options] :
