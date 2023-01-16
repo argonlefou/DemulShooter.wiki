@@ -285,7 +285,7 @@ or :
 ## The House of The Dead : Overkill
 This game can be played in Typing of the dead : Overkill  
 Use demulshooter only to be able to add Credits with the keyboard key [5]  
-To be able tu play with credit, you first have to finish the campaign and unlock Director's Cut mode  
+To be able to play with credit, you first have to finish the campaign and unlock Director's Cut mode  
 
 * A No-Crosshair patch is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0  
 
@@ -293,7 +293,7 @@ To be able tu play with credit, you first have to finish the campaign and unlock
 <br/><br/>
 
 ## The House of The Dead : Remake  (Arcade Plugin)
-The original game release is not compatible with lightguns or multiplayer.
+The original game release is not compatible with lightguns or multiplayer.  
 Use the Arcade Mod plugin I made for this game to be able to use DemulShooterX64 with it.
 
 ### Usage :
