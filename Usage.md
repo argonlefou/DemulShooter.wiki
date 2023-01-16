@@ -207,7 +207,6 @@ DemulShooterX64.exe is a command line based executable :
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
-| `claychal`      | Sega Clay Challenge  |
 | `confmiss`      | Confidential Mission   |
 | `deathcox`      | Death Crimson OX   |
 | `hotd2`         | House of The Dead II (US)   |
