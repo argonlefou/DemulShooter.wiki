@@ -257,7 +257,7 @@ All IDs higher than 1000 will be custom generated outputs.
 <br>
 <table>
   <tr>
-     <td colspan="6" align="center"><b>KONAMI Arcade</b></td>
+     <td colspan="6" align="center"><b>Flycast Games</b></td>
   </tr>
   <tr>
     <td></td>
@@ -273,13 +273,61 @@ All IDs higher than 1000 will be custom generated outputs.
     <td>Ammo</td>
   </tr>
   <tr>
-    <td align="center">wartran</td>
+    <td align="center">claychal</td>
+    <td align="center">:heavy_minus_sign:</td>
+    <td align="center">:x:</td>
+    <td align="center">:heavy_minus_sign:</td>
+    <td align="center">:heavy_minus_sign:</td>
+    <td align="center">:x:</td>
+  </tr>  
+  <tr>
+    <td align="center">confmis</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
-  </tr> 
+  </tr>  
+  <tr>
+    <td align="center">deathcox</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr>  
+  <tr>
+    <td align="center">hotd2</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr>  
+  <tr>
+    <td align="center">lupinsho</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr>   
+  <tr>
+    <td align="center">mok</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr>  
+  <tr>
+    <td align="center">ninjaslt</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr>     
 </table>
 <br>
 <table>
@@ -315,6 +363,33 @@ All IDs higher than 1000 will be custom generated outputs.
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
   </tr>
+</table>
+<br>
+<table>
+  <tr>
+     <td colspan="6" align="center"><b>KONAMI Arcade</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>        
+    <td colspan="4" align="center"><b>Custom Outputs</b></td>
+  </tr>
+  <tr>   
+    <td><b>-rom</b></td>
+    <td><b>Genuine Outputs</b></td>    
+    <td>Recoil</td>
+    <td>Dammage</td>
+    <td>Life</td>
+    <td>Ammo</td>
+  </tr>
+  <tr>
+    <td align="center">wartran</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr> 
 </table>
 <br>
 <table>
@@ -670,10 +745,10 @@ All IDs higher than 1000 will be custom generated outputs.
   <tr>
     <td align="center">gsoz</td>
     <td align="center">:heavy_check_mark:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
   </tr>  
   <tr>
     <td align="center">hmuseum</td>
@@ -781,5 +856,13 @@ All IDs higher than 1000 will be custom generated outputs.
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
-  </tr>    
+  </tr>   
+<tr>
+    <td align="center">hotdra</td>
+    <td align="center">:heavy_minus_sign:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr>  
 </table>
