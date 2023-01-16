@@ -293,7 +293,8 @@ To be able tu play with credit, you first have to finish the campaign and unlock
 <br/><br/>
 
 ## The House of The Dead : Remake  (Arcade Plugin)
-
+The original game release is not compatible with lightguns or multiplayer.
+Use the Arcade Mod plugin I made for this game to be able to use DemulShooterX64 with it.
 
 ### Usage :
 1. Install the game and the arcade plugin.
