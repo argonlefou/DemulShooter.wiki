@@ -12,6 +12,7 @@
 * [Chihiro](./Chihiro)
 * [Demul](./Demul)
 * [Dolphin](./Dolphin)
+* [Flycast](./Flycast)
 * [Global VR](./Global-VR)
   * [Aliens: Extermination (dehasped release)](./Global-VR#aliens--extermination-dehasped-release)
   * [Fright Fear Land](./Global-VR#fright-fear-land)
