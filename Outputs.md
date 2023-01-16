@@ -271,14 +271,6 @@ All IDs higher than 1000 will be custom generated outputs.
     <td>Dammage</td>
     <td>Life</td>
     <td>Ammo</td>
-  </tr>
-  <tr>
-    <td align="center">claychal</td>
-    <td align="center">:heavy_minus_sign:</td>
-    <td align="center">:x:</td>
-    <td align="center">:heavy_minus_sign:</td>
-    <td align="center">:heavy_minus_sign:</td>
-    <td align="center">:x:</td>
   </tr>  
   <tr>
     <td align="center">confmis</td>
