@@ -38,6 +38,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 </table>
 
 ### Misc. Notes:
+* Use `-nocrosshair` option in DemulShooterX64 command line to remove crosshairs
 * Credits Keys are `C`, `V`, `B`, `N` for P1...P4
 * Start Keys are `Numpad1`, `Numpad3`, `Numpad7`, `Numpad9` for P1...P4
 * Operator Menu can be accessed with the Key `O`, use `Numpad1`, `Numpad2`, `Numpad3` to navigate and save
