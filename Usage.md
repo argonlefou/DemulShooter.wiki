@@ -178,7 +178,9 @@ DemulShooterX64.exe is a command line based executable :
 | `aagames`       | Adrenalime Amusements    |
 | `alls`          | SEGA Amusement Linkage Live System|
 | `es3`           | Namco ES3 System     |
+| `flycast`       | Flycast v2.0|
 | `seganu`        | Sega Nu      |
+| `windows`       | Windows games
 
 
 ### Supported [rom] :
@@ -200,6 +202,23 @@ DemulShooterX64.exe is a command line based executable :
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
 | `tc5`           | Time Crisis 5                         |
+
+#### For Flycast v2.0:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `claychal`      | Sega Clay Challenge (Demul 0.7a only)   |
+| `confmiss`      | Confidential Mission   |
+| `deathcox`      | Death Crimson OX   |
+| `hotd2`         | House of The Dead II (US)   |
+| `hotd2o`        | House of The Dead II   |
+| `hotd2p`        | House of The Dead II (Prototype)   |
+| `lupinsho`      | Lupin the Third (the shooting)   |
+| `mok`           | The Maze of the kings   |
+| `ninjaslt`      | Ninja Assault (World) (Demul 0.582 and +)   |
+| `ninjaslta`     | Ninja Assault (Asia) (Demul 0.582 and +)   |
+| `ninjasltj`     | Ninja Assault (Japan) (Demul 0.582 and +)   |
+| `ninjasltu`     | Ninja Assault (US) (Demul 0.582 and +)   |
 
 #### For Sega Nu:
 
