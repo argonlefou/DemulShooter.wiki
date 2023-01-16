@@ -288,3 +288,39 @@ Use demulshooter only to be able to add Credits with the keyboard key [5]
 To be able tu play with credit, you first have to finish the campaign and unlock Director's Cut mode  
 
 * A No-Crosshair patch is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0  
+
+
+<br/><br/>
+
+## The House of The Dead : Remake  (Arcade Plugin)
+
+
+### Usage :
+1. Install the game and the arcade plugin.
+
+2. Configure the plugin `Input Type` option to `MULTIPLAYER` for DemulSHooter compatibility.
+
+2. Run the game
+
+4. Run DemulShooterX64 for this game:  
+`DemulShooter.exe -target=windows -rom=hotdra`
+
+### Controls :
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>House Of The Dead : Remake Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+</table>
