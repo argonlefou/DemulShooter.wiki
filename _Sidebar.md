@@ -52,5 +52,5 @@
   * [The House of the Dead II](./Windows-games#the-house-of-the-dead-ii)
   * [The House of the Dead III](./Windows-games#the-house-of-the-dead-iii)
   * [The House of the Dead : Overkill](./Windows-games#the-house-of-the-dead--overkill)  
-  * [The House of the Dead : Remake (Arcade Plugin)](./Windows-games#the-house-of-the-dead--remake--arcade-plugin)  
+  * [The House of the Dead : Remake](./Windows-games#the-house-of-the-dead--remake--arcade-plugin)  
 * [Debugging](./Debugging)
