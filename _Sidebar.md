@@ -7,6 +7,7 @@
 * [Outputs](./Outputs)
 * [Adrenalile Amusement Games](./Adrenaline-Amusement-Arcade)
   * [Rabbids Hollywood Arcade](./Adrenaline-Amusement-Arcade#rabbids-hollywood-arcade)
+  * [Tomb Raider Arcade](./Adrenaline-Amusement-Arcade#tomb-raider-arcade)
 * [Coastal](./Coastal)
   * [Wild West Shootout](./Coastal#wild-west-shoutout)
 * [Chihiro](./Chihiro)
