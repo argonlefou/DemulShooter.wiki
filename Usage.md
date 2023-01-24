@@ -190,6 +190,7 @@ DemulShooterX64.exe is a command line based executable :
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
 | `rha`           | Rabbids Hollywood Arcade                |
+| `tra`           | Tomb Raider Arcade                |
 
 #### For SEGA Amusement Linkage Live System:
 
