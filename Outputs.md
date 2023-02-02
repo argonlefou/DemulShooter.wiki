@@ -67,7 +67,15 @@ All IDs higher than 1000 will be custom generated outputs.
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_minus_sign:</td>
-  </tr> 
+  </tr>
+<tr>
+    <td align="center">tra</td>
+    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_minus_sign:</td>
+  </tr>  
 </table>
 <br>
 <table>
