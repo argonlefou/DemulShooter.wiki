@@ -46,7 +46,8 @@ DemulShooter.exe is a command line based executable :
 | `braveff`       | Brave Fire fighters (Demul 0.7a Only)   |
 | `claychal`      | Sega Clay Challenge (Demul 0.7a only)   |
 | `confmiss`      | Confidential Mission   |
-| `deathcox`      | Death Crimson OX   |
+| `deathcox`      | Death Crimson OX (USA)   |
+| `deathcoxo`     | Death Crimson OX (JAP)  |
 | `hotd2`         | House of The Dead II (US)   |
 | `hotd2o`        | House of The Dead II   |
 | `hotd2p`        | House of The Dead II (Prototype)   |
