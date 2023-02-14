@@ -10,7 +10,8 @@ Compatible with [Flycast v2.0 stable](https://github.com/flyinghead/flycast/rele
 
 2. Run Flycast and the load the game
 
+See [DemulShooter Outputs wiki](https://github.com/argonlefou/DemulShooter/wiki/Outputs) for supported games.  
+<br>
+### Note:  
 Please use the proper `-target` values for multi-region roms :  
 `DemulShooterX64.exe -target=flycast -rom=ninjasltu` if you are running `ninjasltu` rom (Ninja Assault, US)
-
-See [DemulShooter Outputs wiki](https://github.com/argonlefou/DemulShooter/wiki/Outputs) for supported games.
