@@ -106,14 +106,17 @@ You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with
 ### Usage :
 1. Unzip the game and make sure it’s working correctly (audio & video codecs)
 
-2. Open the game MINIGUN.INI file make sure you have :  
+2. Open the game `MINIGUN.INI` file make sure you have :  
 `JVSENABLE 0`  
 `GUNENABLE 0`  
 
-3. Run DemulShooter for this game :  
+3. If using JConfig version of the game, make sure this line is removed from the `MINIGUN.INI` file:  
+`GUN_NUM_FAKE		0` 
+
+4. Run DemulShooter for this game :  
 `DemulShooter.exe -target=ttx -rom=gattack4`
 
-2. Just run game.exe and play, no need for calibration.
+5. Just run game.exe and play, no need for calibration.
 
 ### Controls:
 
