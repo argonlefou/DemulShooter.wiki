@@ -138,6 +138,13 @@ You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with
   </tr>  
 </table>
 
+
+### Misc. Notes:
+
+* Standalone game keys :
+- `1` `2` `3` `4` = P1 START.....P4 START 
+- `S` = SERVICE ( = COIN)
+- `ESC` = TEST
 <br/><br/>
 
 ## Gundam : Spirit of Zeon
