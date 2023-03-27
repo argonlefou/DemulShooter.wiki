@@ -87,6 +87,7 @@ DemulShooter.exe is a command line based executable :
 | -------------   |-------------                            |
 | `2spicy`         | Too Spicy|              |
 | `hotd4`         | House of the dead 4|              |
+| `hotd4sp`         | House of the dead 4 : Special|              |
 | `lgj`         | Let's Go Jungle|              |
 | `lgjsp`         | Let's Go Jungle Special|              |
 | `rambo`         | Rambo|              |
