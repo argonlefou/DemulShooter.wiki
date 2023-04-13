@@ -183,6 +183,7 @@ DemulShooterX64.exe is a command line based executable :
 | `es3`           | Namco ES3 System     |
 | `flycast`       | Flycast v2.0|
 | `seganu`        | Sega Nu      |
+| `unis`          | UNIS Technology     |
 | `windows`       | Windows games
 
 
@@ -228,6 +229,12 @@ DemulShooterX64.exe is a command line based executable :
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
 | `lma`         | Luigi Mansion Arcade                           |  
+
+#### For UNIS:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `nha`           | Night Hunter Arcade                     |  
 
 #### For Windows:
 
