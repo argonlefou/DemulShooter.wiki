@@ -72,6 +72,7 @@ DemulShooter.exe is a command line based executable :
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
 | `aliens`        |Aliens Extermination (2nd dump, x86 and x64, dongle check removed) |
+| `farcry`        |Far Cry : Paradise Lost                        |
 | `fearland`      |Fright Fear Land                         |
 
 
