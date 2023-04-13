@@ -51,6 +51,27 @@ Enter the `TEST` menu, go to `SYSTEM TESTS MENU` > `GUN TEST & CALIBRATE` and fo
 
 <br/><br/>
 
+## Far Cry : Paradise
+There is no DemulShooter support for inputs, only outputs are supported and working with Teknoparrot.  
+
+### Usage :
+
+1. Unpack/configure the game TeknoParrot
+
+2. Run DemulShooter for this game:  
+`DemulShooter.exe -target=globalvr -rom=farcry`
+    
+7. Play the game
+
+
+### Notes:  
+  
+Custom Recoil output sounds like "weird" as it's firing on a non-constant rythm :  
+- Original Motor output is triggered that same way (it was controlling a rumble motor so I guess they had no need to synch solenoid)  
+- Bullets triggered in game are also synched on this weird-non-constant rate so there is no way to do better... 
+
+<br/><br/>
+
 ## Fright Fear Land
 This is the same game than Taito Type X → Haunted Museum 2  
 [See that game's wiki page](./Taito-Type-X#haunted-museum-2) for detailed informations.
