@@ -19,7 +19,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Tomb Raider</b>
+    <td colspan="4" align="center"><b>Night Hunter</b>
   </tr>  
   <tr>
     <td><b>Mouse Buttons</b></td>
