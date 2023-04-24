@@ -76,5 +76,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 </table>
 
 ### Misc. Notes:
+* Using higher resolution than 1920x1080 has been reported buggy with the aim stuck in a part of the screen (will be addressed later)
 * Using smaller resolution then the native 1920x1080 may cause ennemies to not be visible sometimes, out of the screen boudaries.  
 * Choosing `MOUSE` as `Input Mode` in `InputPlugin_Config.exe` will make simple mouse (and so, lightguns) work without DemulShooter. But both player will be controlled at the same time and outputs won't be enabled.
+* Use <kbd>alt</kbd>+<kbd>f4</kbd> to quit the game
