@@ -727,7 +727,7 @@ All IDs higher than 1000 will be custom generated outputs.
     <td>Ammo</td>
   </tr>
   <tr>
-    <td align="center">dea4</td>
+    <td align="center">de4d</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:x:</td>
