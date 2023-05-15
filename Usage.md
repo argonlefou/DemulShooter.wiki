@@ -182,6 +182,7 @@ DemulShooterX64.exe is a command line based executable :
 | `alls`          | SEGA Amusement Linkage Live System|
 | `es3`           | Namco ES3 System     |
 | `flycast`       | Flycast v2.0|
+|  `rpcs3`       | System 357 (rpcs3-gun v0.0.27)|
 | `seganu`        | Sega Nu      |
 | `unis`          | UNIS Technology     |
 | `windows`       | Windows games
@@ -223,6 +224,14 @@ DemulShooterX64.exe is a command line based executable :
 | `ninjaslta`     | Ninja Assault (Asia)    |
 | `ninjasltj`     | Ninja Assault (Japan)   |
 | `ninjasltu`     | Ninja Assault (US) |
+ 
+#### For Flycast v2.0:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `de4d`      | Dark Escape 4D   |
+| `deadstorm`      | Deadstorm Pirates : Special Edition   |
+| `sailorz`         | Sailor Zombies   |  
 
 #### For Sega Nu:
 
