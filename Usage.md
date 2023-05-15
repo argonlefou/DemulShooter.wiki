@@ -225,7 +225,7 @@ DemulShooterX64.exe is a command line based executable :
 | `ninjasltj`     | Ninja Assault (Japan)   |
 | `ninjasltu`     | Ninja Assault (US) |
  
-#### For Flycast v2.0:
+#### For RPCS3:
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
