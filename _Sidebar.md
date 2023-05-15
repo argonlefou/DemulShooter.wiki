@@ -37,6 +37,7 @@
   * [House of the Dead : Scarlet Dawn](./SEGA-ALLS#house-of-the-dead--scarlet-dawn)
 * [SEGA Nu](./SEGA-Nu)
   * [Luigi's Mansion Arcade](./SEGA-Nu)
+* [System 357](./System-357)
 * [Taito Type X](./Taito-Type-X)
   * [Block King Ball Shooter](./Taito-Type-X#block-king-ball-shooter)
   * [Elevator Action: Death Parade](./Taito-Type-X#elevator-action-death-parade)
