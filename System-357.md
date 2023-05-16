@@ -14,10 +14,13 @@ You'll need to point to the emulator main folder.
 
 4. On the same `DemulShooter_GUI.exe` page, set the needed emulator's Buttons
 
-5. Run DemulShooterX64 for for the wanted rom. For example :  
-`DemulShooterX64.exe -target=rpcs3 -rom=de4d`
+6. Run the game by using `rpcs3-gun.exe`. It's better to wait for the game to have started completely before running DemulShooter 
 
-6. Run corresponding game by using `rpcs3-gun.exe`. No calibration is needed.
+5. Run DemulShooterX64 for for the wanted rom. For example :  
+`DemulShooterX64.exe -target=rpcs3 -rom=de4d`  
+No calibration is needed.
+
+
 
 ### Controls :
 
@@ -55,3 +58,5 @@ You'll need to point to the emulator main folder.
 
 * Patching the PPU Cache simply blocks the game from receivng original RPCS3 inputs data so that DemulShooter can inject it's own.  
 To revert back to the original game, simply remove/recreate PPU cache
+
+* Running DemulShooter **_before_** starting Dead Space Pirate will cause it to hang on a black screen. Other games will work whether DemulShooter is started after or before
