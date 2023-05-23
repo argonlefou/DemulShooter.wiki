@@ -9,7 +9,7 @@ The latest compatible version is `rpcs3-gun.exe` 0.0.27-local_build Alpha.
 
 2. Run the game once, and let the emulator create the PPU Cache for the game. Close the game when it's done.
 
-3. Run De `DemulShooter_GUI.exe`, select `System 357` page in the menu and click the desired button to patch the game.  
+3. Run `DemulShooter_GUI.exe`, select `System 357` page in the menu and click the desired button to patch the game.  
 You'll need to point to the emulator main folder.
 
 4. On the same `DemulShooter_GUI.exe` page, set the needed emulator's Buttons
