@@ -382,6 +382,14 @@ All IDs higher than 1000 will be custom generated outputs.
     <td>Life</td>
     <td>Ammo</td>
   </tr>
+<tr>
+    <td align="center">hcv</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr>
   <tr>
     <td align="center">wartran</td>
     <td align="center">:heavy_check_mark:</td>
