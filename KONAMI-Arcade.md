@@ -57,7 +57,9 @@ This game is normally played with a whip-alike controller (more like a Wiimote).
 
 * There are no SFX played in the game. Known bug.
 
-* You can set many options in the `setting.csv` file : resolution, fullscreen, level select, secret character, etc...
+* You can set many options in the `setting.csv` file : resolution, fullscreen, region, level select, secret character, etc...  
+
+* Other settings can be changed and saved from TEST menu (coin, language)
 <br><br>
 # Wartran Troopers
 
