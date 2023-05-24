@@ -19,7 +19,7 @@
   * [Far Cry : Paradise Lost](./Global-VR#far-cry--paradise)
   * [Fright Fear Land](./Global-VR#fright-fear-land)
 * [KONAMI Arcade](./KONAMI-Arcade)
-  * [Castlevania : The Arcade](./castlevania--the-arcade)
+  * [Castlevania : The Arcade](./KONAMI-Arcadecastlevania--the-arcade)
   * [Wartran Troopers](./KONAMI-Arcade#wartran-troopers)
 * [Lindbergh](./Lindbergh)
 * [Model2](./Model2)
