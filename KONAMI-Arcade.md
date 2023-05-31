@@ -68,7 +68,6 @@ This game is normally played with a whip-alike controller (more like a Wiimote).
 In the current state, the game needs a second screen to run succesfully (otherise, it will crash past the level select screen), even if only the Player1 side of screen will be visible.    
 It's possible to simulate a virtual screen thanks to [https://www.amyuni.com/downloads/usbmmidd_v2.zip](usbmmidd) tool.  
 Finally, it's still necessary to also use DgVoodoo and tweak it a little depending on your computer to be able to display the game correctly. 
-Player2 side is still unavailable for now.  
 
 
 
