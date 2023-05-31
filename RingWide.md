@@ -141,9 +141,9 @@ This is my preference but it’s optionnal...
 
 ### Misc. Notes :
 
-*You can sassign a separate key for the ACTION command in DemulShooter_GUI
+* You can sassign a separate key for the ACTION command in DemulShooter_GUI
 
-*Operation G.H.O.S.T is working without JConfig. Just open the `gs2.ini` file and change the following lines to :  
+* Operation G.H.O.S.T is working without JConfig. Just open the `gs2.ini` file and change the following lines to :  
 `EnableJvs=0`  
 `EnableAMLib=0`  
 `EnableLedBoard=0`  
@@ -151,7 +151,7 @@ This is my preference but it’s optionnal...
 <br> 
 You can then run the game (the original `gs2.exe`) as a standalone, without the need of JConfig. 
   
-*Be aware that without JVS emulation enabled, the game won't activate outputs (Recoil, etc...)*  
+* Be aware that without JVS emulation enabled, the game won't activate outputs (Recoil, etc...)*  
      
 Operation G.H.O.S.T original keys control are :  
 
@@ -174,7 +174,7 @@ Last JConfig version tested : _**DreamRaiders_2020_01_09**_
 2. Set your Start, Service, and other buttons as needed in Jconfig.  
 DemulShooter will handle Axis and Triggers buttons so you can leave them empty.  
 
-3. Go to JConfig “Settings” and make sure “Mouse Active” is unchecked.  
+3. Go to JConfig `Settings` and make sure `Mouse Active` is unchecked.  
 This does not prevent DemulShooter to work but if the mouse is active it will stay captured in the window and it may be disturbing later if some kind of wrapping/full-screen program is created.  
 This is my preference but it’s optionnal...
 
@@ -215,7 +215,7 @@ Last JConfig version tested : _**GoldenGun_2020_01_09**_
 2. Set your Start, Service, and other buttons as needed in Jconfig.  
 DemulShooter will handle Axis and Triggers buttons so you can leave them empty.  
 
-3. Go to JConfig “Settings” and make sure “Mouse Active” is unchecked.  
+3. Go to JConfig `Settings` and make sure `Mouse Active` is unchecked.  
 This does not prevent DemulShooter to work but if the mouse is active it will stay captured in the window and it may be disturbing later if some kind of wrapping/full-screen program is created.  
 This is my preference but it’s optionnal...
 
