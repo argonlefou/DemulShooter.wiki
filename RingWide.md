@@ -148,9 +148,9 @@ This is my preference but it’s optionnal...
 `EnableAMLib=0`  
 `EnableLedBoard=0`  
 `EnableInputDevices=1`  
-<br> 
+
 You can then run the game (the original `gs2.exe`) as a standalone, without the need of JConfig. 
-  
+
 * Be aware that without JVS emulation enabled, the game won't activate outputs (Recoil, etc...)*  
      
 Operation G.H.O.S.T original keys control are :  
