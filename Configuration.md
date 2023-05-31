@@ -12,7 +12,7 @@ Use this utility to :
 ## DemulShooter_GUI.exe  
 This software will display a very simple GUI. You can access a few pages with the dropdown list :
     
-# P1 Config / P2 Config / P3 Config / P4 Config :  
+### P1 Config / P2 Config / P3 Config / P4 Config :  
 To choose devices to use for each player.
 Only devices supporting RawInput data will be listed (such as Aimtrak, ArcadeGuns, Act Labs guns, HID compatible devices....).  
 If a HID device is selected, you will be able to configure buttons used to simulate left/middle/right clicks in games as well as desired axis for X and Y.   
