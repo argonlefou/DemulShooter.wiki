@@ -48,6 +48,10 @@ This game is normally played with a whip-alike controller (more like a Wiimote).
   <tr>
     <td align="center">TEST</td>
     <td align="center"><kbd>9</kbd>
+  </tr> 
+  <tr>
+    <td align="center">SERVICE</td>
+    <td align="center"><kbd>0</kbd>
   </tr>   
   <td align="center">COIN</td>
     <td align="center"><kbd>5</kbd>
