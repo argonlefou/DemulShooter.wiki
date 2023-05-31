@@ -62,7 +62,7 @@ Last JConfig version tested : _**LetsGoIsland3D_2020_01_13**_
 2. Set your Start, Service, and other buttons as needed in Jconfig.  
 DemulShooter will handle Axis and Triggers buttons so you can leave them empty.  
 
-3. Go to JConfig “Settings” and make sure “Mouse Active” is unchecked.  
+3. Go to JConfig `Settings` and make sure `Mouse Active` is unchecked.  
 This does not prevent DemulShooter to work but if the mouse is active it will stay captured in the window and it may be disturbing later if some kind of wrapping/full-screen program is created.  
 This is my preference but it’s optionnal...
 
@@ -96,15 +96,6 @@ This is my preference but it’s optionnal...
 ## Operation G.H.O.S.T
 Last JConfig version tested : _**OperationG.H.O.S.T_2020_01_09**_  
 
-### Coins configuration :  
-
-DemulShooter can change the *COINS* settings for that game.  
-As there is no GUI option available yet, you can just edit DemulShooter's `config.ini` and modify these values :  
-`OpGhost_EnableFreeplay`  
-`OpGhost_CreditsToStart`  
-`OpGhost_CreditsToContinue`  
-`OpGhost_CoinsByCredits`    
-
 ### Usage :
 
 1. Unpack the game and Jconfig files, and run the `JconfigOG.exe`
@@ -112,11 +103,11 @@ As there is no GUI option available yet, you can just edit DemulShooter's `confi
 2. Set your Start, Service, and other buttons as needed in Jconfig.  
 DemulShooter will handle Axis and gameplay buttons so you can leave them empty.  
 
-3. Go to JConfig “Settings” and make sure “Mouse Active” is unchecked.  
+3. Go to JConfig `Settings` and make sure `Mouse Active` is unchecked.  
 This does not prevent DemulShooter to work but if the mouse is active it will stay captured in the window and it may be disturbing later if some kind of wrapping/full-screen program is created.  
 This is my preference but it’s optionnal...
 
-4. Still in JConfig “Settings”, make sure “JVS emulation” is checked.  
+4. Still in JConfig `Settings`, make sure `JVS emulation` is checked.  
 
 5. Open the `gs2.ini` file and change the following lines to :  
 `EnableJvs=1`  
@@ -150,7 +141,9 @@ This is my preference but it’s optionnal...
 
 ### Misc. Notes :
 
-Operation G.H.O.S.T is working without JConfig. Just open the `gs2.ini` file and change the following lines to :  
+*You can sassign a separate key for the ACTION command in DemulShooter_GUI
+
+*Operation G.H.O.S.T is working without JConfig. Just open the `gs2.ini` file and change the following lines to :  
 `EnableJvs=0`  
 `EnableAMLib=0`  
 `EnableLedBoard=0`  
