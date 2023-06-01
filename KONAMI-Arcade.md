@@ -29,7 +29,7 @@ This game is normally played with a whip-alike controller (more like a Wiimote).
      <td><b>Action</b></td>
     <td align="center">Yellow Button</td>
     <td align="center">Red Button</td>
-    <td align="center">Red Button</td>
+    <td align="center">/</td>
   </tr>  
 </table>
 
