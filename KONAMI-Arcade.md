@@ -99,7 +99,7 @@ Overwise, if you want to use a pedal system to hide (like Time Crisis series), r
      <td><b>Action</b></td>
     <td align="center">Trigger</td>
     <td align="center">Option</td>
-    <td align="center"></td>
+    <td align="center">/</td>
   </tr>  
 </table>
 
