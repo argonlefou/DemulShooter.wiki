@@ -1,7 +1,7 @@
 Flycast is the new generation NAOMI emulator, and comes with native RawInput support for lightguns and multiplayer.  
 Using DemulShooterX64 with Flycast will just fetch Outputs and will have no effect on the input system.
 
-Compatible with [Flycast v2.0 stable](https://github.com/flyinghead/flycast/releases/tag/v2.0) 
+Compatible with [Flycast v2.1 stable](https://github.com/flyinghead/flycast/releases/tag/V2.1)
 
 ### Usage :
 
