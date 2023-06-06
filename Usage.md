@@ -243,6 +243,7 @@ DemulShooterX64.exe is a command line based executable :
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
+| `eai`           | Elevator Action Invasion                |
 | `nha`           | Night Hunter Arcade                     |  
 
 #### For Windows:
