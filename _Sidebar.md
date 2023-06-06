@@ -50,6 +50,7 @@
   * [Music Gun Gun ! 2](./Taito-Type-X#music-gun-gun-2)
   * [Silent Hill: The Arcade](./Taito-Type-X#silent-hill--the-arcade)
 * [UNIS Technology](./UNIS-Technology)
+  * [Elevator Action Invasion](./UNIS-Technology#elevator-action-invasion)
   * [Night Hunter](./UNIS-Technology#night-hunter)
 * [Windows Games](./Windows-games)
   * [Art Is Dead](./Windows-games#art-is-dead)
