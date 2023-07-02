@@ -15,7 +15,7 @@ You don't have to change anything about your controls in Model2 settings.
 to:  
 `DrawCross=0`  
 
-4. If you want to use crosshairs, just install custom crosshairs with LUA scripts (see [Configuration wiki page](./Configuration))  
+4. If you want to use crosshairs, just install custom crosshairs with LUA scripts (see [Configuration wiki page](./Configuration#m2emulator-))  
 
 5. Run DemulShooter for model2 and the wanted rom. For example :  
 `DemulShooter.exe -target=model2 -rom=bel`
