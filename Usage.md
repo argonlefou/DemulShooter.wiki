@@ -254,12 +254,13 @@ DemulShooterX64.exe is a command line based executable :
 
     
 ### Supported [options] :
-
+| option          | description | 
+| -------------   |-------------|
 |`-ipcinputs` | Enable Inter Process Communication with DemulShooterX64 to read gun data from another program  |
-`-noinput` --> Disable input hacks on game (used to play games natively but with DemulShooters outputs)  
-`-nocrosshair` --> Hide in-game crosshair (Only for Unity-based Games);
-`-usesinglemouse --> Use standard mouse instead of Lightguns");
-`-v` --> Verbose ON (debug information written to a text file)  
+|`-noinput` | Disable input hacks on game (used to play games natively but with DemulShooters outputs)  |  
+|`-nocrosshair` | Hide in-game crosshair (Only for Unity-based Games)  |
+|`-usesinglemouse | Use it if your selected device is a standard mouse instead of Lightgun |
+|`-v` | Verbose ON (debug information written to a text file)  |  
 
 ### Exemple :  
 `DemulShooterX64.exe -target=seganu -rom=lma -v`
