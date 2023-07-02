@@ -152,15 +152,17 @@ DemulShooter.exe is a command line based executable :
 
     
 ### Supported [options] :
-
-`-ddinumber` --> Dolphin's DirectInput number for P2 device (optional, default = 2)  
-`-ipcinputs` --> Enable Inter Process Communication with DemulShooter to read gun data from another program
-`-noautofire` --> Disable ingame auto-fire (Sega Golden Gun only)   
-`-nocrosshair` --> Hide in-game crosshair (for “Reload” on windows and "Rambo" on Lindbergh)  
-`-noinput` --> Disable input hacks on game (used to play games natively but with DemulShooters outputs)
-`-noresize` --> Fix demul bug (exiting fullscreen when shooting upper left corner). This will block all mouse inputs to Demul GUI (menus, etc...)  
-`-widescreen` --> Demul widescreen hack, works for some games.  
-`-v` --> Verbose ON (debug information written to a text file)  
+| option          | description | 
+| -------------   |-------------|
+|`-ddinumber`|Dolphin's DirectInput number for P2 device (optional, default = 2)  |
+|`-ipcinputs`|Enable Inter Process Communication with DemulShooter to read gun data from another program|
+|`-noautofire`|Disable ingame auto-fire (Sega Golden Gun only)   |
+|`-nocrosshair`|Hide in-game crosshair (for “Reload” on windows and "Rambo" on Lindbergh)  |
+|`-noinput`|Disable input hacks on game (used to play games natively but with DemulShooters outputs)|
+|`-noresize`|Fix demul bug (exiting fullscreen when shooting upper left corner). This will block all mouse inputs to Demul GUI (menus, etc...)|  
+|`-usesinglemouse` | Use it if your selected device is a standard mouse instead of Lightgun |
+|`-widescreen`|Demul widescreen hack, works for some games.  |
+|`-v`|Verbose ON (debug information written to a text file) | 
 
 ### Exemple :  
 `DemulShooter.exe -target=demul07a -rom=confmiss -noresize -widescreen -v`
@@ -259,7 +261,7 @@ DemulShooterX64.exe is a command line based executable :
 |`-ipcinputs` | Enable Inter Process Communication with DemulShooterX64 to read gun data from another program  |
 |`-noinput` | Disable input hacks on game (used to play games natively but with DemulShooters outputs)  |  
 |`-nocrosshair` | Hide in-game crosshair (Only for Unity-based Games)  |
-|`-usesinglemouse | Use it if your selected device is a standard mouse instead of Lightgun |
+|`-usesinglemouse` | Use it if your selected device is a standard mouse instead of Lightgun |
 |`-v` | Verbose ON (debug information written to a text file)  |  
 
 ### Exemple :  
