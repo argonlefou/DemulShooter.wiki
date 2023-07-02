@@ -148,14 +148,11 @@ Standalone game keys :
 <br/><br/>
 
 ## Gundam : Spirit of Zeon
-All information regarding the correct installation of the game will be found here : 
-http://www.emuline.org/topic/818-gundam-zion-taito-typex-released/
 
 ### Usage :
 
 1. Install the game and make sure it's working correctly.  
 If you want to play with the Dual Screen modified exe, you'll have to add the following custom resolution to your computer : 1280x480  
-If you can't, you'll have to try and rely on GameLoader All RH, knowing that it can mess with DemulShooter
 
 2. If you want to play like the arcade game (you're hiding when the gun is pointed out of the screen), jump to step 3.  
 Overwise, if you want to use a pedal system to hide (like Time Crisis series), run the GUI window of DemulShooter and activate the pedal mode in the Gundam tab. You can choose a keyboard key for the pedal.  If you're using an arcade panel or a joystick, you can simulate later the selected pedal key with AutoHotkey
@@ -197,13 +194,30 @@ Overwise, if you want to use a pedal system to hide (like Time Crisis series), r
   </tr>  
 </table>
 
+<table>
+  <tr>
+    <td align="center"><b>Keyboard Button</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>F2</kbd></td>
+    <td colspan="3" align="center">TEST</td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>F7</kbd></td>
+    <td colspan="3" align="center">SERVICE</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>5</kbd></td>
+    <td colspan="3" align="center">COIN</td>
+  </tr>
+</table>
+
 ### Misc. Notes:
 
 * If you run the original exe you'll see that I remapped mouse buttons controls. This is on purpose :  
 right-click was originally used to switch to bazooka but on most configuration, right-click on Aimtrak is set to
 off-screen trigger, making the change of weapon impossible...
-* I couldn't make the "axe hit" work (simultaneous buttons push in Arcade) with DemulShooter
-* F2 = TEST / F7 = SERVICE
 
 <br/><br/>
 
