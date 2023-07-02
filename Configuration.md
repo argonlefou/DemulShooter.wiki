@@ -19,9 +19,8 @@ If a HID device is selected, you will be able to configure buttons used to simul
 If a Lightgun/mouse device is selected, you will be able to configure keyboard keys to act as MiddleClick or RightClick. The main purpose is to allow One-Button-Aimtrak users (usually set to LeftClick/RightClick) to acces MiddleClick/RightClick functions.    
 <br>
 Since DemulShooter 11.0, you can now select a regular mouse in the device list : you won't see the cursor move in the left box but you can use activated buttons to select the proper mouse. You will then need to add `-useSingleMouse` option to your command to be able to use it properly in game.
-<br>
-**NOTE : You can use a regular mouse for any player, but all players having a simple mouse will share the same axis values. So this is not possible to have multiplayer with one or many mouse.**  
-$${\color{red}Welcome \space \color{lightblue}To \space \color{orange}Stackoverflow}$$
+<br> 
+$${\color{red}**NOTE : You can use a regular mouse for any player, but all players having a simple mouse will share the same axis values. So this is not possible to have multiplayer with one or many mouse.** }$$
 
      
 * #### Calibration (Act Labs Lightguns):  
