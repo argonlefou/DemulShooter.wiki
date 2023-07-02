@@ -169,6 +169,8 @@ You can set  TRIGGER, OFFSCREEN and GUN BUTTON but they will no longer work with
   </tr>
 </table>
 
+<br/><br/> 
+
 ## Gundam : Spirit of Zeon
 
 ### Usage :
