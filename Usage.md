@@ -154,6 +154,7 @@ DemulShooter.exe is a command line based executable :
 ### Supported [options] :
 | option          | description | 
 | -------------   |-------------|
+|`-UseSingleMouse`| Enable the use of a regular mouse (no lightgun) |
 |`-ddinumber`|Dolphin's DirectInput number for P2 device (optional, default = 2)  |
 |`-ipcinputs`|Enable Inter Process Communication with DemulShooter to read gun data from another program|
 |`-noautofire`|Disable ingame auto-fire (Sega Golden Gun only)   |
@@ -258,7 +259,7 @@ DemulShooterX64.exe is a command line based executable :
 ### Supported [options] :
 | option          | description | 
 | -------------   |-------------|
-|`-UseSingleMouse`| Enable the use of a regular mouse (no lightgun)
+|`-UseSingleMouse`| Enable the use of a regular mouse (no lightgun) |
 |`-ipcinputs` | Enable Inter Process Communication with DemulShooterX64 to read gun data from another program  |
 |`-noinput` | Disable input hacks on game (used to play games natively but with DemulShooters outputs)  |  
 |`-nocrosshair` | Hide in-game crosshair (Only for Unity-based Games)  |
