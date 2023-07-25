@@ -258,6 +258,7 @@ DemulShooterX64.exe is a command line based executable :
 ### Supported [options] :
 | option          | description | 
 | -------------   |-------------|
+|`-UseSingleMouse`| Enable the use of a regular mouse (no lightgun)
 |`-ipcinputs` | Enable Inter Process Communication with DemulShooterX64 to read gun data from another program  |
 |`-noinput` | Disable input hacks on game (used to play games natively but with DemulShooters outputs)  |  
 |`-nocrosshair` | Hide in-game crosshair (Only for Unity-based Games)  |
