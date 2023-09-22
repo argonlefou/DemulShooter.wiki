@@ -289,6 +289,10 @@ To be able to play with credit, you first have to finish the campaign and unlock
 
 * A No-Crosshair patch is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0  
 
+1. Run the game
+
+2. Run DemulShooterX64 for this game:  
+`DemulShooterX64.exe -target=windows -rom=hotdra`
 
 <br/><br/>
 
