@@ -292,7 +292,7 @@ To be able to play with credit, you first have to finish the campaign and unlock
 1. Run the game
 
 2. Run DemulShooter for this game:  
-`DemulShooter.exe -target=windows -rom=hotdo`
+`DemulShooter.exe -target=windows -rom=hodo`
 
 <br/><br/>
 
