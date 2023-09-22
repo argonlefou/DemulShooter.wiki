@@ -285,14 +285,13 @@ or :
 ## The House of The Dead : Overkill
 This game can be played in Typing of the dead : Overkill  
 Use demulshooter only to be able to add Credits with the keyboard key [5]  
-To be able to play with credit, you first have to finish the campaign and unlock Director's Cut mode  
-
-* A No-Crosshair patch is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0  
-
+To be able to play with credit, you first have to finish the campaign and unlock Director's Cut mode   
 1. Run the game
 
 2. Run DemulShooterX64 for this game:  
-`DemulShooterX64.exe -target=windows -rom=hotdra`
+`DemulShooterX64.exe -target=windows -rom=hotdo`
+
+* A No-Crosshair patch is available here : http://forum.arcadecontrols.com/index.php?topic=149714.0  
 
 <br/><br/>
 
