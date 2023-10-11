@@ -149,8 +149,7 @@ This is the “Cover Mode Sensibility” : the more you put it to the right, the
 
 ## Operation Wolf Returns
 This game is working well with a mouse and/or joypads, but does not nativelly work with Absolute Positionning devices like light guns.  
-Use `DemulShooterx64.exe` to fix aiming and use local coop if wanted.  
-bviously, only the non-VR version of the game is supported.  
+Use `DemulShooterx64.exe` to fix aiming and use local coop if wanted (Oviously, only the non-VR version of the game is supported).    
 
 ### Usage :
 
