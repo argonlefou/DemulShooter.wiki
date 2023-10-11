@@ -56,6 +56,7 @@
   * [Art Is Dead](./Windows-games#art-is-dead)
   * [Heavy Fire Afghanistan](./Windows-games#heavy-fire-afghanistan)
   * [Heavy Fire Shattered Spear](./Windows-games#heavy-fire-shattered-spear)
+  * [Operation Wolf Returns](./Windows-games#operation-wolf-returns)
   * [Reload](./Windows-games#reload)
   * [The House of the Dead II](./Windows-games#the-house-of-the-dead-ii)
   * [The House of the Dead III](./Windows-games#the-house-of-the-dead-iii)
