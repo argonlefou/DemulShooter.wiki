@@ -190,6 +190,7 @@ Only the trigger and the reload action will be disabled and overwritten by Demul
 ### Misc. Notes :
 * Main menu is hardcoded to be used with mouse, so both controller (if they are mouse-based) will control menus at the same time.  
 * Mounted gun or joystick-based controller will need a mouse or keyboard keys to navigate the main menu.   
+* Only tested with the COG version.
 
 <br><br>
 
