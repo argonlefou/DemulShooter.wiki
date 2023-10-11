@@ -147,6 +147,52 @@ This is the “Cover Mode Sensibility” : the more you put it to the right, the
 
 <br/><br/>
 
+## Operation Wolf Returns
+This game is working well with a mouse and/or joypads, but does not nativelly work with Absolute Positionning devices like light guns.  
+Use `DemulShooterx64.exe` to fix aiming and use local coop if wanted.  
+bviously, only the non-VR version of the game is supported.  
+
+### Usage :
+
+1. Copy the content of DemulShooter's subdirectory `\Unity\OperationWolfReturn` to the base directory of the game, where `OperationWolf.exe` is located
+
+2. Run DemulShooter for the game :  
+`DemulShooter.exe -target=windows -rom=hfa2p`  
+
+3. Then run the game
+
+
+### Controls : 
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Reload Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">Change Weapon</td>
+    <td align="center">Reload</td>
+  </tr>  
+</table>
+
+DemulShooter custom added control :   
+<kbd>F</kbd> : Grenade for Player 2
+
+Every other control is to be configured in the game's options as you like.  
+Only the trigger and the reload action will be disabled and overwritten by Demulshooter.   
+
+### Misc. Notes :
+* Main menu is hardcoded to be used with mouse, so both controller (if they are mouse-based) will control menus at the same time.  
+* Mounted gun or joystick-based controller will need a mouse or keyboard keys to navigate the main menu.   
+
+<br><br>
+
 ## Reload
 This game is working well with a mouse but is natively not working with Aimtraks.  
 Even if there is a multiplayer mode, it is a turn-per-turn based mode so only 1 lightgun/device is needed.  
