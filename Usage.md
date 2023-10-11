@@ -253,6 +253,7 @@ DemulShooterX64.exe is a command line based executable :
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
+| `opwolfr`      | Operation Wolf Returns  |
 | `hotdra`      | House of the Dead : Remake (Arcade Plugin)  |
 
     
