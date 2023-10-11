@@ -157,15 +157,15 @@ bviously, only the non-VR version of the game is supported.
 1. Copy the content of DemulShooter's subdirectory `\Unity\OperationWolfReturn` to the base directory of the game, where `OperationWolf.exe` is located
 
 2. Run DemulShooter for the game :  
-`DemulShooter.exe -target=windows -rom=hfa2p`  
+`DemulShooterX64.exe -target=windows -rom=opwolfr`  
 
-3. Then run the game
+3. Then run the game using `OperationWolf.exe`
 
 
 ### Controls : 
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Reload Controls</b>
+    <td colspan="4" align="center"><b>Operation Wolf Returns</b>
   </tr>  
   <tr>
     <td><b>Mouse Buttons</b></td>
