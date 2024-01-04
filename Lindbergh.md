@@ -48,6 +48,12 @@ DemulShooter's input hack can still be used with older version of TeknoParrot, a
     <td align="center">Reload</td>
   </tr>  
   <tr>
+    <td>jpark</td>
+    <td align="center">/</td>
+    <td align="center">/</td>
+    <td align="center">/</td>
+  </tr>
+  <tr>
     <td>lgj</td>
     <td align="center">Trigger</td>
     <td align="center">Trigger</td>
