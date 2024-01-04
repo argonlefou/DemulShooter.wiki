@@ -7,8 +7,7 @@
 # 
 
 
-DemulShooter's input hack can still be used with older version of TeknoParrot, but there is no plan to update it to follow newest releases :  
-Last version of TeknoParrot tested : 1.0.0.287
+DemulShooter's input hack can still be used with older version of TeknoParrot, and maybe latest version also. But there is no plan to update it to follow newest releases if inputs are not working anymore
 
 ### Usage :
 
