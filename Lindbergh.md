@@ -77,3 +77,22 @@ DemulShooter's input hack can still be used with older version of TeknoParrot, a
 * If you check "use mouse for gun games" in teknoparrot, START, SERVICE and TEST buttons will be forced to your mouse clicks and whatever controls you choosed in the game's menu will not be used
 
 * Autofire will not work for 2Spicy bevause of Demulshooter, and you won't be able to shoot if you choose to play with the character handling the automatic gun (all others are OK)
+<br><br>
+# Jurassic Park
+ 
+No input support for this game, only outputs are available.    
+
+### Usage :
+
+1. Run DemulShooter for this game:  
+`DemulShooter.exe -target=lindbergh -rom=jpark`
+    
+3. Run the game  
+
+
+
+### Misc. Notes :
+* To get Lamps outputs, make sure to enable them in the game TEST menu : set `System Adjustments` -> `Cabinet lights` to `ON`  
+* Gun 3D models can be removed from screen by setting `Game Adjustments` -> `Enable Weapons Model` to `OFF` int the game TEST menu.
+* To remove reticle and laser sight, use the `-nocrosshair` option in DemulShooter command line.
+<br><br>
