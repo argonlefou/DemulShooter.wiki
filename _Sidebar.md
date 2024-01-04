@@ -23,6 +23,7 @@
   * [Lethal Enforcers 3](./KONAMI-Arcade#lethal-enforcers-3)
   * [Wartran Troopers](./KONAMI-Arcade#wartran-troopers)
 * [Lindbergh](./Lindbergh)
+  * [Jurassic Park](./Lindbergh#jurassic-park)
 * [Model2](./Model2)
 * [Namco ES3](./Namco-ES3)
 * [RawThrill](./Raw-Thrill)
