@@ -81,6 +81,7 @@ DemulShooter.exe is a command line based executable :
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
 | `wartran`       |Wartran Troopers |
+| `wartran`       |Wartran Troopers |
     
 #### For Lindbergh:
 
