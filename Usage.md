@@ -80,7 +80,8 @@ DemulShooter.exe is a command line based executable :
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
-| `wartran`       |Wartran Troopers |
+| `hcv`       |Castlevania : The Arcade |
+| `le3`       |Lethal Enforcers 3 |
 | `wartran`       |Wartran Troopers |
     
 #### For Lindbergh:
