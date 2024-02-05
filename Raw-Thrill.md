@@ -10,8 +10,6 @@ These game have no input support from DemulShooter (Teknoparrot has it's own Raw
 `DemulShooter.exe -target=rawthrill -rom=aa`
 <br><br>
 ## Jurassic Park
- 
-No input support for this game, only outputs are available.    
 
 ### Usage :
 
