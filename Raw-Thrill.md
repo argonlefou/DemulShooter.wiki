@@ -9,7 +9,7 @@ These game have no input support from DemulShooter (Teknoparrot has it's own Raw
 2. Run DemulShooter like this:  
 `DemulShooter.exe -target=rawthrill -rom=aa`
 <br><br>
-# Jurassic Park
+## Jurassic Park
  
 No input support for this game, only outputs are available.    
 
