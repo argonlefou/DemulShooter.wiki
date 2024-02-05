@@ -7,7 +7,7 @@
 2. Run DemulShooter for this game:  
 `DemulShooter.exe -target=gamewax -rom=akuma`
     
-3. Run the game  
+3. Run the `game.exe` to start the game.
 
 ### Controls :
 
