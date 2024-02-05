@@ -41,6 +41,14 @@
     <td align="center">P2 START</td>
     <td align="center"><kbd>E</kbd>
   </tr> 
+<tr>
+    <td align="center">P1 TRIGGER</td>
+    <td align="center"><kbd>Q</kbd>
+  </tr>  
+  <tr>
+    <td align="center">P2 TRIGGER</td>
+    <td align="center"><kbd>D</kbd>
+  </tr> 
   <tr>
     <td align="center">TEST</td>
     <td align="center"><kbd>T</kbd>
@@ -49,8 +57,13 @@
     <td align="center">SERVICE</td>
     <td align="center"><kbd>S</kbd>
   </tr>   
-  <td align="center">COIN</td>
+    <td align="center">COIN</td>
     <td align="center"><kbd>C</kbd>
+  </tr>
+</tr>   
+    <td align="center">EXIT</td>
+    <td align="center"><kbd>HOME</kbd>
+  </tr>
 </table>
 
 ### Misc. Notes :
