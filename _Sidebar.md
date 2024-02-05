@@ -14,7 +14,7 @@
 * [Demul](./Demul)
 * [Dolphin](./Dolphin)
 * [Flycast](./Flycast)
-* [GameWax] (./GameWax)
+* [GameWax](./GameWax)
  * [Akuma Mortis Immortal](./GameWax#akuma-mortis-immortal)
 * [Global VR](./Global-VR)
   * [Aliens: Extermination (dehasped release)](./Global-VR#aliens--extermination-dehasped-release)
