@@ -332,6 +332,33 @@ All IDs higher than 1000 will be custom generated outputs.
 <br>
 <table>
   <tr>
+     <td colspan="6" align="center"><b>GameWax Games</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>        
+    <td colspan="4" align="center"><b>Custom Outputs</b></td>
+  </tr>
+  <tr>   
+    <td><b>-rom</b></td>
+    <td><b>Genuine Outputs</b></td>    
+    <td>Recoil</td>
+    <td>Dammage</td>
+    <td>Life</td>
+    <td>Ammo</td>
+  </tr>
+  <tr>
+    <td align="center">akuma</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr>
+</table>
+<br>
+<table>
+  <tr>
      <td colspan="6" align="center"><b>Global VR Games</b></td>
   </tr>
   <tr>
@@ -440,14 +467,6 @@ All IDs higher than 1000 will be custom generated outputs.
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
-  </tr>
-  <tr>
-    <td align="center">hotdex</td>
-    <td align="center">:heavy_check_mark:</td>
-    <td align="center">:x:</td>
-    <td align="center">:heavy_check_mark:</td>
-    <td align="center">:heavy_check_mark:</td>
-    <td align="center">:heavy_minus_mark:</td>
   </tr>  
   <tr>
     <td align="center">hotd4sp</td>
@@ -457,6 +476,14 @@ All IDs higher than 1000 will be custom generated outputs.
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
   </tr> 
+  <tr>
+    <td align="center">hotdex</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_minus_sign:</td>
+  </tr>  
   <tr>
     <td align="center">lgj</td>
     <td align="center">:heavy_check_mark:</td>
