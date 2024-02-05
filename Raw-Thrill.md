@@ -8,7 +8,24 @@ These game have no input support from DemulShooter (Teknoparrot has it's own Raw
 
 2. Run DemulShooter like this:  
 `DemulShooter.exe -target=rawthrill -rom=aa`
+<br><br>
+# Jurassic Park
+ 
+No input support for this game, only outputs are available.    
 
+### Usage :
+
+1. Run DemulShooter for this game:  
+`DemulShooter.exe -target=lindbergh -rom=jpark`
+    
+3. Run the game  
+
+
+
+### Misc. Notes :
+* To get Lamps outputs, make sure to enable them in the game TEST menu : set `System Adjustments` -> `Cabinet lights` to `ON`  
+* Gun 3D models can be removed from screen by setting `Game Adjustments` -> `Enable Weapons Model` to `OFF` int the game TEST menu.
+* To remove reticle and laser sight, use the `-nocrosshair` option in DemulShooter command line.
 <br><br>
 ## Terminator Salvation:  
 ### Usage :
