@@ -15,7 +15,7 @@
 * [Dolphin](./Dolphin)
 * [Flycast](./Flycast)
 * [GameWax](./GameWax)
- * [Akuma Mortis Immortal](./GameWax#akuma-mortis-immortal)
+  * [Akuma Mortis Immortal](./GameWax#akuma-mortis-immortal)
 * [Global VR](./Global-VR)
   * [Aliens: Extermination (dehasped release)](./Global-VR#aliens--extermination-dehasped-release)
   * [Far Cry : Paradise Lost](./Global-VR#far-cry--paradise)
