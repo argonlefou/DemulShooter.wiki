@@ -31,7 +31,7 @@
 
 <table>
   <tr>
-    <td colspan="2" align="center"><b>Keyboard</b>
+    <td colspan="2" align="center"><b>Native controls on Keyboard (AZERTY)</b>
   </tr>  
   <tr>
     <td align="center">P1 START</td>
