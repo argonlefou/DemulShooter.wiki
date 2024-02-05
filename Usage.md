@@ -15,6 +15,7 @@ DemulShooter.exe is a command line based executable :
 | `demul058`      | Demul 0.582        |
 | `demul07a`      | Demul 0.7a 180428  |
 | `dolphin5`      | Dolphin x64 v5.0   |
+| `gamewax`       | GameWax games      |
 | `globalvr`      | Global VR Games    |
 | `konami`        | KONAMI Arcade      |
 | `lindbergh`     | TeknoParrot Loader |
@@ -67,6 +68,14 @@ DemulShooter.exe is a command line based executable :
 #### For Dolphin:  
 `Parameter not used`
 
+#### For GameWax Games:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `akuma`         |Akuma Mortis Immortal |
+| `farcry`        |Far Cry : Paradise Lost                        |
+| `fearland`      |Fright Fear Land                         |
+
 #### For Global VR Games:
 
 | -rom=           | Game                                    | 
@@ -90,8 +99,8 @@ DemulShooter.exe is a command line based executable :
 | -------------   |-------------                            |
 | `2spicy`         | Too Spicy|              |
 | `hotd4`         | House of the dead 4|              |
-| `hotd4sp`         | House of the dead 4 : Special|              |
-| `jpark`         | Jurassic Park|              |
+| `hotd4sp`         | House of the dead 4 : Special|    
+| `hotdex`         | House of the dead : Ex|            
 | `lgj`         | Let's Go Jungle|              |
 | `lgjsp`         | Let's Go Jungle Special|              |
 | `rambo`         | Rambo|              |
@@ -112,6 +121,7 @@ DemulShooter.exe is a command line based executable :
 | -rom=           | Game               | 
 | -------------   |-------------       |
 | `aa`            | Aliens Armageddon |
+| `jpark`         | Jurassic Park|              |
 | `ts`      | Terminator Salvation        |
 
 #### For RingWide:
