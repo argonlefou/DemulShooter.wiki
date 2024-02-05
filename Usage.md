@@ -73,8 +73,7 @@ DemulShooter.exe is a command line based executable :
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
 | `akuma`         |Akuma Mortis Immortal |
-| `farcry`        |Far Cry : Paradise Lost                        |
-| `fearland`      |Fright Fear Land                         |
+
 
 #### For Global VR Games:
 
