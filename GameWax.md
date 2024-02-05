@@ -13,7 +13,7 @@
 
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Castlevania : The Arcade</b>
+    <td colspan="4" align="center"><b>Akuma </b>
   </tr>  
  <tr>
     <td><b>Mouse Buttons</b></td>
