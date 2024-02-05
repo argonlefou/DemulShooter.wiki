@@ -60,7 +60,7 @@
     <td align="center">COIN</td>
     <td align="center"><kbd>C</kbd>
   </tr>
-</tr>   
+<tr>   
     <td align="center">EXIT</td>
     <td align="center"><kbd>HOME</kbd>
   </tr>
