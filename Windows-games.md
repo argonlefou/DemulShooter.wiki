@@ -44,6 +44,73 @@ LightGun separation is effective only "in-stage", both player can control the cu
 
 <br/><br/>
 
+## Bug Buster
+### Usage :
+
+1.  Install the game, running the `config.exe` program to set controls is not needed.
+
+2.  Run the game
+
+3.  Run DemulShooter for this game:
+    DemulShooter.exe -target=windows -rom=bbusters
+
+
+### Controls :
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Bug Busters</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+  <tr>
+    <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">Reload</td>
+    <td align="center">Reload</td>
+  </tr>  
+  <tr>
+    <td align="center"><b>Keyboard Button</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>1</kbd></td>
+    <td colspan="3" align="center">P1 Start</td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>2</kbd></td>
+    <td colspan="3" align="center">P2 Start</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>5</kbd></td>
+    <td colspan="3" align="center">Add Coin</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>F2</kbd></td>
+    <td colspan="3" align="center">TEST</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>F3</kbd></td>
+    <td colspan="3" align="center">SERVICE</td>
+  </tr>   
+  <tr>
+    <td align="center"><kbd>F12</kbd></td>
+    <td colspan="3" align="center">Exit Game</td>
+  </tr>  
+</table>
+
+### Misc. Notes :
+
+* Use `TEST` button to enter the configuration menu. Then use `SERVICE` button to navigate and `TEST` to select.
+* It is recommended to start the game again after changing menu options. This PC port from the arcade was not meant to use this menu, so bugs can happen when quitting it to get back to the game.
+* Crosshair can be disabled in-game with the `-nocrosshair`  option
+
+<br/><br/>
+
 ## Heavy Fire Afghanistan
 This game is working well with a mouse but is natively not working with Aimtraks.  
 Players 2,3 and 4 can only be played via a Gamepad, but If any Gamepad is detected by the game, this player **HAS TO** play (meaning you can’t play solo if you have a Gamepad plugged).   
