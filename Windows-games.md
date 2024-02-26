@@ -47,7 +47,7 @@ LightGun separation is effective only "in-stage", both player can control the cu
 ## Bug Buster
 ### Usage :
 
-1.  Install the game, running the `config.exe` program to set controls is not needed.
+1.  Install the game, running the `Config.exe` program to set controls is not needed.
 
 2.  Run the game. :warning: **Exe name must be BBPC.exe (not BBCP.patched.exe or aything like this)** :warning:
 
@@ -108,6 +108,7 @@ LightGun separation is effective only "in-stage", both player can control the cu
 * Use `TEST` button to enter the configuration menu. Then use `SERVICE` button to navigate and `TEST` to select.
 * It is recommended to start the game again after changing menu options. This PC port from the arcade was not meant to use this menu, so bugs can happen when quitting it to get back to the game.
 * Crosshair can be disabled in-game with the `-nocrosshair`  option
+* If controls are not working, try to remove the `control.cfg` file if it has been created before
 
 <br/><br/>
 
