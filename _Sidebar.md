@@ -57,6 +57,7 @@
   * [Night Hunter](./UNIS-Technology#night-hunter)
 * [Windows Games](./Windows-games)
   * [Art Is Dead](./Windows-games#art-is-dead)
+  * [Bug Busters](./Windows-games#bug-buster)
   * [Heavy Fire Afghanistan](./Windows-games#heavy-fire-afghanistan)
   * [Heavy Fire Shattered Spear](./Windows-games#heavy-fire-shattered-spear)
   * [Operation Wolf Returns](./Windows-games#operation-wolf-returns)
