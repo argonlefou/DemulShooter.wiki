@@ -152,6 +152,7 @@ DemulShooter.exe is a command line based executable :
 | -rom=           | Game                                            | 
 | -------------   |-------------                                    |
 | `artdead`       | Art Is Dead                                     |
+| `bbusters`      | Bug Busters                                     |
 | `friction`      | Friction                                        |
 | `hfa`           | Heavy Fire Afghanistan                          |
 | `hfa2p`         | Heavy Fire Afghanistan (Dual Player)            |
