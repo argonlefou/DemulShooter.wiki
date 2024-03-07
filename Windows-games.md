@@ -1,3 +1,18 @@
+## Alien Disco Safari
+### Usage :
+    
+1. Run DemulShooter as needed:  
+`DemulShooter.exe -target=windows -rom=ads`
+
+2. Run the game.
+
+### Misc. Notes :
+
+* Only axis are handled, you'll still need a mouse-device to click/select/shoot (analog guns won't work)
+
+<br/><br/>
+
+
 ## Art Is Dead
 ### Usage :
 #### To play Solo mode without crosshair:    
