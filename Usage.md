@@ -153,7 +153,7 @@ DemulShooter.exe is a command line based executable :
 | -------------   |-------------                                    |
 | `ads`           | Alien Disco Safari                              |
 | `artdead`       | Art Is Dead                                     |
-| `bbusters`      | Bug Busters                                     |
+| `bugbust`      | Bug Busters                                     |
 | `friction`      | Friction                                        |
 | `hfa`           | Heavy Fire Afghanistan                          |
 | `hfa2p`         | Heavy Fire Afghanistan (Dual Player)            |
