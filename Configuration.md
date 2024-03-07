@@ -87,7 +87,8 @@ To install the DemulShooter Unity plugin to the game.
 
 * #### Outputs  
 To enable outputs (mostly lamps and recoil).  
-Outputs are compatible with MameHooker, and DemulShooter will simply behave like MAME.  
+ - Choose `Window Message Outputs` to use MameHooker.
+ - Choose `Network Outputs` to use any other software listening to network data. 
 See the [Outputs section](./Outputs) for more details. 
 <br/>
 
