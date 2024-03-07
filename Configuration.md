@@ -88,7 +88,7 @@ To install the DemulShooter Unity plugin to the game.
 * #### Outputs  
 To enable outputs (mostly lamps and recoil).  
  - Choose `Window Message Outputs` to use MameHooker.
- - Choose `Network Outputs` to use any other software listening to network data on localhost:8000 (127.0.0.1:8000)
+ - Choose `Network Outputs` to use any other software listening to network data on localhost:8000 (127.0.0.1:8000)  
 See the [Outputs section](./Outputs) for more details. 
 <br/>
 
