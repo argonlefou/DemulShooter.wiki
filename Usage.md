@@ -151,6 +151,7 @@ DemulShooter.exe is a command line based executable :
 #### Windows Games :
 | -rom=           | Game                                            | 
 | -------------   |-------------                                    |
+| `ads`           | Alien Disco Safari                              |
 | `artdead`       | Art Is Dead                                     |
 | `bbusters`      | Bug Busters                                     |
 | `friction`      | Friction                                        |
