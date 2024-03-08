@@ -29,14 +29,6 @@ You can tweak 2 specific custom outputs in DemulShooter_GUI.exe :
    
 * The duration of the `Dammaged` output (example : how long you want to light a lamp or rumble a motor when you get hit)
 <br><br>
-## Monitoring `Network Outputs`  
-You can use any network tool (such as [Putty](https://www.putty.org/)) to open a telnet connection to DemulShooter while it is running.  
-Use the following settings :  
-- Ip Address : The one of the computer running DemulShooter on your LAN (or `localhost` / `127.0.0.1` if you're on the same machine)
-- TCP Port : 8000
-
-Once connected, you should see in plain text the rom title, and outputs values as text messages.
-<br><br>
 ## Monitoring `Window Message Outputs`  
 Just make sure Mame Hooker is running **BEFORE** DemulShooter, and display Mame Hooker debug window.  
 Then run DemulShooter with the game and outputs will be displayed simply and directly in Mame Hooker window as soon as the game is hooked. 
@@ -44,6 +36,14 @@ Then run DemulShooter with the game and outputs will be displayed simply and dir
 You'll see in Mame Hooker, for each available output for the running game, an ID and a Name.
 All IDs below 1000 will be original/genuine outputs.  
 All IDs higher than 1000 will be custom generated outputs.
+<br><br>
+## Monitoring `Network Outputs`  
+You can use any network tool (such as [Putty](https://www.putty.org/)) to open a telnet connection to DemulShooter while it is running.  
+Use the following settings :  
+- Ip Address : The one of the computer running DemulShooter on your LAN (or `localhost` / `127.0.0.1` if you're on the same machine)
+- TCP Port : 8000
+
+Once connected, you should see in plain text the rom title, and outputs values as text messages.
 <br><br>
 ## Outputs compatibility  
 :x: Not working  
