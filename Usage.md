@@ -122,6 +122,7 @@ DemulShooter.exe is a command line based executable :
 | `aa`            | Aliens Armageddon |
 | `jpark`         | Jurassic Park|              |
 | `ts`      | Terminator Salvation        |
+| `wd`      | Walking Dead        |
 
 #### For RingWide:
 
