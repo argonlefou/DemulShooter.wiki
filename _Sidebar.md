@@ -31,6 +31,7 @@
   * [Aliens Armageddon](./Raw-Thrill#aliens--armageddon)
   * [Jurassic Park](./Raw-Thrill#jurassic-park)
   * [Terminator Salvation](./Raw-Thrill#terminator-salvation)  
+  * [Walking Dead](./Raw-Thrill#walking-dead)
 * [RingWide](./RingWide)
   * [Let's Go Island](./RingWide#lets-go-island)
   * [Let's Go Island 3D](./RingWide#lets-go-island-3d)
