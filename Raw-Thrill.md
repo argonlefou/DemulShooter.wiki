@@ -32,7 +32,7 @@ These game have no input support from DemulShooter (Teknoparrot has it's own Raw
 2. Run DemulShooter like this:  
 `DemulShooter.exe -target=rawthrill -rom=ts`
 <br><br>
-## Walking dead
+## Walking Dead
 
 ### Usage :
 1. Run the game with Teknoparrot  
