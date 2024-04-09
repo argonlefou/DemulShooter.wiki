@@ -40,3 +40,5 @@ These game have no input support from DemulShooter (Teknoparrot has it's own Raw
 2. Run DemulShooter like this:  
 `DemulShooter.exe -target=rawthrill -rom=wd`
 
+### Misc. Notes :
+* To remove reticle and laser sight, use the `-nocrosshair` option in DemulShooter command line.
