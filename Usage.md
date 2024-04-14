@@ -120,7 +120,7 @@ DemulShooter.exe is a command line based executable :
 | -rom=           | Game               | 
 | -------------   |-------------       |
 | `aa`            | Aliens Armageddon |
-| `jpark`         | Jurassic Park|              |
+| `jp`         | Jurassic Park|              |
 | `ts`      | Terminator Salvation        |
 | `wd`      | Walking Dead        |
 
