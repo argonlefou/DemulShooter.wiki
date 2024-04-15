@@ -9,7 +9,7 @@ To help me investigate a bug, please create a DemulShooter log file and share it
 To do so, please follow these steps :   
 * Add a `-v` option in DemulShooter command line (for example : `DemulShooter.exe -target=ttx -rom=hmuseum -v`) 
 * Run the targeted game/emulator  
-* Check that DemulShooter is properly hooked (green icon in the Systray) and move Lightgun(s) on screen for a few seconds before closing everything  
+* Check that DemulShooter is properly hooked (green icon in the Systray) and move Lightgun(s) on screen for a few seconds before closing everything (or if DemulShooter stays red because of hooking issue, just close DemulShooter)    
 * The log file will be present in DemulShooter's folder, the filename will be something like `Debug_2022-05-13_21-27-17.txt`  
 <br>   
 
