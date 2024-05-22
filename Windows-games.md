@@ -134,7 +134,7 @@ Use DemulShooterX64 to read those outputs with MameHooker.
 ### Usage :
 1. Install the game and the arcade plugin.
 
-2. Copy the content of DemulShooter's `\Unity\DCOP\`` directory to the main game folder, where the `DCOP.exe` file is located.
+2. Copy the content of DemulShooter's `\Unity\DCOP\` directory to the main game folder, where the `DCOP.exe` file is located.
 
 2. Run the game
 
