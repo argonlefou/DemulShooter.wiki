@@ -127,6 +127,24 @@ LightGun separation is effective only "in-stage", both player can control the cu
 
 <br/><br/>
 
+## DCOP
+This game is available on Steam and has some Outputs working natively with an Arduino.  
+Use DemulShooterX64 to read those outputs with MameHooker.
+
+### Usage :
+1. Install the game and the arcade plugin.
+
+2. Copy the content of DemulShooter's `\Unity\DCOP\`` directory to the main game folder, where the `DCOP.exe` file is located.
+
+2. Run the game
+
+4. Run DemulShooterX64 for this game:  
+`DemulShooterX64.exe -target=windows -rom=dcop`
+
+<br><br>
+
+
+
 ## Heavy Fire Afghanistan
 This game is working well with a mouse but is natively not working with Aimtraks.  
 Players 2,3 and 4 can only be played via a Gamepad, but If any Gamepad is detected by the game, this player **HAS TO** play (meaning you can’t play solo if you have a Gamepad plugged).   
