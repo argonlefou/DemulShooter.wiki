@@ -27,6 +27,8 @@
 * [Lindbergh](./Lindbergh)
 * [Model2](./Model2)
 * [Namco ES3](./Namco-ES3)
+* [P&P Marketing](./P&P-Marketing)
+  * [Police Trainer 2](./P&P-Marketing#police-trainer-2)
 * [RawThrill](./Raw-Thrill)
   * [Aliens Armageddon](./Raw-Thrill#aliens--armageddon)
   * [Jurassic Park](./Raw-Thrill#jurassic-park)
