@@ -20,6 +20,7 @@ DemulShooter.exe is a command line based executable :
 | `konami`        | KONAMI Arcade      |
 | `lindbergh`     | TeknoParrot Loader |
 | `model2`        | Model2 Emulator v1.1a |
+| `ppmarket`      | P&P Marketing Arcade|
 | `rawthrill`     | TeknoParrot Loader |
 | `ringwide`      | TeknoParrot Loader |
 | `ttx`           | Taito Type X Games |
@@ -114,6 +115,12 @@ DemulShooter.exe is a command line based executable :
 | `rchase2`       | Railchase 2        |
 | `vcop`          | Virtua Cop         |
 | `vcop2`         | Virtua Cop 2       |
+
+#### For P&P Marketing Arcade:
+
+| -rom=           | Game               | 
+| -------------   |-------------       |
+| `policetr2`     | Police Trainer 2 |
 
 #### For RawThrill:
 
