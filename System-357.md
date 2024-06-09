@@ -59,4 +59,4 @@ No calibration is needed.
 * Patching the PPU Cache simply blocks the game from receivng original RPCS3 inputs data so that DemulShooter can inject it's own.  
 To revert back to the original game, simply remove/recreate PPU cache
 
-* Running DemulShooter **_before_** starting Dead Space Pirate will cause it to hang on a black screen. Other games will work whether DemulShooter is started after or before
+* Running DemulShooter **_before_** starting Dead Storm Pirate will cause it to hang on a black screen. Other games will work whether DemulShooter is started after or before
