@@ -20,6 +20,8 @@
   * [Aliens: Extermination (dehasped release)](./Global-VR#aliens--extermination-dehasped-release)
   * [Far Cry : Paradise Lost](./Global-VR#far-cry--paradise)
   * [Fright Fear Land](./Global-VR#fright-fear-land)
+* [ICE Games]
+  * [Ghostbusters](./ICE-Games#ghostbusters)
 * [KONAMI Arcade](./KONAMI-Arcade)
   * [Castlevania : The Arcade](./KONAMI-Arcade#castlevania--the-arcade)
   * [Lethal Enforcers 3](./KONAMI-Arcade#lethal-enforcers-3)
