@@ -11,4 +11,5 @@ It has no input support from DemulShooter (Teknoparrot has it's own RawInput har
 
 ### Misc. Notes :
 * To remove reticle, use the `-nocrosshair` option in DemulShooter command line.
+* Make sure to enable `the Ball Shooting Mechanism` in the `SERVICE` menu in order to have Custom Recoil outputs triggered.
 <br><br>
