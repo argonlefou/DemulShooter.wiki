@@ -292,7 +292,7 @@ Only the trigger and the reload action will be disabled and overwritten by Demul
 * Mounted gun or joystick-based controller will need a mouse or keyboard keys to navigate the main menu.   
 * Life bar seem to be shared between players in coop mode, so the P1 key to heal  is the only one to be used.  
 * Only tested with the COG version.
-* If using the STEAM version, make sure to run the non-VR game (either by changing the option in the menu or running the game with the `steam://launch/1852650/option2` command) 
+* If using the STEAM version, make sure to run the non-VR game (either by changing the option inside STEAM or running the game with the `steam://launch/1852650/option2` command) 
 
 <br><br>
 
