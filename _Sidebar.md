@@ -65,6 +65,7 @@
   * [Art Is Dead](./Windows-games#art-is-dead)
   * [Bug Busters](./Windows-games#bug-buster)
   * [DCOP](./Windows-games#dcop)
+  * [Friction](./https://github.com/argonlefou/DemulShooter/wiki/Windows-games#friction)
   * [Heavy Fire Afghanistan](./Windows-games#heavy-fire-afghanistan)
   * [Heavy Fire Shattered Spear](./Windows-games#heavy-fire-shattered-spear)
   * [Operation Wolf Returns](./Windows-games#operation-wolf-returns)
