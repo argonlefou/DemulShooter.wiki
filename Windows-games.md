@@ -143,7 +143,73 @@ Use DemulShooterX64 to read those outputs with MameHooker.
 
 <br><br>
 
+## Friction
 
+The game can simply be run as a standalone, using a modified `vsioboard.dll` to control it.
+There are a couple of different versions of that modified dll hanging around, here's how to find what is yours in case of doubt :  
+
+<table>
+  <tr>
+    <td align="center"><b>DLL</b></td>
+    <td colspan="3" align="center"><b>MD5 checksum</b></td>
+  </tr>  
+  <tr>
+    <td align="center">Hacked VSIOBOARD.dll - v1.0</td>
+    <td colspan="3" align="center">9bbe8c9bf916826d6ab22703f6d83f7b</td>
+  </tr>
+  <tr>
+    <td align="center">Hacked VSIOBOARD.dll - v2.0</td>
+    <td colspan="3" align="center">a86819412ce393fdb17e6ae6dbd5bd27</td>
+  </tr>  
+  <tr>
+    <td align="center">Hacked VSIOBOARD.dll - v3.0</td>
+    <td colspan="3" align="center">03c872a3d141ee186412dfc0636510bc</td>
+  </tr>
+  <tr>
+    <td align="center">VSIOBOARD.dll - Original</td>
+    <td colspan="3" align="center">25a0495caecaf9bee66b09f13da5e8fa</td>
+  </tr>
+</table>
+
+### Usage :
+
+1.  Unpack the game.
+
+2.  Edit the `VISIOBOARD.ini` to set `Options` values as Desired.
+    Also set some `Controls` values for `START`, `COIN` and `SERVICE` buttons
+
+3.  Run the game.
+
+4.  Run DemulShooter for this game:  
+    `DemulShooter.exe -target=windows -rom=friction`
+
+
+### Controls :
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Friction</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+  <tr>
+    <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>     
+</table>
+
+### Misc. Notes :
+
+* Graphics settings can be changed in the `\base\win.cfg` game config file.
+* You can use a [Resolution Tool](https://mega.nz/file/BIATGRgJ#HO7bPFyAfH9pAUmpGHuPWW-EU9b04OlrR9lZThD43us) I made for Friction to change graphics settings, as well as remove the long useless waiting period at boot time.
+
+<br><br>
 
 ## Heavy Fire Afghanistan
 This game is working well with a mouse but is natively not working with Aimtraks.  
