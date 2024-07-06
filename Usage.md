@@ -185,7 +185,7 @@ DemulShooter.exe is a command line based executable :
 | option          | description | 
 | -------------   |-------------|
 |`-UseSingleMouse`| Enable the use of a regular mouse (no lightgun) |
-|`-pname=[process name]`| DemulShooter will look for a specific process name for each game, this is hardcoded based on the available dump it has been developped with.  If your exe file has been renamed, use this option to specifiy the p rocess name Demulshooter has to hook to.  Example : -`pname=Game_1080p.exe` if you renamed `Game.exe` to `Game_1080p.exe`|
+|`-pname=`| DemulShooter will look for a specific process name for each game, this is hardcoded based on the available dump it has been developped with.  If your exe file has been renamed, use this option to specifiy the p rocess name Demulshooter has to hook to.  Example : -`pname=Game_1080p.exe` if you renamed `Game.exe` to `Game_1080p.exe`|
 |`-ddinumber`|Dolphin's DirectInput number for P2 device (optional, default = 2)  |
 |`-ipcinputs`|Enable Inter Process Communication with DemulShooter to read gun data from another program|
 |`-noautofire`|Disable ingame auto-fire (Sega Golden Gun only)   |
@@ -293,7 +293,7 @@ DemulShooterX64.exe is a command line based executable :
 | option          | description | 
 | -------------   |-------------|
 |`-UseSingleMouse`| Enable the use of a regular mouse (no lightgun) |
-|`-pname=_[process name]_`| Specify a custom .exe name for Demulshooter to hook to (in case you renamed the default exe name|
+|`-pname=`| DemulShooter will look for a specific process name for each game, this is hardcoded based on the available dump it has been developped with.  If your exe file has been renamed, use this option to specifiy the p rocess name Demulshooter has to hook to.  Example : -`pname=Game_1080p.exe` if you renamed `Game.exe` to `Game_1080p.exe`|
 |`-ipcinputs` | Enable Inter Process Communication with DemulShooterX64 to read gun data from another program  |
 |`-noinput` | Disable input hacks on game (used to play games natively but with DemulShooters outputs)  |  
 |`-nocrosshair` | Hide in-game crosshair (Only for Unity-based Games)  |
