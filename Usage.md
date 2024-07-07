@@ -23,6 +23,7 @@ DemulShooter.exe is a command line based executable :
 | `model2`        | Model2 Emulator v1.1a |
 | `ppmarket`      | P&P Marketing Arcade|
 | `rawthrill`     | TeknoParrot Loader |
+| `ringedge2`     | RingEdge 2 Games   |
 | `ringwide`      | TeknoParrot Loader |
 | `ttx`           | Taito Type X Games |
 | `windows`       | Windows Games      |
@@ -138,6 +139,12 @@ DemulShooter.exe is a command line based executable :
 | `jp`         | Jurassic Park|              |
 | `ts`      | Terminator Salvation        |
 | `wd`      | Walking Dead        |
+
+#### For RingEdge 2:
+
+| -rom=           | Game                   | 
+| -------------   |-------------           |
+| `tsr`           | Transformers : Shadow Rising |
 
 #### For RingWide:
 
