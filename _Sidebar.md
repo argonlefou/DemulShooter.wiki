@@ -36,6 +36,8 @@
   * [Jurassic Park](./Raw-Thrill#jurassic-park)
   * [Terminator Salvation](./Raw-Thrill#terminator-salvation)  
   * [Walking Dead](./Raw-Thrill#walking-dead)
+* [RingEdge 2](./Ringedge-2)
+  * [Transformers Shadow Rising](./Ringedge-2#transformers--shadow-rising)
 * [RingWide](./RingWide)
   * [Let's Go Island](./RingWide#lets-go-island)
   * [Let's Go Island 3D](./RingWide#lets-go-island-3d)
