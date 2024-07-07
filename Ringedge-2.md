@@ -1,6 +1,6 @@
 ## Transformers : Shadow Rising
 
-That game can either be started with Teknoparrot or with a loader.  
+That game can either be started with Teknoparrot or with a [loader](https://github.com/argonlefou/TSR_Loader)  
 Use `-noinput` option to get only outputs with TeknoParrot, or DemulShooter may interfere with TeknoPArrot controls.
 
 ### Usage :
