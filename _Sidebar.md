@@ -29,6 +29,8 @@
 * [Lindbergh](./Lindbergh)
 * [Model2](./Model2)
 * [Namco ES3](./Namco-ES3)
+* [Namco ES4](./Namco-ES4)
+  * [Point Blank X](./Namco-ES4#point-blank-x-standalone)
 * [P&P Marketing](./P&P-Marketing)
   * [Police Trainer 2](./P&P-Marketing#police-trainer-2)
 * [RawThrill](./Raw-Thrill)
