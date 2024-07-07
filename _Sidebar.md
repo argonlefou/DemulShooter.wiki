@@ -29,6 +29,7 @@
 * [Lindbergh](./Lindbergh)
 * [Model2](./Model2)
 * [Namco ES3](./Namco-ES3)
+  * [Time Crisis 5](./Namco-ES3#time-crisis-5-standalone)
 * [Namco ES4](./Namco-ES4)
   * [Point Blank X](./Namco-ES4#point-blank-x-standalone)
 * [P&P Marketing](./P&P-Marketing)
