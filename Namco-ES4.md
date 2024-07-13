@@ -10,9 +10,11 @@ That game is Unity based and can be run as a standalone.
 
 3. Edit the newly copied `Setting.ini` file (located in `PBX100-2-NA-MPR0-A63_Data\` subdirectory of the game) to your needs. Available options and values are written in the ini file.
 
-4. Run the game
+4. You can also edit the `PBX_BepInEx_DemulShooter_Plugin.ini` file located in the `BepInEx\plugins\` subdirectory to edit some game display settings (resolution + fullscreen mode)
 
-5. Run DemulShooter for this game:  
+5. Run the game
+
+6. Run DemulShooter for this game:  
 `DemulShooter.exe -target=es4 -rom=pblankx`
 
   
