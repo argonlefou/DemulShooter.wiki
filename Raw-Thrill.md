@@ -25,6 +25,14 @@ These game have no input support from DemulShooter (Teknoparrot has it's own Raw
 * Gun 3D models can be removed from screen by setting `Game Adjustments` -> `Enable Weapons Model` to `OFF` int the game TEST menu.
 * To remove reticle and laser sight, use the `-nocrosshair` option in DemulShooter command line.
 <br><br>
+## Target : Terror - Gold
+
+### Usage :
+1. Run the game with Teknoparrot  
+
+2. Run DemulShooter like this:  
+`DemulShooter.exe -target=rawthrill -rom=ttg`
+<br><br>
 ## Terminator Salvation:  
 ### Usage :
 1. Run the game with Teknoparrot  
