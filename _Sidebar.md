@@ -37,6 +37,7 @@
 * [RawThrill](./Raw-Thrill)
   * [Aliens Armageddon](./Raw-Thrill#aliens--armageddon)
   * [Jurassic Park](./Raw-Thrill#jurassic-park)
+  * [Target : Terror - Gold](./Raw-Thrill#target--terror---gold)
   * [Terminator Salvation](./Raw-Thrill#terminator-salvation)  
   * [Walking Dead](./Raw-Thrill#walking-dead)
 * [RingEdge 2](./Ringedge-2)
