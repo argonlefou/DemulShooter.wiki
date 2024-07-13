@@ -301,6 +301,7 @@ DemulShooterX64.exe is a command line based executable :
 | -------------   |-------------|
 |`-UseSingleMouse`| Enable the use of a regular mouse (no lightgun) |
 |`-pname=`| DemulShooter will look for a specific process name for each game, this is hardcoded based on the available dump it has been developped with.  If your exe file has been renamed, use this option to specifiy the p rocess name Demulshooter has to hook to.  Example : -`pname=Game_1080p.exe` if you renamed `Game.exe` to `Game_1080p.exe`|
+|`-profile=`| Use this command to specify a config file for DemulShooter to load, other than the default `config.ini`. You can specify a relative path (-profile=Gun4IR_Guncon.ini`) or absolute full path (`-profile="D:/Inis.Gun4IR_Namco.ini"`).  Please pay attention to quotes and spaces in the name...|
 |`-ipcinputs` | Enable Inter Process Communication with DemulShooterX64 to read gun data from another program  |
 |`-noinput` | Disable input hacks on game (used to play games natively but with DemulShooters outputs)  |  
 |`-nocrosshair` | Hide in-game crosshair (Only for Unity-based Games)  |
