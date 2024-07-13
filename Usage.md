@@ -137,6 +137,7 @@ DemulShooter.exe is a command line based executable :
 | -------------   |-------------       |
 | `aa`            | Aliens Armageddon |
 | `jp`         | Jurassic Park|              |
+| `ttg`      | Target : Terror - Gold        |
 | `ts`      | Terminator Salvation        |
 | `wd`      | Walking Dead        |
 
