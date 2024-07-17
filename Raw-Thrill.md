@@ -14,7 +14,7 @@ These game have no input support from DemulShooter (Teknoparrot has it's own Raw
 ### Usage :
 
 1. Run DemulShooter for this game:  
-`DemulShooter.exe -target=rawthrill -rom=jpark`
+`DemulShooter.exe -target=rawthrill -rom=jp`
     
 3. Run the game  
 
