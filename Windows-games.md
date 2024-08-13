@@ -67,7 +67,7 @@ LightGun separation is effective only "in-stage", both player can control the cu
 2.  Run the game. :warning: **Exe name must be `BBPC.exe` (not `BBCP.patched.exe` or aything like this)** :warning:
 
 3.  Run DemulShooter for this game:  
-    `DemulShooter.exe -target=windows -rom=bbusters`
+    `DemulShooter.exe -target=windows -rom=bugbust`
 
 
 ### Controls :
