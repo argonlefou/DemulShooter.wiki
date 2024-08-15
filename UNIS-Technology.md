@@ -176,7 +176,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 
 2. Patch the game with the `RacconRampage_Patcher.exe` located in `RSGame\Binaries\Win64\`.
 
-**_Note: _Patcher will be integrated in DemulShooter_GUI (just like Elevator Action Invasion) soon_**
+**_Note: Patcher will be integrated in DemulShooter_GUI (just like Elevator Action Invasion) soon_**
 
 3. Run the game. 
 
