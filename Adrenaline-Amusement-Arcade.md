@@ -51,12 +51,12 @@ That game is Unity based and can be run as a standalone.
     <td colspan="3" align="center">P2 START</td>
   </tr>
 <tr>
-    <td align="center"><kbd>5</kbd></td>
+    <td align="center"><kbd>1</kbd></td>
     <td colspan="3" align="center">Coin</td>
   </tr> 
 <tr>
 <tr>
-    <td align="center"><kbd>6</kbd></td>
+    <td align="center"><kbd>2</kbd></td>
     <td colspan="3" align="center">Coin</td>
   </tr> 
 <tr>
