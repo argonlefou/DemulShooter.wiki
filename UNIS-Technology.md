@@ -18,7 +18,7 @@
 
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Night Hunter</b>
+    <td colspan="4" align="center"><b>Elevator Action Invasion</b>
   </tr>  
   <tr>
     <td><b>Mouse Buttons</b></td>
@@ -167,3 +167,79 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 * Using smaller resolution then the native 1920x1080 may cause ennemies to not be visible sometimes, out of the screen boudaries.  
 * Choosing `MOUSE` as `Input Mode` in `InputPlugin_Config.exe` will make simple mouse (and so, lightguns) work without DemulShooter. But both player will be controlled at the same time and outputs won't be enabled.
 * Use <kbd>alt</kbd>+<kbd>f4</kbd> to quit the game
+<br><br>
+# Raccoon Rampage  
+
+### Usage :
+
+1. Unpack the game.
+
+2. Patch the game with the `RacconRampage_Patcher.exe` located in `RSGame\Binaries\Win64\`.
+
+**_Note: _Patcher will be integrated in DemulShooter_GUI (just like Elevator Action Invasion) soon_**
+
+3. Run the game. 
+
+4. Run DemulShooter for this game :   
+`DemulShooterX64.exe -target=unis -rom=racramp`
+
+
+### Controls:
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Raccoon Rampage</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+  <tr>
+    <td><b>Action</b></td>
+    <td align="center">Start / Skill / Select</td>
+    <td align="center">/</td>
+    <td align="center">/</td>
+  </tr>  
+  <tr>
+    <td align="center"><b>Keyboard Button</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>    
+  <tr>
+    <td align="center"><kbd>5</kbd></td>
+    <td colspan="3" align="center">Credits P1</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>6</kbd></td>
+    <td colspan="3" align="center">Credits P2</td>
+  </tr> 
+<tr>
+    <td align="center"><kbd>6</kbd></td>
+    <td colspan="3" align="center">Credits P3</td>
+  </tr> 
+<tr>
+    <td align="center"><kbd>8</kbd></td>
+    <td colspan="3" align="center">Credits P4</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>9</kbd></td>
+    <td colspan="3" align="center">Settings Menu</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>&uarr;</kbd></td>
+    <td colspan="3" align="center">Menu : Up</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>&darr;</kbd></td>
+    <td colspan="3" align="center">Menu : Down</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>enter</kbd></td>
+    <td colspan="3" align="center">Menu : validate</td>
+  </tr>  
+</table>
+
+### Misc. Notes:
+* There is no Trigger button on that game, controllers are watergun shooting continuously.  
+* The only button is used either as Start button or to trigger Skill Attack when gauge is full
