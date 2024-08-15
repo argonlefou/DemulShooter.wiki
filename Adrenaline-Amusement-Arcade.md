@@ -67,7 +67,8 @@ That game is Unity based and can be run as a standalone.
 </table>
 
 ### Misc. Notes:
-* You can remove crosshairs by adding the `-nocrosshair` option in DemulShooter command line
+* You can remove crosshairs by adding the `-nocrosshair` option in DemulShooter command line  
+* Known Bug : analog guns/gamepad will not (yet) register shoots at the stage select screen.... hopefully fixed soon
 
 <br><br>
 
