@@ -288,6 +288,7 @@ DemulShooterX64.exe is a command line based executable :
 | -------------   |-------------                            |
 | `eai`           | Elevator Action Invasion                |
 | `nha`           | Night Hunter Arcade                     |  
+| `racramp`       | Raccoon Rampage                     | 
 
 #### For Windows:
 
