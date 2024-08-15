@@ -215,7 +215,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
     <td colspan="3" align="center">Credits P2</td>
   </tr> 
 <tr>
-    <td align="center"><kbd>6</kbd></td>
+    <td align="center"><kbd>7</kbd></td>
     <td colspan="3" align="center">Credits P3</td>
   </tr> 
 <tr>
