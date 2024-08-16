@@ -10,7 +10,11 @@ That game is Unity based and can be run as a standalone.
 
 3. You can edit the `Drakon_BepInEx_IL2CPP_DemulShooter_Plugin.ini` file located in the `BepInEx\plugins\` subdirectory to edit some game display settings (resolution + fullscreen mode)
 
-5. Run the game (The first time may take a few seconds for the plugin to decompile properly)
+5. Run the game (The first time may take a few seconds for the plugin to decompile properly). 
+
+**_Note: Online connection may be necessarry that first time for BepInEx to download the necessary libs_**
+
+
 
 6. Run DemulShooter for this game:  
 `DemulShooterX64.exe -target=aagames -rom=drk`
