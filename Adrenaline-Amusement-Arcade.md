@@ -24,7 +24,7 @@ That game is Unity based and can be run as a standalone.
 
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Point Blank X Controls</b>
+    <td colspan="4" align="center"><b>Drakon Controls</b>
   </tr>  
   <tr>
     <td><b>Mouse Buttons</b></td>
