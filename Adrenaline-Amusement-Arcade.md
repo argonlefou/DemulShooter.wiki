@@ -47,14 +47,6 @@ That game is Unity based and can be run as a standalone.
     <td colspan="3" align="center">Operator Menu</td>
   </tr>  
 <tr>
-    <td align="center"><kbd>Q</kbd></td>
-    <td colspan="3" align="center">P1 START</td>
-  </tr> 
-  <tr>
-    <td align="center"><kbd>W</kbd></td>
-    <td colspan="3" align="center">P2 START</td>
-  </tr>
-<tr>
     <td align="center"><kbd>1</kbd></td>
     <td colspan="3" align="center">Coin</td>
   </tr> 
