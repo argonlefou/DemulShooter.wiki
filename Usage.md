@@ -107,6 +107,7 @@ DemulShooter.exe is a command line based executable :
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
 | `2spicy`         | Too Spicy|              |
+| `gsquad`         | Ghost Squad Evolution|              |
 | `hotd4`         | House of the dead 4|              |
 | `hotd4sp`         | House of the dead 4 : Special|    
 | `hotdex`         | House of the dead : Ex|            
