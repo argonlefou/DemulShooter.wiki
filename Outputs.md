@@ -509,7 +509,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
-    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_minus_sign:</td>
   </tr> 
   <tr>
     <td align="center">hotd4</td>
