@@ -19,7 +19,7 @@ That's why I decided to - when it's possible - to compute a custom `Recoil` outp
 * Use custom recoil output on game with no genuine outputs.
 * Use custom recoil output to transform continuous rumble output to sequential separated outputs for recoils.  
   
-You'll also be able to get remaining ammo, life, etc...and, at last, a `Dammaged` output when the player gets hit. 
+You'll also be able to get remaining ammo, life, etc...and, at last, a `Damaged` output when the player gets hit. 
 <br><br> 
 ## Tweaking outputs  
 You can tweak 2 specific custom outputs in DemulShooter_GUI.exe :  
@@ -27,7 +27,7 @@ You can tweak 2 specific custom outputs in DemulShooter_GUI.exe :
   * `ON` State pulse lenght : Higher values will result in stronger feedback, but the coil may heat quicker.   
   *   `OFF` State pulse lenght : Mainly use for machinegun-like weapons. Lower values will result in quicker feedbacks, but if the value is not high enough, the coil may not be able to get back completely to it's previous state when a new pulse will come, and will seem to be stuck activated. 
    
-* The duration of the `Dammaged` output (example : how long you want to light a lamp or rumble a motor when you get hit)
+* The duration of the `Damaged` output (example : how long you want to light a lamp or rumble a motor when you get hit)
 <br><br>
 ## Monitoring `Window Message Outputs`  
 Just make sure Mame Hooker is running **BEFORE** DemulShooter, and display Mame Hooker debug window.  
@@ -64,7 +64,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -107,7 +107,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -134,7 +134,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -161,7 +161,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -292,7 +292,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>  
@@ -359,7 +359,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -386,7 +386,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -421,7 +421,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -448,7 +448,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -491,7 +491,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -574,7 +574,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -641,7 +641,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -668,7 +668,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -695,7 +695,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -722,7 +722,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -773,7 +773,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -800,7 +800,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -867,7 +867,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -894,7 +894,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -921,7 +921,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -964,7 +964,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -1047,7 +1047,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
@@ -1090,7 +1090,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td><b>-rom</b></td>
     <td><b>Genuine Outputs</b></td>    
     <td>Recoil</td>
-    <td>Dammage</td>
+    <td>Damage</td>
     <td>Life</td>
     <td>Ammo</td>
   </tr>
