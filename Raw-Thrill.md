@@ -11,7 +11,6 @@ These game have no input support from DemulShooter (Teknoparrot has it's own Raw
 
 ### Misc. Notes :
 * To remove reticle, use the `-nocrosshair` option in DemulShooter command line.
-
 <br><br>
 ## Jurassic Park
 
