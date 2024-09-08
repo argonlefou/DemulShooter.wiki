@@ -36,7 +36,7 @@
 * [P&P Marketing](./P&P-Marketing)
   * [Police Trainer 2](./P&P-Marketing#police-trainer-2)
 * [RawThrill](./Raw-Thrill)
-  * [Aliens Armageddon](./Raw-Thrill#aliens--armageddon)
+  * [Aliens: Armageddon](./Raw-Thrill#aliens--armageddon)
   * [Jurassic Park](./Raw-Thrill#jurassic-park)
   * [Target : Terror - Gold](./Raw-Thrill#target--terror---gold)
   * [Terminator Salvation](./Raw-Thrill#terminator-salvation)  
