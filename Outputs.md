@@ -182,7 +182,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td align="center">:x:</td>
   </tr>  
   <tr>
-    <td align="center">confmis</td>
+    <td align="center">confmiss</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
