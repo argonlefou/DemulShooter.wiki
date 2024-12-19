@@ -73,6 +73,7 @@
   * [Alien Disco Safari](./Windows-games#alien-disco-safari)
   * [Art Is Dead](./Windows-games#art-is-dead)
   * [Bug Busters](./Windows-games#bug-buster)
+  * [Colt's Wild West Shootout](./Windows-games#colts-wild-west-shootout)
   * [DCOP](./Windows-games#dcop)
   * [Friction](./Windows-games#friction)
   * [Heavy Fire Afghanistan](./Windows-games#heavy-fire-afghanistan)
