@@ -88,7 +88,6 @@ This is my preference but it’s optionnal...
     <td align="center">TriggerR</td>
     <td align="center">TriggerR</td>
   </tr>
- <tr>
 </table>
 
 <br/><br/>
