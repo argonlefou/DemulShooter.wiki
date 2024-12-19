@@ -154,6 +154,7 @@ DemulShooter.exe is a command line based executable :
 | -------------   |-------------           |
 | `lgi`           | Let's Go Island : Lost on the Island of Tropics |
 | `lgi3D`           | Let's Go Island : Lost on the Island of Tropics 3D |
+| `mng`           | Medaru no Gunman |
 | `og`            | Operation G.H.O.S.T.   |
 | `sdr`           | Sega Dream Riders      |
 | `sgg`           | Sega Golden Gun        |
