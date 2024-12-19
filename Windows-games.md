@@ -156,7 +156,7 @@ LightGun separation is effective only "in-stage", both player can control the cu
   </tr>  
 </table> 
 <br>
-### Misc. Notes :### Misc. Notes :
+### Misc. Notes :
 * To remove reticle and gun display, use the `-nocrosshair` option in DemulShooter command line.
 
 <br><br>
