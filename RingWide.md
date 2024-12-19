@@ -50,21 +50,6 @@ This is my preference but it’s optionnal...
  <tr>
 </table>
 
-<table>
-  <tr>
-    <td colspan="2" align="center"><b>TEST MENU Controls</b>
-  </tr>  
-  <tr>
-    <td align="center"><b>LEFT CLIK</b></td>
-    <td align="center"><b>TEST / SELECT</b></td>
-  </tr>     
-  <tr>
-    <td align="center"><b>MIDDLE CLIK</b></td>
-    <td align="center"><b>RESET / NAVIGATE</b></td>
-  </tr>
- <tr>
-</table>
-
 <br/><br/>
 
 ## Medaru no Gunman
@@ -102,7 +87,21 @@ Last version tested : standalone version with Launcher.
   </tr>
  <tr>
 </table>
-
+<br>
+<table>
+  <tr>
+    <td colspan="2" align="center"><b>TEST MENU Controls</b>
+  </tr>  
+  <tr>
+    <td align="center"><b>LEFT CLIK</b></td>
+    <td align="center"><b>TEST / SELECT</b></td>
+  </tr>     
+  <tr>
+    <td align="center"><b>MIDDLE CLIK</b></td>
+    <td align="center"><b>RESET / NAVIGATE</b></td>
+  </tr>
+ <tr>
+</table>
 <br/><br/>
 
 ## Let's go Island 3D
