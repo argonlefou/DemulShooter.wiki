@@ -127,6 +127,37 @@ LightGun separation is effective only "in-stage", both player can control the cu
 
 <br/><br/>
 
+## Colt's Wild West Shootout  
+:warning: This game is an old [Abandonware-game-for-Windows](https://www.myabandonware.com/game/colt-s-wild-west-shootout-ii8), not the Coastal Arcade Game (see [DemulShooter Wiki](https://github.com/argonlefou/DemulShooter/wiki/Coastal#wild-west-shoutout) for this one)  
+
+### Usage :
+    
+1. Run DemulShooter as needed:  
+`DemulShooter.exe -target=windows -rom=coltwws`
+
+2. Run the game.
+
+### Controls : 
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Colt's Wild West Shootout</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+</table>
+
+<br><br>
+
 ## DCOP
 This game is available on Steam and has some Outputs working natively with an Arduino.  
 Use DemulShooterX64 to read those outputs with MameHooker.
