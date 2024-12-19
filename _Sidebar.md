@@ -46,6 +46,7 @@
 * [RingWide](./RingWide)
   * [Let's Go Island](./RingWide#lets-go-island)
   * [Let's Go Island 3D](./RingWide#lets-go-island-3d)
+  * [Medaru no Gunman](./RingWide#medaru-no-gunman)
   * [Operation G.H.O.S.T](./RingWide#operation-ghost)
   * [SEGA Dream Raider](./RingWide#sega-dream-raider)
   * [SEGA Golden Gun](./RingWide#sega-golden-gun)
