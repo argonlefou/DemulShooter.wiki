@@ -127,7 +127,7 @@ LightGun separation is effective only "in-stage", both player can control the cu
 
 <br/><br/>
 
-## Colt's Wild West Shootout  
+## Colt's Wild West Shootout      
 :warning: This game is an old [Abandonware-game-for-Windows](https://www.myabandonware.com/game/colt-s-wild-west-shootout-ii8), not the Coastal Arcade Game (see [DemulShooter Wiki](https://github.com/argonlefou/DemulShooter/wiki/Coastal#wild-west-shoutout) for this one)  
 
 ### Usage :
@@ -156,7 +156,7 @@ LightGun separation is effective only "in-stage", both player can control the cu
   </tr>  
 </table> 
 <br>
-### Misc. Notes :
+### Misc. Notes :  
 * To remove reticle and gun display, use the `-nocrosshair` option in DemulShooter command line.
 
 <br><br>
