@@ -42,6 +42,12 @@ DemulShooter's input hack can still be used with older version of TeknoParrot, a
     <td align="center">/</td>
   </tr>  
   <tr>
+    <td>gsquad</td>
+    <td align="center">/</td>
+    <td align="center">/</td>
+    <td align="center">/</td>
+  </tr>  
+  <tr>
     <td>hotd4</td>
     <td align="center">Trigger</td>
     <td align="center">Grenade</td>
