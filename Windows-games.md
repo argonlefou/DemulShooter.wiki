@@ -154,9 +154,7 @@ LightGun separation is effective only "in-stage", both player can control the cu
     <td align="center">/</td>
     <td align="center">Reload</td>
   </tr>  
-</table> 
-
-<br>  
+</table>
 
 ### Misc. Notes :  
 
