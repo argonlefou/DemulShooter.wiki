@@ -180,6 +180,7 @@ DemulShooter.exe is a command line based executable :
 | `ads`           | Alien Disco Safari                              |
 | `artdead`       | Art Is Dead                                     |
 | `bugbust`      | Bug Busters                                     |
+| `coltwws`      | Colt's Wild West Shootout|
 | `friction`      | Friction                                        |
 | `hfa`           | Heavy Fire Afghanistan                          |
 | `hfa2p`         | Heavy Fire Afghanistan (Dual Player)            |
