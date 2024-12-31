@@ -64,6 +64,10 @@ That game is Unity based and can be run as a standalone.
     <td align="center"><kbd>8</kbd></td>
     <td colspan="3" align="center">P4 COIN</td>
   </tr>
+<tr>
+    <td align="center"><kbd>ESC</kbd></td>
+    <td colspan="3" align="center">Exit Game</td>
+  </tr>
  
 </table>
 
