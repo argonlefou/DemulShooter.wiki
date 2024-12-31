@@ -230,6 +230,7 @@ DemulShooterX64.exe is a command line based executable :
 |  `rpcs3`       | System 357 (rpcs3-gun v0.0.27)|
 | `seganu`        | Sega Nu      |
 | `unis`          | UNIS Technology     |
+|`udc`           | United distribution Company|
 | `windows`       | Windows games
 
 
@@ -284,6 +285,12 @@ DemulShooterX64.exe is a command line based executable :
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
 | `lma`         | Luigi Mansion Arcade                           |  
+
+#### For UDC:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `marss`         | Mars Sortie                           |  
 
 #### For UNIS:
 
