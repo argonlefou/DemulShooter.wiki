@@ -65,6 +65,8 @@
   * [Haunted Museum 2](./Taito-Type-X#haunted-museum-2)
   * [Music Gun Gun ! 2](./Taito-Type-X#music-gun-gun-2)
   * [Silent Hill: The Arcade](./Taito-Type-X#silent-hill--the-arcade)
+* [UDC](./UDC)
+  * [Mars Sortie](./UDC#mars-sortie-standalone)
 * [UNIS Technology](./UNIS-Technology)
   * [Elevator Action Invasion](./UNIS-Technology#elevator-action-invasion)
   * [Night Hunter](./UNIS-Technology#night-hunter)
