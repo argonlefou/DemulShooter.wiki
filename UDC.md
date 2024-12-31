@@ -68,7 +68,7 @@ That game is Unity based and can be run as a standalone.
 </table>
 
 ### Misc. Notes:
-* You can remove crosshairs the TEST menu (Main Menu <kbd>&rarr;</kbd> Option 3 <kbd>&rarr;</kbd> Option 8
+* You can remove crosshairs the TEST menu (Main Menu <kbd>&rarr;</kbd> Option 3 <kbd>&rarr;</kbd> Option 8)
+* Game mode can be changed in the TEST menu, some are time limited, others are bullets limited (Main Menu <kbd>&rarr;</kbd> Option 3 <kbd>&rarr;</kbd> Option 4)
 * Any webcam should be used to replace the game original camera system to take picture of players  
-* Camera can be deactivated in the TEST menu
-* Game mode can be changed in the TEST menu, some are time limited, others are bullets limited
+* Camera can be deactivated in the TEST menu (Main Menu <kbd>&rarr;</kbd> Option 1 <kbd>&rarr;</kbd> Option 1 <kbd>&rarr;</kbd> Option 5 <kbd>&rarr;</kbd> Small option to the right of the blue text at the bottom)
