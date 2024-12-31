@@ -1,0 +1,74 @@
+## Mars Sortie (standalone)
+
+That game is Unity based and can be run as a standalone.
+
+### Usage :
+
+1. Unpack the game files
+
+2. Copy the content of DemulShooter's `\Unity\MarsSortie\` directory to the main game folder, where the `Shooter.exe` file is located. 
+
+3. Open `Config.xml` file and set max players with the `players="x"` option according to your needs. DemulShooter will only be able to handle up to 4 players.
+
+4. You can also edit both COM port lines and set them to `enable=false` if you want to prevent the game from pinging your COM devices.
+
+5. Run the game
+
+6. Run DemulShooter for this game:  
+`DemulShooterX64.exe -target=udc -rom=marss`
+
+  
+### Controls:
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Mars Sortie</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">Change Weapon</td>
+    <td align="center">Change Weapon</td>
+  </tr>  
+<tr>
+    <td align="center"><b>Keyboard Button</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>SPACE</kbd></td>
+    <td colspan="3" align="center">TEST Menu / VALIDATE</td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>&uarr;</kbd> <kbd>&darr;</kbd> <kbd>&larr;</kbd> <kbd>&rarr;</kbd></td>
+    <td colspan="3" align="center">TEST menu : navigation / change value</td>
+  </tr> 
+<tr>
+    <td align="center"><kbd>5</kbd></td>
+    <td colspan="3" align="center">P1 COIN</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>6</kbd></td>
+    <td colspan="3" align="center">P2 COIN</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>7</kbd></td>
+    <td colspan="3" align="center">P3 COIN</td>
+  </tr> 
+<tr>
+    <td align="center"><kbd>8</kbd></td>
+    <td colspan="3" align="center">P4 COIN</td>
+  </tr>
+ 
+</table>
+
+### Misc. Notes:
+* You can remove crosshairs `-nocrosshair` in the TEST menu  
+* Any webcam should be used to replace the game original camera system to take picture of players  
+* Camera can be deactivated in the TEST menu
+* Game mode can be changed in the TEST menu, some are time limited, others are bullets limited
