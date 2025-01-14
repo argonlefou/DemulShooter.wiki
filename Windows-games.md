@@ -280,7 +280,7 @@ They are very specific for this game, which was meant to be played with Mouse+Ke
   <tr>
     <td><b>Action</b></td>
     <td align="center">Trigger</td>
-    <td align="center">Grenade / QTE *</td>
+    <td align="center">Grenade / QTE :pencil2:</td>
     <td align="center">Reload</td>
   </tr>  
   <tr>
@@ -301,7 +301,7 @@ They are very specific for this game, which was meant to be played with Mouse+Ke
   </tr> 
   <tr>
     <td align="center"><kbd>G</kbd></td>
-    <td colspan="3" align="center">P1 Grenade *</td>
+    <td colspan="3" align="center">P1 Grenade :pencil2:</td>
   </tr>
   <tr>
     <td align="center"><kbd>A</kbd></td>
@@ -325,7 +325,7 @@ They are very specific for this game, which was meant to be played with Mouse+Ke
   </tr>  
 </table>    
 
-*=Depending on DemulShooter_GUI settings:  
+:pencil2: : Depending on DemulShooter_GUI settings:  
   
   - If Middle Mouse Button is set as Grenade, use keyboard keys for cover QTE  
   - If Middle Mouse Button is set as cover, use <kbd>G</kbd> keyboard keys for P1 Grenade 
