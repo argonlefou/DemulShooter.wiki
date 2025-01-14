@@ -325,7 +325,7 @@ They are very specific for this game, which was meant to be played with Mouse+Ke
   </tr>  
 </table>    
 
-* Depending on DemulShooter_GUI settings:  
+* == Depending on DemulShooter_GUI settings:  
   
   - If Middle Mouse Button is set as Grenade, use keyboard keys for cover QTE  
   - If Middle Mouse Button is set as cover, use <kbd>G</kbd> keyboard keys for P1 Grenade 
