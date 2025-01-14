@@ -267,20 +267,74 @@ or
 ### Controls : 
 They are very specific for this game, which was meant to be played with Mouse+Keyboard :
 
-Trigger = Aimtrak Left Click  
-Reload = Aimtrak Right Click  
-P1 Grenade/Cannon = Keyboard Key [G]  
-P2 Grenade/Cannon = Keyboard Key [Y]  
-To use Left/Bottom/Right cover : Aim to the left/bottom/right side of the screen and press Aimtrak Middle Click  
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Bug Busters</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+  <tr>
+    <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">Grenade / QTE *</td>
+    <td align="center">Reload</td>
+  </tr>  
+  <tr>
+    <td align="center"><b>Keyboard Button</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>2</kbd></td>
+    <td colspan="3" align="center">Add / Remove P2</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>3</kbd></td>
+    <td colspan="3" align="center">Add / Remove P3</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>4</kbd></td>
+    <td colspan="3" align="center">Add / Remove P4</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>A</kbd></td>
+    <td colspan="3" align="center">Cover Left</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>S</kbd></td>
+    <td colspan="3" align="center">Cover Down</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>D</kbd></td>
+    <td colspan="3" align="center">Cover Right</td>
+  </tr>   
+  <tr>
+    <td align="center"><kbd>W</kbd></td>
+    <td colspan="3" align="center">QTE</td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>SPACE</kbd></td>
+    <td colspan="3" align="center">QTE</td>
+  </tr>  
+</table>
+* Depending on DemulShooter_GUI settings:  
+- If Middle Mouse Button is set as Grenade, use keyboard keys for cover QTE  
+- If Middle Mouse Button is set as cover, use <kbd>G</kbd> keyboard keys for P1 Grenade 
+To use Left/Bottom/Right cover : Aim to the left/bottom/right side of the screen and press Middle Click  
 You have to be aiming at the border BEFORE pressing the button. You can still shoot, rlease button to uncover.  
-[A], [S], [D] QTE buttons are the same as Left/Bottom/Right cover but only P1 can do it  
-[W] QTE button = Aim to the top side of the screen and press Aimtrak Middle Click (only P1)  
-[SPACE] QTE button = Aim to center of the screen and press Aimtrak Middle Click (only P1)  
+<kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd> QTE buttons are the same as Left/Bottom/Right cover but only P1 can do it  
+<kbd>W</kbd> QTE button = Aim to the top side of the screen and press Aimtrak Middle Click (only P1)  
+<kbd>SPACE</kbd> QTE button = Aim to center of the screen and press Aimtrak Middle Click (only P1)  
 
 ### Misc. Notes :
-* Local coop mode is available (up to 4 players), but only 2 players will work with DemulShooter.  
 * You can enlarge or shrink the valid border-screen-zone in which you have to aim to cover in the GUI  
 This is the “Cover Mode Sensibility” : the more you put it to the right, the larger the zone will be
+* Players 2,3 and 4 always have Middle Mouse Button set as Grenade, and can use keyboard keys to cover / QTE
+* To remove reticle, use the -nocrosshair option in DemulShooter command line. 
+* To remove the gun model, use the -nogun option in DemulShooter command line.
 * The game may not work with DemulShooter on Windows 11
 
 <br/><br/>
