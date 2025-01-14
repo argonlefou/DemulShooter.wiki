@@ -195,17 +195,19 @@ DemulShooter.exe is a command line based executable :
 ### Supported [options] :
 | option          | description | 
 | -------------   |-------------|
-|`-UseSingleMouse`| Enable the use of a regular mouse (no lightgun) |
-|`-pname=`| DemulShooter will look for a specific process name for each game, this is hardcoded based on the available dump it has been developped with.  If your exe file has been renamed, use this option to specifiy the p rocess name Demulshooter has to hook to.  Example : -`pname=Game_1080p.exe` if you renamed `Game.exe` to `Game_1080p.exe`|
-|`-profile=`| Use this command to specify a config file for DemulShooter to load, other than the default `config.ini`. Accepted parameters are relative path (`-profile="Gun4IR_Guncon.ini"`)  or absolute full path (`-profile="D:/Inis.Gun4IR_Namco.ini"`)|
 |`-ddinumber`|Dolphin's DirectInput number for P2 device (optional, default = 2)  |
+|`-hardffl`|Alternative gameplay for Fright Fear Land / Haunted Museum 2 |
 |`-ipcinputs`|Enable Inter Process Communication with DemulShooter to read gun data from another program|
 |`-noautofire`|Disable ingame auto-fire (Sega Golden Gun only)   |
-|`-nocrosshair`|Hide in-game crosshair (for “Reload” on windows and "Rambo" on Lindbergh)  |
+|`-nocrosshair`|Hide in-game crosshair (game dependant)|
+|`-nogun`|in-game weapon model (game dependant)|
 |`-noinput`|Disable input hacks on game (used to play games natively but with DemulShooters outputs)|
 |`-noresize`|Fix demul bug (exiting fullscreen when shooting upper left corner). This will block all mouse inputs to Demul GUI (menus, etc...)|  
-|`-widescreen`|Demul widescreen hack, works for some games.  |
+|`-pname=`| DemulShooter will look for a specific process name for each game, this is hardcoded based on the available dump it has been developped with.  If your exe file has been renamed, use this option to specifiy the p rocess name Demulshooter has to hook to.  Example : -`pname=Game_1080p.exe` if you renamed `Game.exe` to `Game_1080p.exe`|
+|`-profile=`| Use this command to specify a config file for DemulShooter to load, other than the default `config.ini`. Accepted parameters are relative path (`-profile="Gun4IR_Guncon.ini"`)  or absolute full path (`-profile="D:/Inis.Gun4IR_Namco.ini"`)|
+|`-UseSingleMouse`| Enable the use of a regular mouse (no lightgun) |
 |`-v`|Verbose ON (debug information written to a text file) | 
+|`-widescreen`|Demul widescreen hack, works for some games.  |
 
 ### Exemple :  
 `DemulShooter.exe -target=demul07a -rom=confmiss -noresize -widescreen -v`
@@ -312,13 +314,14 @@ DemulShooterX64.exe is a command line based executable :
 ### Supported [options] :
 | option          | description | 
 | -------------   |-------------|
-|`-UseSingleMouse`| Enable the use of a regular mouse (no lightgun) |
-|`-pname=`| DemulShooterX64 will look for a specific process name for each game, this is hardcoded based on the available dump it has been developped with. If your exe file has been renamed, use this option to specifiy the p rocess name Demulshooter has to hook to. Example : `-pname=Game_1080p.exe` if you renamed `Game.exe` to `Game_1080p.exe`|
-|`-profile=`| Use this command to specify a config file for DemulShooterX64 to load, other than the default `config.ini`. Accepted parameters are relative path (`-profile="Gun4IR_Guncon.ini"`)  or absolute full path (`-profile="D:/Inis.Gun4IR_Namco.ini"`)|
 |`-ipcinputs` | Enable Inter Process Communication with DemulShooterX64 to read gun data from another program  |
-|`-noinput` | Disable input hacks on game (used to play games natively but with DemulShooters outputs)  |  
-|`-nocrosshair` | Hide in-game crosshair (Only for Unity-based Games)  |
-|`-v` | Verbose ON (debug information written to a text file)  |  
+|`-nocrosshair`|Hide in-game crosshair (game dependant)|
+|`-nogun`|in-game weapon model (game dependant)|
+|`-noinput`|Disable input hacks on game (used to play games natively but with DemulShooters outputs)|
+|`-pname=`| DemulShooterX64 will look for a specific process name for each game, this is hardcoded based on the available dump it has been developped with. If your exe file has been renamed, use this option to specifiy the p rocess name Demulshooter has to hook to. Example : `-pname=Game_1080p.exe` if you renamed `Game.exe` to `Game_1080p.exe`|
+|`-profile=`| Use this command to specify a config file for DemulShooter to load, other than the default `config.ini`. Accepted parameters are relative path (`-profile="Gun4IR_Guncon.ini"`)  or absolute full path (`-profile="D:/Inis.Gun4IR_Namco.ini"`)|
+|`-UseSingleMouse`| Enable the use of a regular mouse (no lightgun) |
+|`-v`|Verbose ON (debug information written to a text file) | 
 
 ### Exemple :  
 `DemulShooterX64.exe -target=seganu -rom=lma -v`
