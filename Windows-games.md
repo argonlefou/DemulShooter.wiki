@@ -357,9 +357,9 @@ This game is working well with a mouse but is natively not with lightguns.
 3. Run the game
 
 4. Run DemulShooter for the game. As multiple release are available with different exe name, use the `pname=` option to specify your exe name so that DemulShooter can hook the correct process :         
-   `DemulShooter.exe -target=windows -rom=hfa -pname=HeavyFire4.exe`  
+   `DemulShooter.exe -target=windows -rom=hfss -pname=HeavyFire4.exe`  
 or   
-   `DemulShooter.exe -target=windows -rom=hfa -pname=Hf4.exe`  
+   `DemulShooter.exe -target=windows -rom=hfss -pname=Hf4.exe`  
 
 6. At any moment in game, use the <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> keyboard keys to add/remove a player
 
