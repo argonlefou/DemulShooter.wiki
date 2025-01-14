@@ -248,33 +248,21 @@ There are a couple of different versions of that modified dll hanging around, he
 
 ## Heavy Fire Afghanistan
 This game is working well with a mouse but is natively not working with Aimtraks.  
-Players 2,3 and 4 can only be played via a Gamepad, but If any Gamepad is detected by the game, this player **HAS TO** play (meaning you can’t play solo if you have a Gamepad plugged).   
-Unfortunately, Aimtrak is detected as Gamepad as well, so 2 Aimtraks plugged would mean 4 players.  
-To solve this, use the DemulShooter’s GUI to install the `dinput8.dll` that will block the game from discovering additional Gamepads. (see [Configuration wiki page](./configuration))
-This will also install the needed `xinput1_3.dll` in the game’s folder in order to be able to simulate a Gamepad for Player2.  
-
-For all the reasons above, there are 2 commands available to run the game with DemulShooter : one for single player and another one for 2 players mode.  
-
-Obviously, DemulShooter will not work for this game with any Xinput device (TouchMote, etc…..)
 
 ### Usage :
 
-1. Unplug every Gamepad you might have on your computer (except Aimtraks)
+1. Install game
 
-2. Use DemulShoter GUI to set the game’s folder and install needed dlls (see [Configuration wiki page](./configuration))
+2. Use DemulShoter GUI to set your game preference for cover/grenade with mouse button  
 
-3. By using the GUI you can also know the version of your release and the command line to use
+3. Run the game
 
-4. Run DemulShooter **FIRST** ! This is very important as a file has to be modified for 1P/2P before the game starts  
-   * For a single player mode :   
-   `DemulShooter.exe -target=windows -rom=hfa`  
+4. Run DemulShooter for the game. As multiple release are available with different exe name, use the `pname=` option to specify your exe name so that DemulShooter can hook the correct process :         
+   `DemulShooter.exe -target=windows -rom=hfa -pname=heavyfire3.exe`  
+or   
+   `DemulShooter.exe -target=windows -rom=hfa -pname=hf3.exe`  
 
-   * For dual player mode :  
-   `DemulShooter.exe -target=windows -rom=hfa2p`  
-
-5. Then run the game
-
-6. At the profile selection screen, you can use Up/Down arrows from the Keyboard to select P2 profile
+6. At any moment in game, use the <kbd>2</kbd>~<kbd>4</kbd> keyboard keys to add/remove a player
 
 ### Controls : 
 They are very specific for this game, which was meant to be played with Mouse+Keyboard :
