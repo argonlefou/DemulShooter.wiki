@@ -247,7 +247,7 @@ There are a couple of different versions of that modified dll hanging around, he
 <br><br>
 
 ## Heavy Fire Afghanistan
-This game is working well with a mouse but is natively not working with Aimtraks.  
+This game is working well with a mouse but is natively not with lightguns.  
 
 ### Usage :
 
@@ -262,7 +262,7 @@ This game is working well with a mouse but is natively not working with Aimtraks
 or   
    `DemulShooter.exe -target=windows -rom=hfa -pname=HeavyFire3_final.exe`  
 
-6. At any moment in game, use the <kbd>2</kbd>~<kbd>4</kbd> keyboard keys to add/remove a player
+6. At any moment in game, use the <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> keyboard keys to add/remove a player
 
 ### Controls : 
 They are very specific for this game, which was meant to be played with Mouse+Keyboard :
