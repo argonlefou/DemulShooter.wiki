@@ -47,12 +47,12 @@ With this hack enabled, the game is played like Time Crisis series, instead of h
 This is mostly usefull for people using some Act Labs guns, updating their position only when pulling the trigger.  
 Or for people like me who love Time Crisis gameplay :)  
 
-* #### Heavy Fire Afghanistan / Heavy Fire Shattered Spear :  
-To set the game’s folder path (mandatory), install needed DLLs (mandatory)  
-You will also have informations on your game’s release (to know the DemulShooter command line parameter to use)  
-And you will be able to enlarge or shrink the border-screen-zone in which you have to aim to Cover / QTE :
+* #### Heavy Fire series (Heavy Fire Afghanistan / Heavy Fire Shattered Spear) :  
+Select whether you want to use the mouse middle button to cover or to launch grenade :  
+- If set to cover,  you will be able to enlarge or shrink the border-screen-zone in which you have to aim to Cover / QTE :
 the more you’ll put it on the right, the larger the zone will be.  
 The last available option is to reverse the side of screen you need to point at to enable the cover action.  
+- If set to grenade, you'll need to use keyboard keys to cover / QTE  
 
 * #### Lethal Enforcers 3 :  
 To activate "Pedal-Mode" hack and set keyboard keys for the Pedal.  
