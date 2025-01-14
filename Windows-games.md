@@ -300,6 +300,10 @@ They are very specific for this game, which was meant to be played with Mouse+Ke
     <td colspan="3" align="center">Add / Remove P4</td>
   </tr> 
   <tr>
+    <td align="center"><kbd>G</kbd></td>
+    <td colspan="3" align="center">P1 Grenade *</td>
+  </tr>
+  <tr>
     <td align="center"><kbd>A</kbd></td>
     <td colspan="3" align="center">Cover Left</td>
   </tr>
@@ -319,8 +323,8 @@ They are very specific for this game, which was meant to be played with Mouse+Ke
     <td align="center"><kbd>SPACE</kbd></td>
     <td colspan="3" align="center">QTE</td>
   </tr>  
-</table>
-* Depending on DemulShooter_GUI settings:  
+</table>  
+* Depending on DemulShooter_GUI settings:    
 - If Middle Mouse Button is set as Grenade, use keyboard keys for cover QTE  
 - If Middle Mouse Button is set as cover, use <kbd>G</kbd> keyboard keys for P1 Grenade 
 To use Left/Bottom/Right cover : Aim to the left/bottom/right side of the screen and press Middle Click  
