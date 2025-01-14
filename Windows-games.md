@@ -343,56 +343,103 @@ This is the “Cover Mode Sensibility” : the more you put it to the right, the
 * To remove the gun model, use the -nogun option in DemulShooter command line.
 * The game may not work with DemulShooter on Windows 11
 
-<br/><br/>
+<br><br>
 
 ## Heavy Fire Shattered Spear
-This game is working well with a mouse but is natively not working with Aimtraks.  
-Players 2,3 and 4 can only be played via a Gamepad, but If any Gamepad is detected by the game, this player **HAS TO** play (meaning you can’t play solo if you have a Gamepad plugged).   
-Unfortunately, Aimtrak is detected as Gamepad as well, so 2 Aimtraks plugged would mean 4 players.  
-To solve this, use the DemulShooter’s GUI to install the `dinput8.dll` that will block the game from discovering additional Gamepads. (see [Configuration wiki page](./configuration))
-This will also install the needed `xinput1_3.dll` in the game’s folder in order to be able to simulate a Gamepad for Player2.
-
-For all the reasons above, there are 2 commands available to run the game with DemulShooter : one for single player and another one for 2 players mode.  
-
-Obviously, DemulShooter will not work for this game with any Xinput device (TouchMote, etc…..)
+This game is working well with a mouse but is natively not with lightguns.  
 
 ### Usage :
 
-1. Unplug every Gamepad you might have on your computer (except Aimtraks)
+1. Install game
 
-2. Use DemulShoter GUI to set the game’s folder and install needed dlls (see [Configuration wiki page](./configuration))
+2. Use DemulShoter GUI to set your game preference for cover/grenade with mouse button  
 
-3. By using the GUI you can also know the version of your release and the command line to use
+3. Run the game
 
-4. DemulShooter **FIRST** ! This is very important as a file has to be modified for 1P/2P before the game starts
-   * For a single player mode :  
-   `DemulShooter.exe -target=windows -rom=hfss`  
+4. Run DemulShooter for the game. As multiple release are available with different exe name, use the `pname=` option to specify your exe name so that DemulShooter can hook the correct process :         
+   `DemulShooter.exe -target=windows -rom=hfa -pname=HeavyFire4.exe`  
+or   
+   `DemulShooter.exe -target=windows -rom=hfa -pname=Hf4.exe`  
 
-   * For dual player mode :  
-   `DemulShooter.exe -target=windows -rom=hfss2p`   
-
-5. Then run the game
-
-6. At the profile selection screen, you can use Up/Down arrows from the Keyboard to select P2 profile
+6. At any moment in game, use the <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> keyboard keys to add/remove a player
 
 ### Controls : 
 They are very specific for this game, which was meant to be played with Mouse+Keyboard :
 
-Trigger = Aimtrak Left Click  
-Reload = Aimtrak Right Click  
-P1 Grenade/Cannon = Keyboard Key [G]  
-P2 Grenade/Cannon = Keyboard Key [Y]  
-To use Left/Bottom/Right cover : Aim to the left/bottom/right side of the screen and press Aimtrak Middle Click  
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Bug Busters</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+  <tr>
+    <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">Grenade / QTE :pencil2:</td>
+    <td align="center">Reload</td>
+  </tr>  
+  <tr>
+    <td align="center"><b>Keyboard Button</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>2</kbd></td>
+    <td colspan="3" align="center">Add / Remove P2</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>3</kbd></td>
+    <td colspan="3" align="center">Add / Remove P3</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>4</kbd></td>
+    <td colspan="3" align="center">Add / Remove P4</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>G</kbd></td>
+    <td colspan="3" align="center">P1 Grenade :pencil2:</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>A</kbd></td>
+    <td colspan="3" align="center">Cover Left</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>S</kbd></td>
+    <td colspan="3" align="center">Cover Down</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>D</kbd></td>
+    <td colspan="3" align="center">Cover Right</td>
+  </tr>   
+  <tr>
+    <td align="center"><kbd>W</kbd></td>
+    <td colspan="3" align="center">QTE</td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>SPACE</kbd></td>
+    <td colspan="3" align="center">QTE</td>
+  </tr>  
+</table>    
+
+:pencil2: : Depending on DemulShooter_GUI settings:  
+  
+  - If Middle Mouse Button is set as Grenade, use keyboard keys for cover QTE  
+  - If Middle Mouse Button is set as cover, use <kbd>G</kbd> keyboard keys for P1 Grenade 
+To use Left/Bottom/Right cover : Aim to the left/bottom/right side of the screen and press Middle Click  
 You have to be aiming at the border BEFORE pressing the button. You can still shoot, rlease button to uncover.  
-[A], [S], [D] QTE buttons are the same as Left/Bottom/Right cover but only P1 can do it  
-[W] QTE button = Aim to the top side of the screen and press Aimtrak Middle Click (only P1)  
-[SPACE] QTE button = Aim to center of the screen and press Aimtrak Middle Click (only P1)  
+<kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd> QTE buttons are the same as Left/Bottom/Right cover but only P1 can do it  
+<kbd>W</kbd> QTE button = Aim to the top side of the screen and press Aimtrak Middle Click (only P1)  
+<kbd>SPACE</kbd> QTE button = Aim to center of the screen and press Aimtrak Middle Click (only P1)  
 
-### Misc. Notes:
-
-* Local coop mode is available (up to 4 players), but only 2 players will work with DemulShooter.  
+### Misc. Notes :
 * You can enlarge or shrink the valid border-screen-zone in which you have to aim to cover in the GUI  
-This is the “Cover Mode Sensibility” : the more you put it to the right, the larger the zone will be  
+This is the “Cover Mode Sensibility” : the more you put it to the right, the larger the zone will be
+* Players 2,3 and 4 always have Middle Mouse Button set as Grenade, and can use keyboard keys to cover / QTE
+* To remove reticle, use the -nocrosshair option in DemulShooter command line. 
+* To remove the gun model, use the -nogun option in DemulShooter command line.
 * The game may not work with DemulShooter on Windows 11
 
 <br/><br/>
