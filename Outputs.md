@@ -1180,18 +1180,18 @@ Once connected, you should see in plain text the rom title, and outputs values a
   <tr>
     <td align="center">hfa</td>
     <td align="center">:heavy_minus_sign:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
   </tr>  
   <tr>
     <td align="center">hfss</td>
     <td align="center">:heavy_minus_sign:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
-    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
   </tr>  
   <tr>
     <td align="center">hod2pc</td>
