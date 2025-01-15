@@ -269,7 +269,7 @@ They are very specific for this game, which was meant to be played with Mouse+Ke
 
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Bug Busters</b>
+    <td colspan="4" align="center"><b>Heavy Fire Afghanistan</b>
   </tr>  
   <tr>
     <td><b>Mouse Buttons</b></td>
@@ -368,7 +368,7 @@ They are very specific for this game, which was meant to be played with Mouse+Ke
 
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Bug Busters</b>
+    <td colspan="4" align="center"><b>Heavy Fire Shattered Spear</b>
   </tr>  
   <tr>
     <td><b>Mouse Buttons</b></td>
