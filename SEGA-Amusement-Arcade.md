@@ -15,7 +15,7 @@
 
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Akuma </b>
+    <td colspan="4" align="center"><b>Plants VS Zombies</b>
   </tr>  
  <tr>
     <td><b>Mouse Buttons</b></td>
