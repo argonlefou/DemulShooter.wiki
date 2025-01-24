@@ -886,6 +886,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_minus_sign:</td>
   </tr>
+</table>
 <br>
 <table>
   <tr>
