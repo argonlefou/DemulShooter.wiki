@@ -53,6 +53,8 @@
   * [Transformers : Human Alliance](./RingWide#transformers--human-alliance)
 * [SEGA ALLS](./SEGA-ALLS)
   * [House of the Dead : Scarlet Dawn](./SEGA-ALLS#house-of-the-dead--scarlet-dawn)
+* [SEGA Amusement Arcade](./SEGA-Amusement-Arcade)
+  * [Plants VS Zombies : Last Stand](./SEGA-Amusement-Arcade#plants-vs-zombies--last-stand)
 * [SEGA Nu](./SEGA-Nu)
   * [Luigi's Mansion Arcade](./SEGA-Nu)
 * [System 357](./System-357)
