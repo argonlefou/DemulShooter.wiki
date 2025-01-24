@@ -53,4 +53,4 @@
 
 * You can remove crosshairs by adding the `-nocrosshair` option in DemulShooter command line.
 * `SERVICE` and `TEST` buttons are only used in TEST menu.
-* `COIN` is a btton handled by DemulSHooter to add coin without needing to focus the `Shell.exe` window
+* `COIN` is a button handled by DemulShooter to add coin without needing to focus the `Shell.exe` window
