@@ -25,6 +25,7 @@ DemulShooter.exe is a command line based executable :
 | `rawthrill`     | TeknoParrot Loader |
 | `ringedge2`     | RingEdge 2 Games   |
 | `ringwide`      | TeknoParrot Loader |
+| `sega`          | Unclassified SEGA Amusement Arcade |
 | `ttx`           | Taito Type X Games |
 | `windows`       | Windows Games      |
 
@@ -159,7 +160,13 @@ DemulShooter.exe is a command line based executable :
 | `sdr`           | Sega Dream Riders      |
 | `sgg`           | Sega Golden Gun        |
 | `tha`           | Transformers : Human Alliance   |
-    
+ 
+#### For SEGA Games:
+
+| -rom=           | Game                                | 
+| -------------   |-------------                        |
+| `pvz`           | Plants Vs Zombies : Last Stand      |
+   
 #### For Taito Type X Games:
 
 | -rom=           | Game                                | 
