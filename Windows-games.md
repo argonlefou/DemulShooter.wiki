@@ -6,9 +6,30 @@
 
 2. Run the game.
 
+### Controls :
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Aliens Disco Safari Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+</table>
+
+
 ### Misc. Notes :
 
-* Only axis are handled, you'll still need a mouse-device to click/select/shoot (analog guns won't work)
+* To remove reticle, use the -nocrosshair option in DemulShooter command line.
 
 <br/><br/>
 
