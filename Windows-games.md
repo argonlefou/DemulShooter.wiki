@@ -464,7 +464,19 @@ This is the “Cover Mode Sensibility” : the more you put it to the right, the
 * The game may not work with DemulShooter on Windows 11
 
 <br/><br/>
+## Mad Bullets
 
+Game is already working with lightguns, so there is no input support for this one.  
+But you can target it with DemulShooter to get outputs.  
+
+### Usage :
+    
+1. Run DemulShooter as needed:  
+`DemulShooter.exe -target=windows -rom=madbul`
+
+2. Run the game.
+
+<br/><br/>
 ## Operation Wolf Returns
 This game is working well with a mouse and/or joypads, but does not nativelly work with Absolute Positionning devices like light guns.  
 Use `DemulShooterx64.exe` to fix aiming and use local coop if wanted (Oviously, only the non-VR version of the game is supported).    
