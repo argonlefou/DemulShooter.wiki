@@ -1095,7 +1095,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td>Ammo</td>
   </tr>
   <tr>
-    <td align="center">Mars Sortie</td>
+    <td align="center">marss</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_minus_sign:</td>
