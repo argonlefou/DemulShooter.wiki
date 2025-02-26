@@ -741,7 +741,15 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
-  </tr> 
+  </tr>
+<tr>
+    <td align="center">nerfa</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_minus_mark:</td>
+    <td align="center">:heavy_minus_mark:</td>
+    <td align="center">:heavy_minus_mark:</td>
+  </tr>   
   <tr>
     <td align="center">ttg</td>
     <td align="center">:heavy_minus_sign:</td>
@@ -1256,7 +1264,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td align="center">madbul</td>
     <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_check_mark:</td>
-    <td align="center">:heavy_check_mark</td>
+    <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
   </tr>  
