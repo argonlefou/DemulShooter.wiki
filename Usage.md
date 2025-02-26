@@ -196,6 +196,7 @@ DemulShooter.exe is a command line based executable :
 | `hod2pc`        | House of The Dead II                            |
 | `hod3pc`        | House of The Dead III                           |
 | `hodo`          | House of The Dead : Overkill                    |
+| `madbul`        |Mad Bullets                                      |
 | `reload`        | Reload                                          |
 
     
