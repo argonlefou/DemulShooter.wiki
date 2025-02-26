@@ -31,6 +31,82 @@ It has no input support from DemulShooter (Teknoparrot has it's own RawInput har
 * Gun 3D models can be removed from screen by setting `Game Adjustments` -> `Enable Weapons Model` to `OFF` int the game TEST menu.
 * To remove reticle and laser sight, use the `-nocrosshair` option in DemulShooter command line.
 <br><br>
+## Nerf arcade
+ 
+This game is working on Linux based plateform, but beeing Unity based it has been succesfully converted to work on Windows.
+
+### Usage :
+1. Unpack the game  
+
+2. Copy the content of DemulShooter's `\Unity\NerfArcade\` directory to the main game folder, where the `Nerf.exe` file is located.
+
+3. You can edit the content of the ini file located in the `\BepInex\plugins\` folder to set the Cabinet credits base configuration. Settings then can be changed in TEST mode.
+
+1. Run DemulShooter for this game:  
+`DemulShooterX64.exe -target=rawthrill -rom=nerfa`
+    
+3. Run the game  
+
+### Controls:
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Nerf Arcade</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+  <tr>
+    <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">Shoulder</td>
+    <td align="center">/</td>
+  </tr>  
+  <tr>
+    <td align="center"><b>Keyboard Button</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>1</kbd></td>
+    <td colspan="3" align="center">P1 Start</td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>2</kbd></td>
+    <td colspan="3" align="center">P2 Start</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>5</kbd></td>
+    <td colspan="3" align="center">Credits P1</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>6</kbd></td>
+    <td colspan="3" align="center">Credits P2</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>9</kbd></td>
+    <td colspan="3" align="center">TEST</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>0</kbd></td>
+    <td colspan="3" align="center">SERVICE</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>&uarr;</kbd></td>
+    <td colspan="3" align="center">Sound Up</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>&darr;</kbd></td>
+    <td colspan="3" align="center">Sound Down</td>
+  </tr> 
+</table>
+
+### Misc. Notes :
+* To access TEST menu, keep the TEST button pressed for 3 seconds.  
+* To remove reticle and laser sight, use the `-nocrosshair` option in DemulShooter command line.
+<br><br>
 ## Target : Terror - Gold 
 
 This game is working on Linux based plateform, and emulated with Teknoparrot.  
