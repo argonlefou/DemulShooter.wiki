@@ -238,6 +238,7 @@ DemulShooterX64.exe is a command line based executable :
 | `es3`           | Namco ES3 System     |
 | `flycast`       | Flycast v2.0|
 |  `rpcs3`       | System 357 (rpcs3-gun v0.0.27)|
+|  `rawthrill`    | Raw Thrill Arcade|
 | `seganu`        | Sega Nu      |
 | `unis`          | UNIS Technology     |
 |`udc`           | United distribution Company|
@@ -289,6 +290,12 @@ DemulShooterX64.exe is a command line based executable :
 | `de4d`      | Dark Escape 4D   |
 | `deadstorm`      | Deadstorm Pirates : Special Edition   |
 | `sailorz`         | Sailor Zombies   |  
+
+#### For Raw Thrill:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `nerfa`         | Nerf Arcade                           |  
 
 #### For Sega Nu:
 
