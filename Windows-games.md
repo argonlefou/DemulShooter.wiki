@@ -362,7 +362,6 @@ This is the “Cover Mode Sensibility” : the more you put it to the right, the
 * Players 2,3 and 4 always have Middle Mouse Button set as Grenade, and can use keyboard keys to cover / QTE
 * To remove reticle, use the -nocrosshair option in DemulShooter command line. 
 * To remove the gun model, use the -nogun option in DemulShooter command line.
-* The game may not work with DemulShooter on Windows 11
 
 <br><br>
 
@@ -461,7 +460,6 @@ This is the “Cover Mode Sensibility” : the more you put it to the right, the
 * Players 2,3 and 4 always have Middle Mouse Button set as Grenade, and can use keyboard keys to cover / QTE
 * To remove reticle, use the -nocrosshair option in DemulShooter command line. 
 * To remove the gun model, use the -nogun option in DemulShooter command line.
-* The game may not work with DemulShooter on Windows 11
 
 <br/><br/>
 ## Mad Bullets
