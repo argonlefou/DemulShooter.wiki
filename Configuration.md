@@ -18,7 +18,7 @@ Only devices supporting RawInput data will be listed (such as Aimtrak, ArcadeGun
 If a HID device is selected, you will be able to configure buttons used to simulate left/middle/right clicks in games as well as desired axis for X and Y.   
 If a Lightgun/mouse device is selected, you will be able to configure keyboard keys to act as MiddleClick or RightClick. The main purpose is to allow One-Button-Aimtrak users (usually set to LeftClick/RightClick) to acces MiddleClick/RightClick functions.    
 <br>
-Since DemulShooter 11.0, you can now select a regular mouse in the device list : you won't see the cursor move in the left box but you can use activated buttons to select the proper mouse. You will then need to add `-useSingleMouse` option to your command to be able to use it properly in game.
+Since DemulShooter 11.0, you can now select a regular mouse in the device list : cross cursor won't move in the left box but buttons activating can be used to help finding the proper device. Choosing a regular mouse (or any device outputting axis coordinates in relative mode instead of absolute) will make DemulShooter use Windows Cursor position instead of the device RawInput data, meaning all similar devices will share the axis position.
 <br><br> 
 **NOTE :  
 You can use a regular mouse for any player, but all players having a this kind of device will share the same axis values. So this method is not meant to be used in order to obtain multiplayer-separated values with regular mice**
