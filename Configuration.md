@@ -21,7 +21,7 @@ If a Lightgun/mouse device is selected, you will be able to configure keyboard k
 Since DemulShooter 11.0, you can now select a regular mouse in the device list : cross cursor won't move in the left box but buttons activating can be used to help finding the proper device.
 <br><br> 
 **NOTE :  
-You can use a regular mouse for any player, but all players having a this kind of device (any device outputting axis coordinates in relative mode instead of absolute) will share the same axis values (i.e : Windows Cursor position). So this method is not meant to be used in order to obtain multiplayer-separated values with regular mice**
+You can use a regular mouse for any player, but all players having this kind of device (any device outputting axis coordinates in relative mode instead of absolute) will share the same axis values (i.e : Windows Cursor position). So this method is not meant to be used in order to obtain multiplayer-separated values with regular mice**
 
      
 * #### Calibration (Act Labs Lightguns):  
