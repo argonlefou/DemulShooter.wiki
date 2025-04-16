@@ -5,7 +5,7 @@
   * [DemulShooter.exe](./Usage#demulshooterexe-command-line-usage)  
   * [DemulShooterX64.exe](./Usage#demulshooterx64exe-command-line-usage)  
 * [Outputs](./Outputs)
-* [Adrenalile Amusement Games](./Adrenaline-Amusement-Arcade)
+* [Arcade PC](./Arcade-PC)
   * [Drakon : Realm Keepers](./Adrenaline-Amusement-Arcade#drakon--realm-keepers-standalone)
   * [Rabbids Hollywood Arcade](./Adrenaline-Amusement-Arcade#rabbids-hollywood-arcade)
   * [Tomb Raider Arcade](./Adrenaline-Amusement-Arcade#tomb-raider-arcade)
