@@ -1,5 +1,4 @@
-## Ghostbusters  
-This game is Linux based plateform, and emulated with Teknoparrot.  
+ This game is Linux based plateform, and emulated with Teknoparrot.  
 It has no input support from DemulShooter (Teknoparrot has it's own RawInput hardware handling) but it can be targetted to get Outputs with DemulSHooter. 
 
 ### Usage :
