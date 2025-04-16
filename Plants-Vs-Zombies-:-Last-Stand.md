@@ -1,5 +1,3 @@
-# Plants Vs Zombies : Last Stand
- 
 ### Usage :
 
 1. Unpack and properly set the game (no help will be given here for that part) so that it can boot correctly
