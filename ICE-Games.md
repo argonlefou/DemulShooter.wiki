@@ -6,7 +6,7 @@ It has no input support from DemulShooter (Teknoparrot has it's own RawInput har
 1. Run the game with Teknoparrot  
 
 2. Run DemulShooter like this:  
-`DemulShooter.exe -target=ice -rom=gbusters`
+`DemulShooter.exe -target=arcadepc-rom=gbusters`
 <br><br>
 
 ### Misc. Notes :
