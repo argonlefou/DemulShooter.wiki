@@ -8,6 +8,7 @@
 * [Arcade PC](./Arcade-PC)
   * [Drakon : Realm Keepers](./Adrenaline-Amusement-Arcade#drakon--realm-keepers-standalone)
   * [Ghostbusters](./Ghostbusters)
+  * |Plants VS Zombies : Last Stand](./Plants-Vs-Zombies-:-Last-Stand)
   * [Rabbids Hollywood Arcade](./Adrenaline-Amusement-Arcade#rabbids-hollywood-arcade)
   * [Tomb Raider Arcade](./Adrenaline-Amusement-Arcade#tomb-raider-arcade)
   * [Wild West Shootout](./Wild-West-Shootout)
