@@ -13,7 +13,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 5. Run the game
 
 6. Run DemulShooterfor this game : 
-`DemulShooter.exe -target=coastal -rom=wws`
+`DemulShooter.exe -target=arcadepc -rom=wws`
 
 
 ### Controls:
