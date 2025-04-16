@@ -1,5 +1,3 @@
-## Mars Sortie (standalone)
-
 That game is Unity based and can be run as a standalone.
 
 ### Usage :
@@ -15,7 +13,7 @@ That game is Unity based and can be run as a standalone.
 5. Run the game
 
 6. Run DemulShooter for this game:  
-`DemulShooterX64.exe -target=udc -rom=marss`
+`DemulShooterX64.exe -target=arcadepc -rom=marss`
 
   
 ### Controls:
