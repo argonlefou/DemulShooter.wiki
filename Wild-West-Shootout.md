@@ -1,4 +1,3 @@
-## Wild West Shoutout
 This game is a Unity-based arcade game, and the usual hooking procedures of DemulShooter have been replaced by a Unity pluggin to install so that the game can be accessed by DemulShooter :
 
 ### Usage :
