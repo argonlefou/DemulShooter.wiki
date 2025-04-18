@@ -80,7 +80,7 @@ That game is Unity based and can be run as a standalone.
 4. Run the game
 
 5. Run DemulShooter for this game :   
-`DemulShooterX64.exe -target=unis -rom=eai`
+`DemulShooterX64.exe -target=arcadepc-rom=eai`
 
 
 ### Controls:
@@ -168,7 +168,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 5. Run the game
 
 6. Run DemulShooter for this game :   
-`DemulShooterX64.exe -target=unis -rom=nha`
+`DemulShooterX64.exe -target=arcadepc-rom=nha`
 
 
 ### Controls:
