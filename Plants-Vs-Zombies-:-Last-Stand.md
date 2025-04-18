@@ -5,7 +5,7 @@
 2. Copy the content of DemulShooter's `\Unity\PlantsVzZombies\` directory to the `pvz` game folder, where the `Pvz.exe` file is located. 
 
 3. Run DemulShooter for this game:  
-`DemulShooter.exe -target=arcadepc-rom=pvz`
+`DemulShooter.exe -target=arcadepc -rom=pvz`
     
 3. Run `Shell.exe` from the `Shell` folder to start the game.
 
