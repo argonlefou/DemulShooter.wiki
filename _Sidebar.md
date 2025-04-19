@@ -72,6 +72,7 @@
 * [Windows Games](./Windows-games)
   * [Alien Disco Safari](./Windows-games#alien-disco-safari)
   * [Art Is Dead](./Windows-games#art-is-dead)
+  * [Big Buck Hunter : Ultimate Trophy](./Windows-games#big-buck-hunter--ultimate-trophy)
   * [Bug Busters](./Windows-games#bug-buster)
   * [Colt's Wild West Shootout](./Windows-games#colts-wild-west-shootout)
   * [DCOP](./Windows-games#dcop)
