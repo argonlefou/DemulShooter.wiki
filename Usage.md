@@ -320,6 +320,7 @@ DemulShooterX64.exe is a command line based executable :
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
+|`bbhut`          | Big Buck Hunter Ultimate Trophy |
 | `dcop`      | DCOP  |
 | `opwolfr`      | Operation Wolf Returns  |
 | `hotdra`      | House of the Dead : Remake (Arcade Plugin)  |
