@@ -79,6 +79,42 @@ LightGun separation is effective only "in-stage", both player can control the cu
 * Don't bother with LightGun Calibration "Options" menu, it won't work as the game is waiting for old ActLabs CRT guns.
 
 <br/><br/>
+## Big Buck Hunter : Ultimate Trophy
+### Usage :
+    
+1. Run DemulShooter as needed:  
+`DemulShooterX64.exe -target=windows -rom=bbhut`
+
+2. Run the game.
+
+### Controls :
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Big Buck Hunter Ultimate Trophy Controls</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+</table>
+
+
+### Misc. Notes :
+
+* To remove reticle, use the -nocrosshair option in DemulShooter command line.
+* To remove gun models on screen, use the -nogun option in DemulShooter command line (not working with Crossbow models, though).
+* Because of how the game menus are made with Unity, RawInput separation with lightguns will only be effective in-game. Menus items are tied to keyboard/mouse events to navigate
+
+<br><br>
 
 ## Bug Buster
 ### Usage :
