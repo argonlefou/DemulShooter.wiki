@@ -10,6 +10,7 @@
   * [Elevator Action Invasion](./Arcade-PC#elevator-action-invasion)
   * [Ghostbusters](./Ghostbusters)
   * [Mars Sortie](./Mars-Sortie)
+  * [Mission Impossible Arcade](./Mission-Impossible-Arcade)
   * [Night Hunter](./Arcade-PC#night-hunter)
   * [Plants VS Zombies : Last Stand](./Plants-Vs-Zombies-:-Last-Stand)
   * [Rabbids Hollywood Arcade](./Arcade-PC#rabbids-hollywood-arcade)
