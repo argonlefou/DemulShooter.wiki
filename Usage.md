@@ -9,7 +9,7 @@ DemulShooter.exe is a command line based executable :
 ### Supported [target] :
 | -target=        | Software           | 
 | -------------   |-------------       |
-| `coastal`       |     |
+| `arcadepc`      | Various modern PC Arcade Games without dedicated system |
 | `chihiro`       | Cxbx-Reloaded      |
 | `demul057`      | Demul 0.57         |
 | `demul058`      | Demul 0.582        |
@@ -25,17 +25,18 @@ DemulShooter.exe is a command line based executable :
 | `rawthrill`     | TeknoParrot Loader |
 | `ringedge2`     | RingEdge 2 Games   |
 | `ringwide`      | TeknoParrot Loader |
-| `sega`          | Unclassified SEGA Amusement Arcade |
 | `ttx`           | Taito Type X Games |
 | `windows`       | Windows Games      |
 
 
 ### Supported [rom] :
 
-#### For Coastal:
+#### For Arcade PC:
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
+| `gbuster`           | Ghhostbusters                      |
+| `pvz`           | Plants Vs Zombies : Last Stand                     |
 | `wws`           | Wild West Shootout                      |
 
 #### For Chihiro:
@@ -161,11 +162,7 @@ DemulShooter.exe is a command line based executable :
 | `sgg`           | Sega Golden Gun        |
 | `tha`           | Transformers : Human Alliance   |
  
-#### For SEGA Games:
 
-| -rom=           | Game                                | 
-| -------------   |-------------                        |
-| `pvz`           | Plants Vs Zombies : Last Stand      |
    
 #### For Taito Type X Games:
 
