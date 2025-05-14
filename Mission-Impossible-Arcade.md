@@ -1,4 +1,5 @@
-That game is Unity based and can be run as a standalone.
+That game is Unity based and can be run as a standalone.  
+Shell program and backup files are not needed. 
 
 ### Usage :
 
