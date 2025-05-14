@@ -53,7 +53,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
 
 <table>
   <tr>
-     <td colspan="6" align="center"><b>Adrenaline Amusement Games</b></td>
+     <td colspan="6" align="center"><b>Arcade PC Games</b></td>
   </tr>
   <tr>
     <td></td>
@@ -76,6 +76,14 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td align="center">:heavy_minus_sign:</td>
     <td align="center">:heavy_minus_sign:</td>
   </tr>
+<tr>
+    <td align="center">misimp</td>
+    <td align="center">:x:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr>
   <tr>
     <td align="center">rha</td>
     <td align="center">:x:</td>
@@ -91,25 +99,6 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
-  </tr>  
-</table>
-<br>
-<table>
-  <tr>
-     <td colspan="6" align="center"><b>Coastal Games</b></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>        
-    <td colspan="4" align="center"><b>Custom Outputs</b></td>
-  </tr>
-  <tr>   
-    <td><b>-rom</b></td>
-    <td><b>Genuine Outputs</b></td>    
-    <td>Recoil</td>
-    <td>Damage</td>
-    <td>Life</td>
-    <td>Ammo</td>
   </tr>
   <tr>
     <td align="center">wws</td>
@@ -118,7 +107,7 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
-  </tr> 
+  </tr>   
 </table>
 <br>
 <table>
