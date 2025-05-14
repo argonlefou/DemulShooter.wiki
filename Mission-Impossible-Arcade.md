@@ -49,6 +49,8 @@ That game is Unity based and can be run as a standalone.
     <td align="center">Trigger Right</td>
     <td align="center">/</td>
   </tr> 
+</table>
+<table>
 <tr>
     <td align="center"><b>Keyboard Button</b></td>
     <td colspan="3" align="center"><b>Action</b></td>
