@@ -35,6 +35,21 @@ That game is Unity based and can be run as a standalone.
     <td align="center">/</td>
   </tr>  
 <tr>
+    <td colspan="4" align="center"><b>Mission Impossible (Separate Triggers)</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+<tr>
+     <td><b>Action</b></td>
+    <td align="center">Trigger Left</td>
+    <td align="center">Trigger Right</td>
+    <td align="center">/</td>
+  </tr> 
+<tr>
     <td align="center"><b>Keyboard Button</b></td>
     <td colspan="3" align="center"><b>Action</b></td>
   </tr>  
