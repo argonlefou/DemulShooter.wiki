@@ -232,39 +232,36 @@ DemulShooterX64.exe is a command line based executable :
 ### Supported [target] :
 | -target=        | Software           | 
 | -------------   |-------------       |
-| `aagames`       | Adrenalime Amusements    |
 | `alls`          | SEGA Amusement Linkage Live System|
+| `arcadepc`       | Various modern PC Arcade Games without dedicated system|
 | `es3`           | Namco ES3 System     |
 | `flycast`       | Flycast v2.0|
 |  `rpcs3`       | System 357 (rpcs3-gun v0.0.27)|
 |  `rawthrill`    | Raw Thrill Arcade|
 | `seganu`        | Sega Nu      |
-| `unis`          | UNIS Technology     |
-|`udc`           | United distribution Company|
 | `windows`       | Windows games
 
 
 ### Supported [rom] :
 
-#### For Adrenaline Amusements:
-
-| -rom=           | Game                                    | 
-| -------------   |-------------                            |
-| `drk`           | Drakon : Realm Keepers                |
-| `rha`           | Rabbids Hollywood Arcade                |
-| `tra`           | Tomb Raider Arcade                |
-
 #### For SEGA Amusement Linkage Live System:
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
-| `hodsd`           | House of the Dead : Scarlet Dawn      |
+| `hodsd`           | House of the Dead : Scarlet Dawn                |
 
-#### For Namco ES3:
+#### For Arcade PC:
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
-| `tc5`           | Time Crisis 5                         |
+| `drk`           | Drakon : Realm Keepers                |
+| `eai`           | Elevator Action Invasion                |
+| `marss`         | Mars Sortie                           | 
+| `misimp`         | Mission Impossible Arcade                      | 
+| `nha`           | Night Hunter Arcade                     |  
+| `racramp`       | Raccoon Rampage                     | 
+| `rha`           | Rabbids Hollywood Arcade                |
+| `tra`           | Tomb Raider Arcade                |
 
 #### For Flycast v2.0:
 
@@ -282,6 +279,20 @@ DemulShooterX64.exe is a command line based executable :
 | `ninjasltj`     | Ninja Assault (Japan)   |
 | `ninjasltu`     | Ninja Assault (US) |
  
+
+#### For Namco ES3:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `tc5`           | Time Crisis 5                         |
+
+#### For Raw Thrill:
+
+| -rom=           | Game                                    | 
+| -------------   |-------------                            |
+| `nerfa`         | Nerf Arcade                           |  
+
+
 #### For RPCS3:
 
 | -rom=           | Game                                    | 
@@ -290,31 +301,12 @@ DemulShooterX64.exe is a command line based executable :
 | `deadstorm`      | Deadstorm Pirates : Special Edition   |
 | `sailorz`         | Sailor Zombies   |  
 
-#### For Raw Thrill:
-
-| -rom=           | Game                                    | 
-| -------------   |-------------                            |
-| `nerfa`         | Nerf Arcade                           |  
-
 #### For Sega Nu:
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
 | `lma`         | Luigi Mansion Arcade                           |  
 
-#### For UDC:
-
-| -rom=           | Game                                    | 
-| -------------   |-------------                            |
-| `marss`         | Mars Sortie                           |  
-
-#### For UNIS:
-
-| -rom=           | Game                                    | 
-| -------------   |-------------                            |
-| `eai`           | Elevator Action Invasion                |
-| `nha`           | Night Hunter Arcade                     |  
-| `racramp`       | Raccoon Rampage                     | 
 
 #### For Windows:
 
