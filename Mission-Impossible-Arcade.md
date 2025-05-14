@@ -33,7 +33,9 @@ That game is Unity based and can be run as a standalone.
     <td align="center">Trigger Left + Trigger Right</td>
     <td align="center">/</td>
     <td align="center">/</td>
-  </tr>  
+  </tr> 
+</table> 
+<table>
 <tr>
     <td colspan="4" align="center"><b>Mission Impossible (Separate Triggers)</b>
   </tr>  
