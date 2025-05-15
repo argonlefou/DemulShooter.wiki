@@ -79,4 +79,4 @@ Shell program and backup files are not needed.
 
 ### Misc. Notes:
 * Use -nocrosshair option in DemulShooterX64 command line to remove crosshairs
-* Game resolution can be changed by editing `/BepInEx/plugins/MissionImpossible_BepInEx_DemulShooter_Plugin.ini`
+* Game resolution can be changed by editing `/BepInEx/plugins/MissionImpossible_BepInEx_DemulShooter_Plugin.ini`, but game was not designed to scale elements to any resolution so bugs/aiming issue can happen depending on the wanted resolution...
