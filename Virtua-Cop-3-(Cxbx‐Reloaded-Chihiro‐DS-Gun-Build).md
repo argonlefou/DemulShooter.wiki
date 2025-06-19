@@ -3,8 +3,6 @@ That build can run the games but has no input - other than a few hardcoded ones 
 
 Last tested with Cxbx-Reloaded build `Chihiro-DS 1.0 `
 
-# Virtua Cop 3
-
 ### Usage :
 
 3. Run Demulshooter for this game :  
