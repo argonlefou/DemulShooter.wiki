@@ -22,9 +22,9 @@ Last tested with Cxbx-Reloaded build `Chihiro-DS 1.0 `
     <td align="center"><b>RIGHT CLICK</b></td>
   </tr>  
   <tr>
-    <td>vcop3</td>
+    <td>gsquad</td>
     <td align="center">Trigger</td>
-    <td align="center">Bullet Time</td>
+    <td align="center">Change Weapon Mode</td>
     <td align="center">Reload</td>
   </tr>  
 </table>
