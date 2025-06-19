@@ -22,7 +22,7 @@ Last tested with Cxbx-Reloaded build `Chihiro-DS 1.0 `
     <td align="center"><b>RIGHT CLICK</b></td>
   </tr>  
   <tr>
-    <td>vcop3</td>
+    <td>hod3</td>
     <td align="center">Trigger</td>
     <td align="center">/</td>
     <td align="center">Reload</td>
