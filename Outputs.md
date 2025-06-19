@@ -176,8 +176,32 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td>Life</td>
     <td>Ammo</td>
   </tr>
+<tr>
+    <td align="center">hod3</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr> 
+<tr>
+    <td align="center">gsquad</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr> 
   <tr>
     <td align="center">vcop3</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr> 
+<tr>
+    <td align="center">vcop3_old</td>
     <td align="center">:x:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
