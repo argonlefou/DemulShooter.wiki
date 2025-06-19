@@ -43,7 +43,10 @@ DemulShooter.exe is a command line based executable :
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
-| `vcop3`         | Virtual Cop 3                           |
+| `hod3`         | House of the Dead 3                       |
+| `gsquad`         | Ghost Squad                          |
+| `vcop3`         | Virtual Cop 3    (Cxbx main build)                        |
+| `vcop3_old`         | Virtual Cop 3   (Cxbx Chihiro-DS gun build)                         |
 
 #### For Demul:
 
