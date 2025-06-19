@@ -1,4 +1,4 @@
-For now only Virtua Cop 3 can be played on Cxbx-Reloaded (even with a few sound/graphics/hangs bugs)  
+For now only Virtua Cop 3 can be played on main branch of Cxbx-Reloaded (even with a few sound/graphics/hangs bugs)  
 Aiming is correct in windowed or fullscreen mode
 
 Last tested with Cxbx-Reloaded build `CI-e1ea10c (Sun, Sep 3, 2023 8:45 PM)`
