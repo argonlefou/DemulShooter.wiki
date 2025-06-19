@@ -17,7 +17,7 @@
   * [Raccoon Rampage](./Arcade-PC#raccoon-rampage)
   * [Tomb Raider Arcade](./Arcade-PC#tomb-raider-arcade)
   * [Wild West Shootout](./Wild-West-Shootout)
-* [Chihiro](./#)
+* [Chihiro]()
   * [House of the Dead 3](./House-of-The-Dead-3-(Cxbx‐Reloaded-Chihiro‐DS-Gun-Build))
   * [Ghost Squad](./Ghost-Squad-(Cxbx‐Reloaded-Chihiro‐DS-Gun-Build))
   * [Virtua Cop 3](Virtua-Cop-3-(Cxbx‐Reloaded-Chihiro‐DS-Gun-Build))
