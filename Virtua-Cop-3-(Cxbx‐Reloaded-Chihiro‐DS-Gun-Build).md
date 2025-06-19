@@ -5,10 +5,10 @@ Last tested with Cxbx-Reloaded build `Chihiro-DS 1.0 `
 
 ### Usage :
 
-3. Run Demulshooter for this game :  
+1. Run Demulshooter for this game :  
 `DemulShooter.exe -target=chihiro -rom=vcop3`
 
-4. Run Cxbx-Reloaded with the following command line (No need for calibration in game) :  
+2. Run Cxbx-Reloaded with the following command line (No need for calibration in game) :  
 `cxbxr-ldr.exe /load [_path_to_vc3.xbe_]`
   
 <table>
@@ -49,5 +49,5 @@ Last tested with Cxbx-Reloaded build `Chihiro-DS 1.0 `
   
 * **Do not open Cxbx.exe window alone, to load and run the rom from within : this won't work with DemulShooter !**  
 * The game may crash on some computers at the end of the second level.
-
+* `SERVICE MENU` can be accessed by pressing <kbd>F1</kbd> at the Chihiro boot screen. Use <kbd>F1</kbd> and <kbd>F2</kbd> to edit coin settings and game test mode settings.
 
