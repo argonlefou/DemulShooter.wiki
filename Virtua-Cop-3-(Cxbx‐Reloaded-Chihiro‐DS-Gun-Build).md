@@ -41,8 +41,19 @@ Last tested with Cxbx-Reloaded build `Chihiro-DS 1.0 `
     <td align="center">P2 START</td>
     <td align="center"><kbd>2</kbd>
   </tr>  
-  <td align="center">COIN</td>
+  <tr>
+    <td align="center">COIN</td>
     <td align="center"><kbd>5</kbd>
+  </tr>
+ <tr>
+    <td align="center">P1 Change Weapon</td>
+    <td align="center"><kbd>O</kbd>
+  </tr>  
+  <tr>
+    <td align="center">P2 Change Weapon</td>
+    <td align="center"><kbd>P</kbd>
+  </tr> 
+
 </table>
 
 ### Misc. Notes :
