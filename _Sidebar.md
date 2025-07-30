@@ -33,6 +33,7 @@
   * [Fright Fear Land](./Global-VR#fright-fear-land)
 * [KONAMI Arcade](./KONAMI-Arcade)
   * [Castlevania : The Arcade](./KONAMI-Arcade#castlevania--the-arcade)
+  * [Cooper's 9](./KONAMI-Arcade#coopers-9)
   * [Lethal Enforcers 3](./KONAMI-Arcade#lethal-enforcers-3)
   * [Wartran Troopers](./KONAMI-Arcade#wartran-troopers)
 * [Lindbergh](./Lindbergh)
