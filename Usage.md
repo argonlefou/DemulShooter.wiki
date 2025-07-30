@@ -103,6 +103,7 @@ DemulShooter.exe is a command line based executable :
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
+| `coop9`       |Cooper's 9 |
 | `hcv`       |Castlevania : The Arcade |
 | `le3`       |Lethal Enforcers 3 |
 | `wartran`       |Wartran Troopers |
