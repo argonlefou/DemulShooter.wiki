@@ -63,6 +63,20 @@ This game is normally played with a whip-alike controller (more like a Wiimote).
 
 * Other settings can be changed and saved from TEST menu (coin, language)
 <br><br>
+# Cooper's 9
+
+There is no DemulShooter support for inputs for now, only outputs are supported.
+
+### Usage :
+
+1. Unpack/configure the game with TeknoParrot or JConfig. Both software are supported by DemulShooter
+
+2. Run DemulShooter for this game:  
+`DemulShooter.exe -target=konami -rom=coop9`
+    
+3. Run the game
+
+<br><br>
 # Lethal Enforcers 3
  
 In the current state, the game needs a second screen to run succesfully (otherise, it will crash past the level select screen), even if only the Player1 side of screen will be visible.    
@@ -143,4 +157,4 @@ There is no DemulShooter support for inputs for now, only outputs are supported.
 2. Run DemulShooter for this game:  
 `DemulShooter.exe -target=konami -rom=wartran`
     
-3. Play the game
+3. Run the game
