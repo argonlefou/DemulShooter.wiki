@@ -10,7 +10,7 @@ Last tested with Cxbx-Reloaded build `CI-e1ea10c (Sun, Sep 3, 2023 8:45 PM)`
 2. Configure `START` button as well as `X` gamepad button (Change Weapon) for both controllers.
 
 3. Run Demulshooter for this game :  
-`DemulShooter.exe -target=chihiro -rom=vcop3`
+`DemulShooter.exe -target=chihiro -rom=vcop3_old`
 
 4. Run Cxbx-Reloaded with the following command line (No need for calibration in game) :  
 `cxbxr-ldr.exe /load [_path_to_vc3.xbe_]`
