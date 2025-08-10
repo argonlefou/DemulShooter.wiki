@@ -42,7 +42,7 @@ DemulShooter's input hack can still be used with older version of TeknoParrot, a
     <td align="center">/</td>
   </tr>  
   <tr>
-    <td>gsquad</td>
+    <td>gsevo</td>
     <td align="center">/</td>
     <td align="center">/</td>
     <td align="center">/</td>
