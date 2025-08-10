@@ -1,8 +1,12 @@
 If you checked the option to use outputs from games (See the [Configuration wiki page](./Configuration) for details), DemulShooter will retrieve and send out the game outputs status in order to command various lamp, motors, recoils etc....  
 
-To do so, DemulShooter will behave just like MAME so that you can use the well known [Mame Hooker](http://dragonking.arcadecontrols.com/static.php?page=aboutmamehooker) software to use outputs.  
-
-N.B: This wiki will not cover how to use Mame Hooker (Tutorials are already available [Here](http://dragonking.arcadecontrols.com/static.php?page=mhtutorials))
+To do so, DemulShooter will behave just like MAME and data can be used to control LEDs/Motors thanks to one of the following software:    
+* [Mame Hooker](http://dragonking.arcadecontrols.com/static.php?page=aboutmamehooker)
+* [QMameHook](https://github.com/SeongGino/QMamehook)
+* [Hook of the Reaper](https://hotr.6bolt.com/)
+  
+N.B: This wiki will not cover how to use and configure those programs.  
+Tutorials are already available for [Mame Hooker](http://dragonking.arcadecontrols.com/static.php?page=mhtutorials) and [Hook of the Reaper](https://hotr.6bolt.com/pmwiki.php/Tutorial/Tutorial)
 <br><br>
 ## Enabling Outputs  
 Run DemulShooter_GUI.exe to be able to enable Outputs.  
@@ -44,6 +48,8 @@ Use the following settings :
 - TCP Port : 8000
 
 Once connected, you should see in plain text the rom title, and outputs values as text messages.
+<br><br>
+[LGTCPTester](https://hotr.6bolt.com/pmwiki.php/Tutorial/LGTCPTester) can also be used to monitor those outputs
 <br><br>
 ## Outputs compatibility  
 :x: Not working  
