@@ -1,6 +1,6 @@
 If you checked the option to use outputs from games (See the [Configuration wiki page](./Configuration) for details), DemulShooter will retrieve and send out the game outputs status in order to command various lamp, motors, recoils etc....  
 
-To do so, DemulShooter will behave just like MAME and data can be used to control LEDs/Motors thanks to one of the following software (contact me if some are missinfg from the list):    
+To do so, DemulShooter will behave just like MAME and data can be used to control LEDs/Motors thanks to one of the following software (please contact me if some are missing from the list) :    
 * [Mame Hooker](http://dragonking.arcadecontrols.com/static.php?page=aboutmamehooker)
 * [QMameHook](https://github.com/SeongGino/QMamehook)
 * [Hook of the Reaper](https://hotr.6bolt.com/)
