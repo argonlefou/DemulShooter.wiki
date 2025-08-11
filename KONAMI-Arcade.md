@@ -75,7 +75,21 @@ There is no DemulShooter support for inputs for now, only outputs are supported.
 `DemulShooter.exe -target=konami -rom=coop9`
     
 3. Run the game
+<br><br>
+# Gashaaaan Refills
 
+There is no DemulShooter support for inputs, the game does not need it as there is no per-player device or shoot action (everyone is sharing the same balls to throw)
+
+### Usage :
+
+1. Unpack/configure the game with the launcher
+
+2. Run `Gashaaaan_Launcher.exe` to start the game
+
+2. Run DemulShooter for this game:  
+`DemulShooter.exe -target=konami -rom=gashn2`
+    
+3. Run the game
 <br><br>
 # Lethal Enforcers 3
  
