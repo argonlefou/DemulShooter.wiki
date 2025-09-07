@@ -300,7 +300,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 3. Run the game. 
 
 4. Run DemulShooter for this game :   
-`DemulShooterX64.exe -target=unis -rom=racramp`
+`DemulShooterX64.exe -target=arcadepc -rom=racramp`
 
 
 ### Controls:
