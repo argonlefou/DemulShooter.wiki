@@ -1,7 +1,23 @@
-System 357 is emulated by a specific build of RPCS3 emulator.
+
+
+## TeknoParrot
+
+TeknoParrot has built-in inputs for RPCS3, only use DemulShooter to get Outputs.  
+
+Use the following set of commands to make it work :  
+
+| Game        | Command| 
+| -------------   |-------------       |
+|Dark Escape 4D|`DemulShooterX64.exe -target=rpcs3 -rom=de4d -pname=rpcs3.exe`|  
+|Deadstorm Pirates|`DemulShooterX64.exe -target=rpcs3 -rom=deadstorm -pname=rpcs3.exe`|
+|Razing Storm|`DemulShooterX64.exe -target=rpcs3 -rom=razstorm -pname=rpcs3.exe`|
+|Sailor Zombies|`DemulShooterX64.exe -target=rpcs3 -rom=deadstorm -pname=rpcs3.exe`|  
+
+
+
+## RPCS3 Standalone
+System 357 is emulated by a specific build of RPCS3 emulator.  
 The latest compatible version is `rpcs3-gun.exe` 0.0.27-local_build Alpha.   
-
-
 ### Usage (for each game, as every game need it's own folder/emulator) :
 
 1. Set up your game and RPCS3.  
@@ -60,3 +76,4 @@ No calibration is needed.
 To revert back to the original game, simply remove/recreate PPU cache
 
 * Running DemulShooter **_before_** starting Dead Storm Pirate will cause it to hang on a black screen. Other games will work whether DemulShooter is started after or before
+
