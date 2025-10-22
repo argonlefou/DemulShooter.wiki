@@ -259,6 +259,7 @@ DemulShooterX64.exe is a command line based executable :
 | `drk`           | Drakon : Realm Keepers                |
 | `eai`           | Elevator Action Invasion                |
 | `marss`         | Mars Sortie                           | 
+| `mib`         | Men In Black                           | 
 | `misimp`         | Mission Impossible Arcade                      | 
 | `nha`           | Night Hunter Arcade                     |  
 | `racramp`       | Raccoon Rampage                     | 
