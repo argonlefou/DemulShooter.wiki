@@ -38,6 +38,6 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 
 ### Misc. Notes:
 * Use `-nocrosshair` option in DemulShooterX64 command line to remove crosshairs
-* Use `-nogun option` in DemulShooterX64 command line to remove guns from screen
+* Use `-nogun` option in DemulShooterX64 command line to remove guns from screen
 * `MIB_BepInEx_DemulShooter_Plugin.ini` also has a setting to change game resolution: as for all unity games, it is not designed to run in any other resolution than the native one so display/aiming issue will surely happen. I'm only using it to debug, but decided to keep the option available in the file.
 
