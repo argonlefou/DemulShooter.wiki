@@ -6,6 +6,6 @@ There is no input support from DemulShooter (Teknoparrot has it's own RawInput h
 1. Run the game with Teknoparrot  
 
 2. Run DemulShooter like this:  
-`DemulShooter.exe -target=ppmarket-rom=policetr2`
+`DemulShooter.exe -target=ppmarket -rom=policetr2`
 <br><br>
 <br/><br/>
