@@ -293,9 +293,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 
 1. Unpack the game.
 
-2. Patch the game with the `RacconRampage_Patcher.exe` located in `RSGame\Binaries\Win64\`.
-
-**_Note: Patcher will be integrated in DemulShooter_GUI (just like Elevator Action Invasion) soon_**
+2. Run `DemulShooter_GUI.exe`, select `Raccoon Rampage` page and patch the game.
 
 3. Run the game. 
 
@@ -342,7 +340,7 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
     <td colspan="3" align="center">Credits P4</td>
   </tr> 
   <tr>
-    <td align="center"><kbd>9</kbd></td>
+    <td align="center"><kbd>&uarr;</kbd></td>
     <td colspan="3" align="center">Settings Menu</td>
   </tr> 
   <tr>
