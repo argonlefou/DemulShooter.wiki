@@ -226,7 +226,7 @@ Use DemulShooterX64 to read those outputs with MameHooker.
 ### Usage :
 1. Install the game
 
-2. Run `DemulShooter_GUI`, selecy the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where the `DCOP.exe` file is located.
+2. Run `DemulShooter_GUI`, select the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where the `DCOP.exe` file is located.
 
 3. Some settings can be changed by editing the `/BepInex/plugins/DCOP_BepInEx_DemulShooter_Plugin.ini` file
 
