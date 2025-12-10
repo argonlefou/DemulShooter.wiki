@@ -3,7 +3,7 @@ The plugin itself will add default Mouse+Keyboard control to the game, as long a
 
 Once started, DemulShooter will take over Inputs (with multiplayer possibilities) and will offer Outputs support.
 
-Shell program and backup files are not needed. 
+SEGA `Shell` program and backup files are not needed. 
 
 ### Usage :
 
