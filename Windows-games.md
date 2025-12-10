@@ -235,6 +235,9 @@ Use DemulShooterX64 to read those outputs with MameHooker.
 5. Run DemulShooterX64 for this game:  
 `DemulShooterX64.exe -target=windows -rom=dcop`
 
+### Misc. Notes:
+* Set `FORCE_RESOLUTION=1` in plugin ini file to force a custom resolution (result may vary based on the game/screen/GPU)
+
 <br><br>
 
 ## Friction
