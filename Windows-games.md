@@ -522,13 +522,12 @@ Use `DemulShooterx64.exe` to fix aiming and use local coop if wanted (Oviously, 
 
 ### Usage :
 
-1. Copy the content of DemulShooter's subdirectory `\Unity\OperationWolfReturn` to the base directory of the game, where `OperationWolf.exe` is located
+1. Run `DemulShooter_GUI`, select the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where `OperationWolf.exe` is located
 
-2. Run DemulShooter for the game :  
-`DemulShooterX64.exe -target=windows -rom=opwolfr`  
+2. Then run the game using `OperationWolf.exe`
 
-3. Then run the game using `OperationWolf.exe`
-
+3. Run DemulShooter for the game :  
+`DemulShooterX64.exe -target=windows -rom=opwolfr` 
 
 ### Controls : 
 <table>
