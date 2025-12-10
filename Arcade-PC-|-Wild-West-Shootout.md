@@ -32,11 +32,39 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
     <td align="center">/</td>
     <td align="center">Reload</td>
   </tr>  
+<tr>
+    <td align="center"><b>Default Keyboard Button</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>   
+<tr>
+    <td align="center"><kbd>1</kbd></td>
+    <td colspan="3" align="center">P1 START</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>2</kbd></td>
+    <td colspan="3" align="center">P2 START</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>5</kbd></td>
+    <td colspan="3" align="center">Credits P1</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>6</kbd></td>
+    <td colspan="3" align="center">Credits P2</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>0</kbd></td>
+    <td colspan="3" align="center">Settings Menu</td>
+  </tr>   
+  <tr>
+    <td align="center"><kbd>enter</kbd></td>
+    <td colspan="3" align="center">Menu : validate</td>
+  </tr>    
 </table>
 
 ### Misc. Notes:
-* Once in TEST MENU, navigate with `Q`(or `A`, watch your Keyboard QWERTY/AZERTY mapping) and `D` keyboard keys, and save with `S`
+* Once in TEST MENU, navigate with `MENU` key save with `VALIDATE` key
 * All TEST MENU settings can be used (Crosshair, autofire, etc..), except gun calibration (this will have no impact)
-* There are known bugs (4/3 resolution on 16/9 fullscreen, DemulShooter must be run after the game, etc...) that will be adressed later
+* Set `FORCE_RESOLUTION=1` in plugin ini file to force a custom resolution (result may vary based on the game/screen/GPU)
 
 
