@@ -16,7 +16,7 @@
   * [Plants VS Zombies : Last Stand](./Arcade-PC-|-Plants-Vs-Zombies-:-Last-Stand)
   * [Rabbids Hollywood Arcade](./Arcade-PC-|-Rabbids-Hollywood-Arcade)
   * [Raccoon Rampage](./Arcade-PC-|-Raccoon-Rampage)
-  * [Robin Hood Arcade](./Arcade-PC-|-Robin-Hood-Arcade)
+  * [Robin Hood](./Arcade-PC-|-Robin-Hood-Arcade)
   * [Tomb Raider Arcade](./Arcade-PC-|-Tomb-Raider-Arcade)
   * [Wild West Shootout](./Arcade-PC-|-Wild-West-Shootout)
 * [Chihiro]()
