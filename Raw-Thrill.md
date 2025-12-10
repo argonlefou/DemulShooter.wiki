@@ -40,7 +40,7 @@ This game is working on Linux based plateform, but beeing Unity based it has bee
 
 2. Run `DemulShooter_GUI`, select the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where the `Nerf.exe` file is located.
 
-3. Some settings can be changed by editing the `/BepInex/plugins/NerfArcade_BepInEx_DemulShooter_Plugin.ini` file
+3. Some buttons and settings can be changed by editing the `/BepInex/plugins/NerfArcade_BepInEx_DemulShooter_Plugin.ini` file
     
 4. Run the game  
 
