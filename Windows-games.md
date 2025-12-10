@@ -524,7 +524,9 @@ Use `DemulShooterx64.exe` to fix aiming and use local coop if wanted (Oviously, 
 
 1. Run `DemulShooter_GUI`, select the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where `OperationWolf.exe` is located
 
-2. Then run the game using `OperationWolf.exe`
+2. Edit the `/BepInex/plugins/OperationWolf_BepInEx_DemulShooter_Plugin.ini` file to set the P2 Grenade button/key
+
+3. Then run the game using `OperationWolf.exe`
 
 3. Run DemulShooter for the game :  
 `DemulShooterX64.exe -target=windows -rom=opwolfr` 
