@@ -9,11 +9,11 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
 
 1. Unpack the game files
 
-2. Copy the content of DemulShooter's `\Unity\PointBlankX\` directory to the main game folder, where the `PBX100-2-NA-MPR0-A63.exe` file is located. 
+2. Run `DemulShooter_GUI`, select the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where the `PBX100-2-NA-MPR0-A63.exe` file is located. 
 
 3. Edit the newly copied `Setting.ini` file (located in `PBX100-2-NA-MPR0-A63_Data\` subdirectory of the game) to your needs. Available options and values are written in the ini file.
 
-4. You can also edit the `PBX_BepInEx_DemulShooter_Plugin.ini` file located in the `BepInEx\plugins\` subdirectory to edit some game display settings (resolution + fullscreen mode)
+4. Some buttons and settings can be changed by editing the `/BepInex/plugins/PointBlankX_BepInEx_DemulShooter_Plugin.ini` file
 
 5. Run the game
 
@@ -40,7 +40,7 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
     <td align="center">/</td>
   </tr>  
 <tr>
-    <td align="center"><b>Keyboard Button</b></td>
+    <td align="center"><b>Default Keyboard Button</b></td>
     <td colspan="3" align="center"><b>Action</b></td>
   </tr>  
   <tr>
