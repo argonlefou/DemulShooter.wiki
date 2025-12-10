@@ -12,7 +12,7 @@
   * [Mars Sortie](./Mars-Sortie)
   * [Men In Black](./Men-In-Black)
   * [Mission Impossible Arcade](./Mission-Impossible-Arcade)
-  * [Night Hunter](./Night-Hunter-arcade)
+  * [Night Hunter](./Arcade-PC-|-Night-Hunter-arcade)
   * [Plants VS Zombies : Last Stand](./Plants-Vs-Zombies-:-Last-Stand)
   * [Rabbids Hollywood Arcade](./Arcade-PC-|-Rabbids-Hollywood-Arcade)
   * [Raccoon Rampage](./Arcade-PC#raccoon-rampage)
