@@ -7,7 +7,7 @@
 * [Outputs](./Outputs)
 * [Arcade PC](./Arcade-PC)
   * [Drakon : Realm Keepers](./Arcade-PC-|-Drakon-:-Realm-Keepers-(Standalone))
-  * [Elevator Action Invasion](./Arcade-PC#elevator-action-invasion)
+  * [Elevator Action Invasion](./Arcade-PC-|-Elevator-Action-Invasion)
   * [Ghostbusters](./Arcade-PC-|-Ghostbusters)
   * [Mars Sortie](./Arcade-PC-|-Mars-Sortie)
   * [Men In Black](./Arcade-PC-|-Men-In-Black)
