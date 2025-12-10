@@ -4,7 +4,7 @@ It has no input support from DemulShooter (Teknoparrot has it's own RawInput har
 ### Usage :
 1. Run the game with Teknoparrot  
 
-2. Run DemulShooter like this:  
+2. Run DemulShooter for this game: 
 `DemulShooter.exe -target=arcadepc -rom=gbusters`
 <br><br>
 
