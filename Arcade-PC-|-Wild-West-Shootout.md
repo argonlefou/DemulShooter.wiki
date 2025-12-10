@@ -13,7 +13,7 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
     
 4. Run the game
 
-5. Run DemulShooterfor this game : 
+5. Run DemulShooterfor this game :  
 `DemulShooter.exe -target=arcadepc -rom=wws`
 
 
