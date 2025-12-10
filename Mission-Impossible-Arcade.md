@@ -83,4 +83,4 @@ SEGA `Shell` program and backup files are not needed.
 
 ### Misc. Notes:
 * Use `-nocrosshair` option in DemulShooterX64 command line to remove crosshairs
-* Game resolution can be changed by editing `/BepInEx/plugins/MissionImpossible_BepInEx_DemulShooter_Plugin.ini`, but game was not designed to scale elements to any resolution so bugs/aiming issue can happen depending on the wanted resolution...
+* Set `FORCE_RESOLUTION=1` in plugin ini file to force a custom resolution (result may vary based on the game/screen/GPU)
