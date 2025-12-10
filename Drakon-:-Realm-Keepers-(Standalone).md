@@ -4,17 +4,15 @@ That game is Unity based and can be run as a standalone.
 
 1. Unpack the game files
 
-2. Copy the content of DemulShooter's `\Unity\Drakon\` directory to the main game folder, where the `Game.exe` file is located. 
+2. Run `DemulShooter_GUI`, select the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where the `Game.exe` file is located. 
 
-3. You can edit the `Drakon_BepInEx_IL2CPP_DemulShooter_Plugin.ini` file located in the `BepInEx\plugins\` subdirectory to edit some game display settings (resolution + fullscreen mode)
+3. Some settings can be changed by editing the `/BepInex/plugins/Drakon_BepInEx_DemulShooter_Plugin.ini` file
 
-5. Run the game (The first time may take a few seconds for the plugin to decompile properly). 
+4. Run the game (The first time may take a few seconds for the plugin to decompile properly). 
 
 **_Note: Online connection may be necessarry that first time for BepInEx to download the necessary libs_**
 
-
-
-6. Run DemulShooter for this game:  
+5. Run DemulShooter for this game:  
 `DemulShooterX64.exe -target=arcadepc-rom=drk`
 
   
@@ -37,7 +35,7 @@ That game is Unity based and can be run as a standalone.
     <td align="center">/</td>
   </tr>  
 <tr>
-    <td align="center"><b>Keyboard Button</b></td>
+    <td align="center"><b>Default Keyboard Button</b></td>
     <td colspan="3" align="center"><b>Action</b></td>
   </tr>  
   <tr>
