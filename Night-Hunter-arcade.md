@@ -78,6 +78,8 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
 </table>
 
 ### Misc. Notes:
+* Use `-nocrosshair` option in DemulShooterX64 command line to remove crosshairs
+* Use `-nogun` option in DemulShooterX64 command line to remove guns from screen
 * Set `FORCE_RESOLUTION=1` in plugin ini file to force a custom resolution (result may vary based on the game/screen/GPU)
 * Using higher resolution than 1920x1080 has been reported buggy with the aim stuck in a part of the screen
 * Using smaller resolution then the native 1920x1080 may cause ennemies to not be visible sometimes, out of the screen boudaries.  
