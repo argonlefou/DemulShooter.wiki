@@ -19,7 +19,7 @@
   * [Robin Hood](./Arcade-PC-|-Robin-Hood)
   * [Tomb Raider Arcade](./Arcade-PC-|-Tomb-Raider-Arcade)
   * [Wild West Shootout](./Arcade-PC-|-Wild-West-Shootout)
-* [Chihiro]()
+* **Chihiro**
   * [House of the Dead 3](./Chihiro-|-House-of-The-Dead-3-(Cxbx‐Reloaded-Chihiro‐DS-Gun-Build))
   * [Ghost Squad](./Chihiro-|-Ghost-Squad-(Cxbx‐Reloaded-Chihiro‐DS-Gun-Build))
   * [Virtua Cop 3](./Chihiro-|-Virtua-Cop-3-(Cxbx‐Reloaded-Chihiro‐DS-Gun-Build))
