@@ -92,3 +92,4 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
 
 ### Misc. Notes:
 * Use `-nocrosshair` option in DemulShooterX64 command line to remove crosshairs
+* Set `FORCE_RESOLUTION=1` in plugin ini file to force a custom resolution (result may vary based on the game/screen/GPU)
