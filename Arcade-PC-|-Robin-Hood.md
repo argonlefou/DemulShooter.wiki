@@ -4,5 +4,5 @@ Use it only to get outputs from the game.
 ### Usage :
 1. Run the game. 
 
-2. Run DemulShooter like this:  
+2. Run DemulShooter for this game:  
 `DemulShooter.exe -target=arcadepc -rom=rhood`
