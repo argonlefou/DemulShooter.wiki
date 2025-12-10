@@ -16,7 +16,7 @@
   * [Plants VS Zombies : Last Stand](./Plants-Vs-Zombies-:-Last-Stand)
   * [Rabbids Hollywood Arcade](./Arcade-PC-|-Rabbids-Hollywood-Arcade)
   * [Raccoon Rampage](./Arcade-PC#raccoon-rampage)
-  * [Tomb Raider Arcade](./Arcade-PC#tomb-raider-arcade)
+  * [Tomb Raider Arcade](./Arcade-PC-|-Tomb-Raider-Arcade)
   * [Wild West Shootout](./Wild-West-Shootout)
 * [Chihiro]()
   * [House of the Dead 3](./House-of-The-Dead-3-(Cxbx‐Reloaded-Chihiro‐DS-Gun-Build))
