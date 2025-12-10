@@ -1,13 +1,20 @@
+This game is a Unity-based arcade game, and the usual hooking procedures of DemulShooter have been replaced by the use of some Unity plugin to mod the game.  
+The plugin itself will add default Mouse+Keyboard control to the game, as long as DemulShooter is not running.
+
+Once started, DemulShooter will take over Inputs (with multiplayer possibilities) and will offer Outputs support.
+
 ### Usage :
 
 1. Unpack and properly set the game (no help will be given here for that part) so that it can boot correctly
 
-2. Copy the content of DemulShooter's `\Unity\PlantsVzZombies\` directory to the `pvz` game folder, where the `Pvz.exe` file is located. 
+2. Run `DemulShooter_GUI`, select the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where the `Pvz.exe` file is located. 
 
-3. Run DemulShooter for this game:  
+3. Some buttons can be changed by editing the `/BepInex/plugins/PvZ_BepInEx_DemulShooter_Plugin.ini` file
+
+4. Run DemulShooter for this game:  
 `DemulShooter.exe -target=arcadepc -rom=pvz`
     
-3. Run `Shell.exe` from the `Shell` folder to start the game.
+5. Run `Shell.exe` from the `Shell` folder to start the game.
 
 ### Controls :
 
