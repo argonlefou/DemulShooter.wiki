@@ -15,7 +15,7 @@
   * [Night Hunter](./Arcade-PC-|-Night-Hunter-arcade)
   * [Plants VS Zombies : Last Stand](./Arcade-PC-|-Plants-Vs-Zombies-:-Last-Stand)
   * [Rabbids Hollywood Arcade](./Arcade-PC-|-Rabbids-Hollywood-Arcade)
-  * [Raccoon Rampage](./Arcade-PC#raccoon-rampage)
+  * [Raccoon Rampage](./Arcade-PC-|-Raccoon-Rampage)
   * [Tomb Raider Arcade](./Arcade-PC-|-Tomb-Raider-Arcade)
   * [Wild West Shootout](./Arcade-PC-|-Wild-West-Shootout)
 * [Chihiro]()
