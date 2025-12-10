@@ -44,7 +44,7 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
     <td colspan="3" align="center"><b>Action</b></td>
   </tr>  
   <tr>
-    <td align="center"><kbd>BACKSPACE</kbd></td>
+    <td align="center"><kbd>0</kbd></td>
     <td colspan="3" align="center">TEST Switch</td>
   </tr>  
   <tr>
