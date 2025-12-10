@@ -6,7 +6,7 @@
   * [DemulShooterX64.exe](./Usage#demulshooterx64exe-command-line-usage)  
 * [Outputs](./Outputs)
 * [Arcade PC](./Arcade-PC)
-  * [Drakon : Realm Keepers](./Arcade-PC#drakon--realm-keepers-standalone)
+  * [Drakon : Realm Keepers](./Drakon-:-Realm-Keepers-(Standalone))
   * [Elevator Action Invasion](./Arcade-PC#elevator-action-invasion)
   * [Ghostbusters](./Ghostbusters)
   * [Mars Sortie](./Mars-Sortie)
