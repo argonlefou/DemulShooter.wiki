@@ -550,9 +550,6 @@ Use `DemulShooterx64.exe` to fix aiming and use local coop if wanted (Oviously, 
   </tr>  
 </table>
 
-DemulShooter custom added control :   
-<kbd>F</kbd> : Grenade for Player 2
-
 Every other control is to be configured in the game's options as you like.  
 Only the trigger and the reload action will be disabled and overwritten by Demulshooter.   
 
