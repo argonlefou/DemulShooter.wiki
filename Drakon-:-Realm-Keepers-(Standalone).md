@@ -35,7 +35,7 @@ That game is Unity based and can be run as a standalone.
     <td align="center">/</td>
   </tr>  
 <tr>
-    <td align="center"><b>Default Keyboard Button</b></td>
+    <td align="center"><b>Keyboard Button</b></td>
     <td colspan="3" align="center"><b>Action</b></td>
   </tr>  
   <tr>
@@ -60,3 +60,4 @@ That game is Unity based and can be run as a standalone.
 
 ### Misc. Notes:
 * You can remove crosshairs by adding the `-nocrosshair` option in DemulShooter command line  
+* Set `FORCE_RESOLUTION=1` in plugin ini file to force a custom resolution (result may vary based on the game/screen/GPU)
