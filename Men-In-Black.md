@@ -4,15 +4,15 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 
 1. Unpack the game (do not use any modified dll, especially **_Assembly-CSharp.dll_**, as this can cause issues)
 
-2. Copy the content of DemulShooter's `\Unity\MenInBlack\` directory to the main game folder, where the `MIB.exe` file is located.
+2. Run `DemulShooter_GUI`, select the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where the `MIB.exe` file is located.
 
-3. In the main game folder, run `MIB_ServiceMenu.exe` if you want to edit some of the game's settings
+3. Some buttons and settings can be changed by editing the `/BepInex/plugins/DCOP_BepInEx_DemulShooter_Plugin.ini` file  
 
-4. From the main game folder, edit `\BepInEx\plugins\MIB_BepInEx_DemulShooter_Plugin.ini` if you want to change the game buttons.
+4. In the main game folder, run `MIB_ServiceMenu.exe` if you want to edit some of the game's settings
     
 5. Run the game
 
-6. Run DemulShooterfor this game : 
+6. Run DemulShooter for this game : 
 `DemulShooterX64.exe -target=arcadepc -rom=mib`
 
 
@@ -39,5 +39,5 @@ This game is a Unity-based arcade game, and the usual hooking procedures of Demu
 ### Misc. Notes:
 * Use `-nocrosshair` option in DemulShooterX64 command line to remove crosshairs
 * Use `-nogun` option in DemulShooterX64 command line to remove guns from screen
-* `MIB_BepInEx_DemulShooter_Plugin.ini` also has a setting to change game resolution: as for all unity games, it is not designed to run in any other resolution than the native one so display/aiming issue will surely happen. I'm only using it to debug, but decided to keep the option available in the file.
+* Set `FORCE_RESOLUTION=1` in plugin ini file to force a custom resolution (result may vary based on the game/screen/GPU)
 
