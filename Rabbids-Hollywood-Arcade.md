@@ -73,7 +73,7 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
     <td colspan="3" align="center">Credits P4</td>
   </tr> 
   <tr>
-    <td align="center"><kbd>&uarr;</kbd></td>
+    <td align="center"><kbd>0</kbd></td>
     <td colspan="3" align="center">Settings Menu</td>
   </tr> 
   <tr>
