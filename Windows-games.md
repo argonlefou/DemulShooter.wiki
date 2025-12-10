@@ -224,13 +224,15 @@ This game is available on Steam and has some Outputs working natively with an Ar
 Use DemulShooterX64 to read those outputs with MameHooker.
 
 ### Usage :
-1. Install the game and the arcade plugin.
+1. Install the game
 
-2. Copy the content of DemulShooter's `\Unity\DCOP\` directory to the main game folder, where the `DCOP.exe` file is located.
+2. Run `DemulShooter_GUI`, selecy the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where the `DCOP.exe` file is located.
 
-2. Run the game
+3. Some settings can be changed by editing the `/BepInex/plugins/DCOP_BepInEx_DemulShooter_Plugin.ini` file
 
-4. Run DemulShooterX64 for this game:  
+4. Run the game
+
+5. Run DemulShooterX64 for this game:  
 `DemulShooterX64.exe -target=windows -rom=dcop`
 
 <br><br>
