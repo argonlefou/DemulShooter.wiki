@@ -36,6 +36,42 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
     <td align="center">/</td>
     <td align="center">/</td>
   </tr>  
+<tr>
+    <td align="center"><b>Keyboard Button</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>    
+  <tr>
+    <td align="center"><kbd>5</kbd></td>
+    <td colspan="3" align="center">Credits P1</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>6</kbd></td>
+    <td colspan="3" align="center">Credits P2</td>
+  </tr> 
+<tr>
+    <td align="center"><kbd>7</kbd></td>
+    <td colspan="3" align="center">Credits P3</td>
+  </tr> 
+<tr>
+    <td align="center"><kbd>8</kbd></td>
+    <td colspan="3" align="center">Credits P4</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>&uarr;</kbd></td>
+    <td colspan="3" align="center">Settings Menu</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>&uarr;</kbd></td>
+    <td colspan="3" align="center">Menu : Up</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>&darr;</kbd></td>
+    <td colspan="3" align="center">Menu : Down</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>enter</kbd></td>
+    <td colspan="3" align="center">Menu : validate</td>
+  </tr>  
 </table>
 
 ### Misc. Notes:
