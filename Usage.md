@@ -37,6 +37,7 @@ DemulShooter.exe is a command line based executable :
 | -------------   |-------------                            |
 | `gbuster`           | Ghhostbusters                      |
 | `pvz`           | Plants Vs Zombies : Last Stand                     |
+| `rhood`           | Robin Hood Arcade                     |
 | `wws`           | Wild West Shootout                      |
 
 #### For Chihiro:
