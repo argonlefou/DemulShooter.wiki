@@ -37,9 +37,25 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
     <td align="center">/</td>
   </tr>  
 <tr>
-    <td align="center"><b>Keyboard Button</b></td>
+    <td align="center"><b>Default Keyboard Button</b></td>
     <td colspan="3" align="center"><b>Action</b></td>
-  </tr>    
+  </tr>   
+<tr>
+    <td align="center"><kbd>1</kbd></td>
+    <td colspan="3" align="center">P1 START</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>2</kbd></td>
+    <td colspan="3" align="center">P2 START</td>
+  </tr> 
+<tr>
+    <td align="center"><kbd>3</kbd></td>
+    <td colspan="3" align="center">P3 START</td>
+  </tr> 
+<tr>
+    <td align="center"><kbd>4</kbd></td>
+    <td colspan="3" align="center">P4 START</td>
+  </tr>  
   <tr>
     <td align="center"><kbd>5</kbd></td>
     <td colspan="3" align="center">Credits P1</td>
