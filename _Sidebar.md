@@ -14,7 +14,7 @@
   * [Mission Impossible Arcade](./Mission-Impossible-Arcade)
   * [Night Hunter](./Night-Hunter-arcade)
   * [Plants VS Zombies : Last Stand](./Plants-Vs-Zombies-:-Last-Stand)
-  * [Rabbids Hollywood Arcade](./Rabbids-Hollywood-Arcade)
+  * [Rabbids Hollywood Arcade](./Arcade-PC-|-Rabbids-Hollywood-Arcade)
   * [Raccoon Rampage](./Arcade-PC#raccoon-rampage)
   * [Tomb Raider Arcade](./Arcade-PC#tomb-raider-arcade)
   * [Wild West Shootout](./Wild-West-Shootout)
