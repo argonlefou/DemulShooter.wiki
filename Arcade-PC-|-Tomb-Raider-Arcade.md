@@ -35,11 +35,61 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
     <td align="center">Trigger</td>
     <td align="center">/</td>
     <td align="center">Reload</td>
+  </tr>
+<tr>
+    <td align="center"><b>Default Keyboard Button</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>   
+<tr>
+    <td align="center"><kbd>1</kbd></td>
+    <td colspan="3" align="center">P1 START</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>2</kbd></td>
+    <td colspan="3" align="center">P2 START</td>
+  </tr> 
+<tr>
+    <td align="center"><kbd>3</kbd></td>
+    <td colspan="3" align="center">P3 START</td>
+  </tr> 
+<tr>
+    <td align="center"><kbd>4</kbd></td>
+    <td colspan="3" align="center">P4 START</td>
   </tr>  
+  <tr>
+    <td align="center"><kbd>5</kbd></td>
+    <td colspan="3" align="center">Credits P1</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>6</kbd></td>
+    <td colspan="3" align="center">Credits P2</td>
+  </tr> 
+<tr>
+    <td align="center"><kbd>7</kbd></td>
+    <td colspan="3" align="center">Credits P3</td>
+  </tr> 
+<tr>
+    <td align="center"><kbd>8</kbd></td>
+    <td colspan="3" align="center">Credits P4</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>0</kbd></td>
+    <td colspan="3" align="center">Settings Menu</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>&uarr;</kbd></td>
+    <td colspan="3" align="center">Menu : Up</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>&darr;</kbd></td>
+    <td colspan="3" align="center">Menu : Down</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>enter</kbd></td>
+    <td colspan="3" align="center">Menu : validate</td>
+  </tr>    
 </table>
 
 ### Misc. Notes:
 * Use `-nocrosshair` option in DemulShooterX64 command line to remove crosshairs
-* Credits Keys are `C`, `V`, `B`, `N` for P1...P4
-* Start Keys are `Numpad1`, `Numpad3`, `Numpad7`, `Numpad9` for P1...P4
-* Quit with `ESC`
+* Set `FORCE_RESOLUTION=1` in plugin ini file to force a custom resolution (result may vary based on the game/screen/GPU)
