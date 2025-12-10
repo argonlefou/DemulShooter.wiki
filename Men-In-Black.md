@@ -1,4 +1,7 @@
-This game is a Unity-based arcade game, and the usual hooking procedures of DemulShooter have been replaced by a Unity pluggin to install so that the game can be accessed by DemulShooter :
+This game is a Unity-based arcade game, and the usual hooking procedures of DemulShooter have been replaced by the use of some Unity plugin to mod the game.  
+The plugin itself will add default Mouse+Keyboard control to the game, as long as DemulShooter is not running.
+
+Once started, DemulShooter will take over Inputs (with multiplayer possibilities) and will offer Outputs support.
 
 ### Usage :
 
