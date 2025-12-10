@@ -8,7 +8,7 @@
 * [Arcade PC](./Arcade-PC)
   * [Drakon : Realm Keepers](./Drakon-:-Realm-Keepers-(Standalone))
   * [Elevator Action Invasion](./Arcade-PC#elevator-action-invasion)
-  * [Ghostbusters](./Ghostbusters)
+  * [Ghostbusters](./Arcade-PC-|-Ghostbusters)
   * [Mars Sortie](./Mars-Sortie)
   * [Men In Black](./Men-In-Black)
   * [Mission Impossible Arcade](./Mission-Impossible-Arcade)
