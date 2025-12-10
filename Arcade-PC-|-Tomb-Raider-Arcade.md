@@ -1,13 +1,16 @@
-## Tomb Raider Arcade
-This game is a Unity-based arcade game, and the usual hooking procedures of DemulShooter have been replaced by a Unity pluggin to install so that the game can be accessed by DemulShooter :  
+This game is a Unity-based arcade game, and the usual hooking procedures of DemulShooter have been replaced by the use of some Unity plugin to mod the game.  
+The plugin itself will add default Mouse+Keyboard control to the game, as long as DemulShooter is not running.
+
+Once started, DemulShooter will take over Inputs (with multiplayer possibilities) and will offer Outputs support.
+
 
 ### Usage :
 
 1. Unpack the game
 
-2. Copy the content of DemulShooter's `\Unity\TombRaider\` directory to the main game folder, where the `Game.exe` file is located.
+2. Run `DemulShooter_GUI`, select the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where the `Game.exe` file is located.
 
-3. Go back to the game folder, run `TombRaider_Operator.exe` to set display options (You may have to run the game once if the Registry Key is not found) and Arcade Operator Settings.
+3. Some settings can be changed by editing the `/BepInex/plugins/TombRaider_BepInEx_DemulShooter_Plugin.ini` file
   
 5. Run the game
 
