@@ -70,9 +70,6 @@ Click the install button and select m2emulator .exe folder to install the script
 To set the game’s credits options, and allow the use of a separate button for the ACTION command.  
 By default the ACTION command is activated with the same button than RELOAD (thus allowing to play with a 3 buttons-mouse alone).  
 Changing that option will allow to choose a separate button for ACTION command, but a supplementary keyboard/device will be required (other than just a lightgun).  
- 
-* #### Rabbids Hollywood Arcade:  
-To install the DemulShooter Unity plugin to the game.  
 
 * #### RPCS3 (System 357) :  
 To patch the game's cache file, blocking all original inputs from the emulator so that DemulShooter can inject it's own values.  
@@ -82,8 +79,8 @@ You can also set the keys to be used with the games.
 To set keyboard keys used by the Taito Type X "Silent Hill The Arcade" game.  
 These keys need to be set for the game to be playable (with or without DemulShooter)  
     
-* #### Wild West Shootout:  
-To install the DemulShooter Unity plugin to the game. 
+* #### Unity Plugin Installation:  
+To install DemulShooter Unity plugins to various games
 
 * #### Outputs  
 To enable outputs (mostly lamps and recoil).  
