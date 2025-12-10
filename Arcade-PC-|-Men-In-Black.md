@@ -15,7 +15,7 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
     
 5. Run the game
 
-6. Run DemulShooter for this game : 
+6. Run DemulShooter for this game :  
 `DemulShooterX64.exe -target=arcadepc -rom=mib`
 
 
