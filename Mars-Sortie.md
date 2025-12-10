@@ -4,15 +4,17 @@ That game is Unity based and can be run as a standalone.
 
 1. Unpack the game files
 
-2. Copy the content of DemulShooter's `\Unity\MarsSortie\` directory to the main game folder, where the `Shooter.exe` file is located. 
+2. Run `DemulShooter_GUI`, select the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where the `Shooter.exe` file is located. 
 
-3. Open `Config.xml` file and set max players with the `players="x"` option according to your needs. DemulShooter will only be able to handle up to 4 players.
+3. Some settings can be changed by editing the `/BepInex/plugins/MarsSortie_BepInEx_DemulShooter_Plugin.ini` file
 
-4. You can also edit both COM port lines and set them to `enable=false` if you want to prevent the game from pinging your COM devices.
+4. Open `Config.xml` file and set max players with the `players="x"` option according to your needs. DemulShooter will only be able to handle up to 4 players.
 
-5. Run the game
+5. You can also edit both COM port lines and set them to `enable=false` if you want to prevent the game from pinging your COM devices.
 
-6. Run DemulShooter for this game:  
+6. Run the game
+
+7. Run DemulShooter for this game:  
 `DemulShooterX64.exe -target=arcadepc -rom=marss`
 
   
@@ -70,7 +72,9 @@ That game is Unity based and can be run as a standalone.
 </table>
 
 ### Misc. Notes:
+* The plugin will force the language to `ENGLISH`
 * You can remove crosshairs the TEST menu (Main Menu <kbd>&rarr;</kbd> Option 3 <kbd>&rarr;</kbd> Option 8)
 * Game mode can be changed in the TEST menu, some are time limited, others are bullets limited (Main Menu <kbd>&rarr;</kbd> Option 3 <kbd>&rarr;</kbd> Option 4)
 * Any webcam should be used to replace the game original camera system to take picture of players  
 * Camera can be deactivated in the TEST menu (Main Menu <kbd>&rarr;</kbd> Option 1 <kbd>&rarr;</kbd> Option 1 <kbd>&rarr;</kbd> Option 5 <kbd>&rarr;</kbd> Small option to the right of the blue text at the bottom)
+* Set `FORCE_RESOLUTION=1` in plugin ini file to force a custom resolution (result may vary based on the game/screen/GPU)
