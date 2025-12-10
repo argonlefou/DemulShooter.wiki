@@ -1,0 +1,82 @@
+### Usage :
+
+1. Unpack the game
+
+2. The first time you are using the game, run `DemulShooter_GUI`, go to the `Elevator Action Invasion` page in the drop down list. Select the game's folder and patch the game to remove dongle check and prepare it for DemulShooter.    
+
+3. Optionally, you can also set the game's buttons
+
+4. Run the game
+
+5. Run DemulShooter for this game :   
+`DemulShooterX64.exe -target=arcadepc-rom=eai`
+
+
+### Controls:
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Elevator Action Invasion</b>
+  </tr>  
+  <tr>
+    <td><b>Mouse Buttons</b></td>
+    <td align="center"><b>Left</b></td>
+    <td align="center"><b>Middle</b></td>
+    <td align="center"><b>Right</b></td>
+  </tr>  
+  <tr>
+    <td><b>Action</b></td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">/</td>
+  </tr>  
+  <tr>
+    <td align="center"><b>Keyboard Button</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>1</kbd></td>
+    <td colspan="3" align="center">P1 Start</td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>2</kbd></td>
+    <td colspan="3" align="center">P2 Start</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>5</kbd></td>
+    <td colspan="3" align="center">Credits P1</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>6</kbd></td>
+    <td colspan="3" align="center">Credits P2</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>9</kbd></td>
+    <td colspan="3" align="center">Settings Menu</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>&uarr;</kbd></td>
+    <td colspan="3" align="center">Menu : Up</td>
+  </tr>
+<tr>
+    <td align="center"><kbd>&darr;</kbd></td>
+    <td colspan="3" align="center">Menu : Down</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>enter</kbd></td>
+    <td colspan="3" align="center">Menu : validate</td>
+  </tr>  
+</table>
+
+### Misc. Notes:
+* The game is designed to run on a vertical screen. This has been tested and working fullscreen on a 1920p display vertically oriented.  
+* On an horizontal display, you can change settings in `\AppData\Local\ESGame\Saved\Config\WindowsNoEditor\GameUserSettings.ini` to run it in windowed mode.  
+Example for a 1920p resolution :
+
+```
+[/Script/Engine.GameUserSettings]  
+ResolutionSizeX=607
+ResolutionSizeY=1080
+FullscreenMode=2  
+```
+* It may be also possible to play with ReShade and use it fullscreen on an horizontal screen 
