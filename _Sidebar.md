@@ -11,7 +11,7 @@
   * [Ghostbusters](./Arcade-PC-|-Ghostbusters)
   * [Mars Sortie](./Mars-Sortie)
   * [Men In Black](./Men-In-Black)
-  * [Mission Impossible Arcade](./Mission-Impossible-Arcade)
+  * [Mission Impossible Arcade](./Arcade-Pc-|-Mission-Impossible-Arcade)
   * [Night Hunter](./Arcade-PC-|-Night-Hunter-arcade)
   * [Plants VS Zombies : Last Stand](./Arcade-PC-|-Plants-Vs-Zombies-:-Last-Stand)
   * [Rabbids Hollywood Arcade](./Arcade-PC-|-Rabbids-Hollywood-Arcade)
