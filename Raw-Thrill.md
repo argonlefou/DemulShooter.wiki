@@ -38,14 +38,14 @@ This game is working on Linux based plateform, but beeing Unity based it has bee
 ### Usage :
 1. Unpack the game  
 
-2. Copy the content of DemulShooter's `\Unity\NerfArcade\` directory to the main game folder, where the `Nerf.exe` file is located.
+2. Run `DemulShooter_GUI`, select the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where the `Nerf.exe` file is located.
 
-3. You can edit the content of the ini file located in the `\BepInex\plugins\` folder to set the Cabinet credits base configuration. Settings then can be changed in TEST mode.
-
-1. Run DemulShooter for this game:  
-`DemulShooterX64.exe -target=rawthrill -rom=nerfa`
+3. Some settings can be changed by editing the `/BepInex/plugins/NerfArcade_BepInEx_DemulShooter_Plugin.ini` file
     
-3. Run the game  
+4. Run the game  
+
+5. Run DemulShooter for this game:  
+`DemulShooterX64.exe -target=rawthrill -rom=nerfa`
 
 ### Controls:
 
@@ -66,7 +66,7 @@ This game is working on Linux based plateform, but beeing Unity based it has bee
     <td align="center">/</td>
   </tr>  
   <tr>
-    <td align="center"><b>Keyboard Button</b></td>
+    <td align="center"><b>Default Keyboard Button</b></td>
     <td colspan="3" align="center"><b>Action</b></td>
   </tr>  
   <tr>
@@ -87,11 +87,11 @@ This game is working on Linux based plateform, but beeing Unity based it has bee
   </tr> 
   <tr>
     <td align="center"><kbd>9</kbd></td>
-    <td colspan="3" align="center">TEST</td>
+    <td colspan="3" align="center">SERVICE</td>
   </tr>
 <tr>
     <td align="center"><kbd>0</kbd></td>
-    <td colspan="3" align="center">SERVICE</td>
+    <td colspan="3" align="center">TEST</td>
   </tr> 
   <tr>
     <td align="center"><kbd>&uarr;</kbd></td>
@@ -106,6 +106,7 @@ This game is working on Linux based plateform, but beeing Unity based it has bee
 ### Misc. Notes :
 * To access TEST menu, keep the TEST button pressed for 3 seconds.  
 * To remove reticle and laser sight, use the `-nocrosshair` option in DemulShooter command line.
+* Set `FORCE_RESOLUTION=1` in plugin ini file to force a custom resolution (result may vary based on the game/screen/GPU)
 <br><br>
 ## Target : Terror - Gold 
 
