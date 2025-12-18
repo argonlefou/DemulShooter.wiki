@@ -66,10 +66,11 @@ You can set the keyboard keys used to change P1/P2 crosshair and to display/hide
 You can also choose to remove he original white flash on screen, created by the game with each trigger press. (All credits goes to [ egregiousguy](https://www.youtube.com/channel/UCYI8g7heSbskZet14VwpXFA))  
 Click the install button and select m2emulator .exe folder to install the scripts.  
    
-* #### Operation G.H.O.S.T :  
+* #### Operation G.H.O.S.T / Target Bravo:  
 To set the game’s credits options, and allow the use of a separate button for the ACTION command.  
 By default the ACTION command is activated with the same button than RELOAD (thus allowing to play with a 3 buttons-mouse alone).  
 Changing that option will allow to choose a separate button for ACTION command, but a supplementary keyboard/device will be required (other than just a lightgun).  
+Also, you can change FREEPLAY and Credits options.  
 
 * #### RPCS3 (System 357) :  
 To patch the game's cache file, blocking all original inputs from the emulator so that DemulShooter can inject it's own values.  
