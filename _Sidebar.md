@@ -63,6 +63,7 @@
   * [Operation G.H.O.S.T](./RingWide-|-Operation-G.H.O.S.T)
   * [SEGA Dream Raider](./RingWide-|-SEGA-Dream-Raider)
   * [SEGA Golden Gun](./RingWide-|-SEGA-Golden-Gun)
+  * [Target Bravo](./RingWide-|-Target-Bravo-‐-Operation-G.H.O.S.T)
   * [Transformers : Human Alliance](./RingWide-|-Transformers-:-Human-Alliance)
 * [SEGA ALLS](./SEGA-ALLS)
   * [House of the Dead : Scarlet Dawn](./SEGA-ALLS#house-of-the-dead--scarlet-dawn)
