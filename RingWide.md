@@ -4,7 +4,7 @@ There are multiple ways to play Ring system games (Ringwide/Ringedge/etc...) :
 * Using RConfig
 * Simply standalone for some  
   
-  
+### TeknoParrot:  
 TeknoParrot has now built-in RAW input support, DemulShooter is not needed anymore to play Ring games with it.  
 **That's why TeknoParrot compatibility was removed since 10.3.0 update of DemulShooter**  
 <br>
