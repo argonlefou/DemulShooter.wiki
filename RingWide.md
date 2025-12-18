@@ -12,4 +12,6 @@ TeknoParrot has now built-in RAW input support, DemulShooter is not needed anymo
 <br>
 To get outputs when playing with TeknoParrot, it's better to use the `-noinput` option of DemulShooter to not mess with TeknoParrot inputs
 <br><br>
+
+### JConfig:  
 As JConfig can't save changed from SYSTEM and TEST menus in these game, I've made quick tools to replace these SERVICE and TEST menus. You can find them [here](https://github.com/argonlefou/RingSystem_ServiceMenu/releases/tag/v1.0)
