@@ -166,6 +166,7 @@ DemulShooter.exe is a command line based executable :
 | `og`            | Operation G.H.O.S.T.   |
 | `sdr`           | Sega Dream Riders      |
 | `sgg`           | Sega Golden Gun        |
+| `tb`            | Target Bravo   |
 | `tha`           | Transformers : Human Alliance   |
  
 
