@@ -14,7 +14,7 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
 4. Run the game
 
 5. Run DemulShooter for this game :   
-`DemulShooterX64.exe -target=arcadepc-rom=nha`
+`DemulShooterX64.exe -target=arcadepc -rom=nha`
 
 
 ### Controls:
