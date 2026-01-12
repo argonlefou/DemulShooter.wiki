@@ -1,1 +1,1 @@
-DemulShooter v17.1 Wiki - 2025/12/18
+DemulShooter v17.2 Wiki - 2026/01/12
