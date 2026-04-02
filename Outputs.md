@@ -4,6 +4,7 @@ To do so, DemulShooter will behave just like MAME and data can be used to contro
 * [Mame Hooker](http://dragonking.arcadecontrols.com/static.php?page=aboutmamehooker)
 * [QMameHook](https://github.com/SeongGino/QMamehook)
 * [Hook of the Reaper](https://hotr.6bolt.com/)
+* [OutputHooker](https://github.com/PolybiusExtreme/OutputHooker)
   
 N.B: This wiki will not cover how to use and configure those programs.  
 Tutorials are already available for [Mame Hooker](http://dragonking.arcadecontrols.com/static.php?page=mhtutorials) and [Hook of the Reaper](https://hotr.6bolt.com/pmwiki.php/Tutorial/Tutorial)
