@@ -16,6 +16,6 @@
     <td>hotd4sp</td>
     <td align="center">Trigger</td>
     <td align="center">Grenade</td>
-    <td align="center">Reload / Shake Gun</td>
+    <td align="center">Reload</td>
   </tr> 
 </table>
