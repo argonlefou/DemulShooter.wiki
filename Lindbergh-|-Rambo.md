@@ -1,7 +1,8 @@
 ### Controls
 
 - Calibration is not needed, DemulShooter will override the procedure so that aim is on spot.  
-- `-NoCrosshair` option can be used with the `ramboD.elf` rom to  remove crosshair. `ramboM.elf` has no crosshair at all.
+- `-NoCrosshair` option can be used with the `ramboD.elf` rom to  remove crosshair. 
+- `ramboM.elf` has no crosshair at all.
 
 <table>
   <tr>
