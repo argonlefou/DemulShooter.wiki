@@ -7,4 +7,4 @@ For controls, setup generic control keys (Service, Coin, Start, etc..) within th
 Add the `-noinput` option in DemulShooter command to keep the loader input system untouched, and only fetch outputs with DemulShooter. 
 
 ## For TeknoParrot:  
-Same as above, except that the following option has to be added in DemulShooter command : `-pname=BudgieLoader.exe`
+Same as above, except that the following option has to be added in DemulShooter command : `-pname=BudgieLoader.exe`  
