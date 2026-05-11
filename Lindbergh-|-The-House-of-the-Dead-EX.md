@@ -13,7 +13,7 @@
     <td align="center"><b>RIGHT CLICK</b></td>
   </tr>  
   <tr>
-    <td>hotd4</td>
+    <td>hotdex</td>
     <td align="center">Trigger</td>
     <td align="center">Pedal</td>
     <td align="center">Reload</td>
