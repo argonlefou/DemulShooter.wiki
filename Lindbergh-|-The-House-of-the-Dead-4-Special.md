@@ -1,6 +1,6 @@
 ### Controls
 
-- Calibration is not needed, DemulShooter will override he procedure so that aim is on spot.  
+- Calibration is not needed, DemulShooter will override the procedure so that aim is on spot.  
 
 <table>
   <tr>
