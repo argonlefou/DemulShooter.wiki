@@ -40,6 +40,8 @@
   * [Lethal Enforcers 3](./KONAMI-Arcade#lethal-enforcers-3)
   * [Wartran Troopers](./KONAMI-Arcade#wartran-troopers)
 * [Lindbergh](./Lindbergh)
+  * [2 Spicy](Lindbergh-|-2-Spicy)
+  * [Ghost Squad Evolution](./Lindbergh-|-Ghost-Squad-Evolution)
 * [Model2](./Model2)
 * [Namco ES3](./Namco-ES3)
   * [Time Crisis 5](./Namco-ES3#time-crisis-5-standalone)
