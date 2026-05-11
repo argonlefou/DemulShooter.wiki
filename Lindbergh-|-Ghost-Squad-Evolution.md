@@ -1,3 +1,6 @@
+### DemulShooter command
+`DemulShooter.exe -target=lindbergh -rom=gsevo`
+
 ### Controls
 
 - Calibration may be needed to remove offsets between lightgun aiming and game position.
