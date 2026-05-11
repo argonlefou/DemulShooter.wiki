@@ -15,7 +15,7 @@
   <tr>
     <td>hotd4</td>
     <td align="center">Trigger</td>
-    <td align="center">PEdal</td>
+    <td align="center">Pedal</td>
     <td align="center">Reload</td>
   </tr> 
 </table>
