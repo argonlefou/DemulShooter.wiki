@@ -1,3 +1,6 @@
+### DemulShooter command
+`DemulShooter.exe -target=lindbergh -rom=2spicy`
+
 ### Controls
 
 - Using middle click by pointing the gun to the left half of the screen will activate the LEFT PEDAL  
