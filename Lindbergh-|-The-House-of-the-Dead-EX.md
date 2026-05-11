@@ -1,3 +1,6 @@
+### DemulShooter command
+`DemulShooter.exe -target=lindbergh -rom=hotdex`
+
 ### Controls
 
 - Calibration may be needed
