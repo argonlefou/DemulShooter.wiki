@@ -1,3 +1,6 @@
+### DemulShooter command
+`DemulShooter.exe -target=lindbergh -rom=lgj`
+
 ### Controls
 
 - Calibration is not needed, DemulShooter will override the procedure so that aim is on spot.  
