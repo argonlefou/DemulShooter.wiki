@@ -13,7 +13,7 @@
     <td align="center"><b>RIGHT CLICK</b></td>
   </tr>  
   <tr>
-    <td>2spicy</td>
+    <td>gsevo</td>
     <td align="center">Trigger</td>
     <td align="center">Action / Change Weapon</td>
     <td align="center">Reload</td>
