@@ -13,7 +13,7 @@
     <td align="center"><b>RIGHT CLICK</b></td>
   </tr>  
   <tr>
-    <td>hotd4sp</td>
+    <td>lgj</td>
     <td align="center">Trigger</td>
     <td align="center">Trigger</td>
     <td align="center">/</td>
