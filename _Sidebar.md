@@ -42,6 +42,8 @@
 * [Lindbergh](./Lindbergh)
   * [2 Spicy](Lindbergh-|-2-Spicy)
   * [Ghost Squad Evolution](./Lindbergh-|-Ghost-Squad-Evolution)
+  * [The House of the Dead 4](./Lindbergh-|-The-House-of-the-Dead-4)
+  * [The House of the Dead 4 Special](./Lindbergh-|-The-House-of-the-Dead-4-Special)
 * [Model2](./Model2)
 * [Namco ES3](./Namco-ES3)
   * [Time Crisis 5](./Namco-ES3#time-crisis-5-standalone)
