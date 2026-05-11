@@ -1,5 +1,6 @@
 ### Controls
 
+- Calibration is not needed, DemulShooter will override the procedure so that aim is on spot.
 - Gun shake is mapped to the reload (Right Click) button at the moment.
 - Computing a proper shaking by moving the gun (with sensitivity option) may come later
 
