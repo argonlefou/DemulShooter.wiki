@@ -4,7 +4,6 @@
 `DemulShooter.exe -target=lindbergh -rom=hotd4 -noinput` 
 <br>  
  
-# 
 
 ## For Linux Loader:  
 Download the loader from [Github](https://github.com/lindbergh-loader/linuxloader) and install your games.  
@@ -15,62 +14,3 @@ Add the `-noinput` option in DemulShooter command to keep the loader input syste
 
 ## For TeknoParrot:  
 Same as above, except that the following option has to be added in DemulShooter command : `-pname=BudgieLoader.exe`
-
-## Games
-### 2 Spicy:
-
-
-
-### Controls :
-<table>
-  <tr>
-    <td colspan="4" align="center"><b>Lindbergh Controls</b>
-  </tr>  
-  <tr>
-    <td align="center"><b>ROM</b></td>
-    <td align="center"><b>LEFT CLIK</b></td>
-    <td align="center"><b>MIDDLE CLICK</b></td>
-    <td align="center"><b>RIGHT CLICK</b></td>
-  </tr>  
-  <tr>
-    <td>2spicy</td>
-    <td align="center">Trigger</td>
-    <td align="center">/</td>
-    <td align="center">/</td>
-  </tr>  
-  <tr>
-    <td>gsevo</td>
-    <td align="center">/</td>
-    <td align="center">/</td>
-    <td align="center">/</td>
-  </tr>  
-  <tr>
-    <td>hotd4</td>
-    <td align="center">Trigger</td>
-    <td align="center">Grenade</td>
-    <td align="center">Reload</td>
-  </tr>  
-  <tr>
-    <td>lgj</td>
-    <td align="center">Trigger</td>
-    <td align="center">Trigger</td>
-    <td align="center">/</td>
-  </tr> 
-  <tr>
-    <td>lgjsp</td>
-    <td align="center">Trigger</td>
-    <td align="center">Trigger</td>
-    <td align="center">/</td>
-  </tr>  
-  <tr>
-    <td>rambo</td>
-    <td align="center">Trigger</td>
-    <td align="center">Rage</td>
-    <td align="center">Reload</td>
-  </tr>  
-</table>
-
-### Misc. Notes :
-* If you check "use mouse for gun games" in teknoparrot, START, SERVICE and TEST buttons will be forced to your mouse clicks and whatever controls you choosed in the game's menu will not be used
-
-* Autofire will not work for 2Spicy bevause of Demulshooter, and you won't be able to shoot if you choose to play with the character handling the automatic gun (all others are OK)
