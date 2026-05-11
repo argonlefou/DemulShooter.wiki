@@ -6,23 +6,39 @@
  
 # 
 
+## For Linux Loader:  
+Download the loader from [Github](https://github.com/lindbergh-loader/linuxloader) and install your games.  
+For controls, setup generic control keys (Service, Coin, Start, etc..) within the mulator config file, DemulShooter will handle the gun inputs (axis, buttons).  
+`LinuxLoader.exe` is now the default target DemulShooter will look after to hook to.  
+<br>
+Add the `-noinput` option in DemulShooter command to keep the loader input system untouched, and only fetch outputs with DemulShooter. 
 
-DemulShooter's input hack can still be used with older version of TeknoParrot, and maybe latest version also. But there is no plan to update it to follow newest releases if inputs are not working anymore
+## For TeknoParrot:  
+Same as above, except that the following option has to be added in DemulShooter command : `-pname=BudgieLoader.exe`
 
-### Usage :
+## Games
+### 2 Spicy:
+Using middle click by pointing the gun to the left half of the screen will activate the LEFT PEDAL  
+Using middle click by pointing the gun to the r ighthalf of the screen will activate the RIGHT PEDAL  
 
-1. Get TeknoParrot loader, run TeknoParrotUi.exe and add games to library
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Lindbergh Controls</b>
+  </tr>  
+  <tr>
+    <td align="center"><b>ROM</b></td>
+    <td align="center"><b>LEFT CLIK</b></td>
+    <td align="center"><b>MIDDLE CLICK</b></td>
+    <td align="center"><b>RIGHT CLICK</b></td>
+  </tr>  
+  <tr>
+    <td>2spicy</td>
+    <td align="center">Trigger</td>
+    <td align="center">Left/Right Pedal</td>
+    <td align="center">Reload</td>
+  </tr> 
+</table>
 
-2. For each game, go to **GAME SETTINGS** and uncheck `General - UseMouseForGun`  
-
-3. For HOTD4 you also will have to check `General - OffScreenReloadHack`
-
-4. For each game, go to **CONTROLLER SETUP** and can set Keyboard keys for Start/Service/Test/Coin or other extra buttons as you want
-
-5. Run DemulShooter for this system, for example:  
-`DemulShooter.exe -target=lindbergh -rom=hotd4`
-
-6. Run the game via `TeknoParrotUi.exe`, or directly with a command line  
 
 ### Controls :
 <table>
