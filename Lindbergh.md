@@ -1,9 +1,3 @@
-**Input support for Teknoparrot is now deprecated, as they added their own internal RawInput handling for multiples devices.**
-
-**DemulShooter can still be used to get game outputs without messing with Teknoparrot inputs by using the `-noinput` option :**  
-`DemulShooter.exe -target=lindbergh -rom=hotd4 -noinput` 
-<br>  
- 
 
 ## For Linux Loader:  
 Download the loader from [Github](https://github.com/lindbergh-loader/linuxloader) and install your games.  
