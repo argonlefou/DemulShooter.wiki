@@ -5,7 +5,7 @@
 
 - Using middle click by pointing the gun to the left half of the screen will activate the LEFT PEDAL  
 - Using middle click by pointing the gun to the r ighthalf of the screen will activate the RIGHT PEDAL  
-- On top of that, <kbd>&larr;</kbd> and <kbd>&rarr;</kbd> can be used for LEft and Right pedals
+- On top of that, keyboard keys <kbd>&larr;</kbd> and <kbd>&rarr;</kbd> can be used for Left and Right pedals
 
 <table>
   <tr>
