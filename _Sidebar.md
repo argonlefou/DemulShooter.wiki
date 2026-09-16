@@ -17,6 +17,7 @@
   * [Rabbids Hollywood Arcade](./Arcade-PC-|-Rabbids-Hollywood-Arcade)
   * [Raccoon Rampage](./Arcade-PC-|-Raccoon-Rampage)
   * [Robin Hood](./Arcade-PC-|-Robin-Hood)
+  * [Skull Of Shadow](./Arcade-PC-|-Skull-of-Shadow)
   * [Tomb Raider Arcade](./Arcade-PC-|-Tomb-Raider-Arcade)
   * [Wild West Shootout](./Arcade-PC-|-Wild-West-Shootout)
 * **Chihiro**
