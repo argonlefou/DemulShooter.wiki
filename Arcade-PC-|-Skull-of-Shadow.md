@@ -33,8 +33,8 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
 <tr>
      <td><b>Action</b></td>
     <td align="center">Trigger</td>
+    <td align="center">Change Weapon</td>
     <td align="center">/</td>
-    <td align="center">Reload</td>
   </tr>
 <tr>
     <td align="center"><b>Default Keyboard Button</b></td>
@@ -90,7 +90,7 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
   </tr>  
   <tr>
     <td align="center"><kbd>&rarr;</kbd></td>
-    <td colspan="3" align="center">Increasemenu item value / Select Menu Item</td>
+    <td colspan="3" align="center">Increase menu item value / Select Menu Item</td>
   </tr>    
 </table>
 
