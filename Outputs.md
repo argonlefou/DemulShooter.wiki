@@ -166,6 +166,15 @@ Once connected, you should see in plain text the rom title, and outputs values a
   </tr>
 <tr>
 <tr>
+    <td align="center">skullos</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr>
+<tr>
+<tr>
     <td align="center">tra</td>
     <td align="center">:x:</td>
     <td align="center">:heavy_check_mark:</td>
