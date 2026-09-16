@@ -266,6 +266,7 @@ DemulShooterX64.exe is a command line based executable :
 | `nha`           | Night Hunter Arcade                     |  
 | `racramp`       | Raccoon Rampage                     | 
 | `rha`           | Rabbids Hollywood Arcade                |
+| `skullos`           | Skull Of Shadow                |
 | `tra`           | Tomb Raider Arcade                |
 
 #### For Flycast v2.0:
