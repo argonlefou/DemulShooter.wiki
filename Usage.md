@@ -35,7 +35,7 @@ DemulShooter.exe is a command line based executable :
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
-| `gbuster`           | Ghhostbusters                      |
+| `gbuster`           | Ghostbusters                      |
 | `hsfr`           | Hot shots Fire Rescue                     |
 | `mecht`           | Mecha Tornado Arcade                     |
 | `pvz`           | Plants Vs Zombies : Last Stand                     |
@@ -263,6 +263,7 @@ DemulShooterX64.exe is a command line based executable :
 | `drk`           | Drakon : Realm Keepers                |
 | `eai`           | Elevator Action Invasion                |
 | `marss`         | Mars Sortie                           | 
+| `mechd`           | Mechanical Dinosaur|
 | `mib`         | Men In Black                           | 
 | `misimp`         | Mission Impossible Arcade                      | 
 | `nha`           | Night Hunter Arcade                     |  
