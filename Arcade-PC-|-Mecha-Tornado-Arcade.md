@@ -66,7 +66,7 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
   </tr>
   <tr>
     <td align="center"><kbd>0</kbd></td>
-    <td colspan="3" align="center">TEST</td>
+    <td colspan="3" align="center">TEST / MENU SELECT</td>
   </tr>    
 </table>
 
