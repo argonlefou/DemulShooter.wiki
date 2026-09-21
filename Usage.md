@@ -36,6 +36,8 @@ DemulShooter.exe is a command line based executable :
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
 | `gbuster`           | Ghhostbusters                      |
+| `hsfr`           | Hot shots Fire Rescue                     |
+| `mecht`           | Mecha Tornado Arcade                     |
 | `pvz`           | Plants Vs Zombies : Last Stand                     |
 | `rhood`           | Robin Hood |
 | `wws`           | Wild West Shootout                      |
