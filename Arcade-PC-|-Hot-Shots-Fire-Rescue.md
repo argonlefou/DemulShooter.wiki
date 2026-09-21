@@ -72,15 +72,15 @@ Last version tested : standalone version with Launcher.
     <td align="center">P4 COIN</td>
   </tr>  
   <tr>
-    <td align="center"><kbd>&larr</kbd></td>
+    <td align="center"><kbd>&larr;</kbd></td>
     <td align="center">SERVE</td>
   </tr>   
   <tr>
-    <td align="center"><kbd>&darr</kbd></td>
+    <td align="center"><kbd>&darr;</kbd></td>
     <td align="center">TEST</td>
   </tr>   
   <tr>
-    <td align="center"><kbd>&rarr</kbd></td>
+    <td align="center"><kbd>&rarr;</kbd></td>
     <td align="center">FIX</td>
   </tr>     
 </table>
