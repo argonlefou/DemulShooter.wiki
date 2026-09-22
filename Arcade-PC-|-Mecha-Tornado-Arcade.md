@@ -10,6 +10,13 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
 
 2. Run `DemulShooter_GUI`, select the `Unity Plugin Installation` page in the dropdown list and install the game plugin to the main game folder, where the `mecha.exe` file is located.
 
+***
+
+:warning: There are some 'dirty' dumps existing, where existing BepInEx files and folders can be hidden or marked with `System Files` attributes.   
+:warning: Not removing them may cause a Plugin installation error Message Box to popup, as DemulShooter will not be able to overwrite those existing/hidden/system files.  
+
+
+***
 3. Some settings can be changed by editing the `/BepInex/plugins/MechaTornado_BepInEx_DemulShooter_Plugin.ini` file
   
 5. Run the game
