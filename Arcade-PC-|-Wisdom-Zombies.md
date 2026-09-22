@@ -100,4 +100,4 @@ Once started, DemulShooter will take over Inputs (with multiplayer possibilities
 
 ### Misc. Notes:
 * Set `FORCE_RESOLUTION=1` in plugin ini file to force a custom resolution (result may vary based on the game/screen/GPU)
-* Some dirty dumps having `ShootZombies.exe` file replaced by another exe name will need to use the `-pname` option from DemulShooter to mattch the name (example : `-pname=SpiderZSoft.exe`)
+* Some dirty dumps having `ShootZombies.exe` file replaced by another exe name will need to add the `-pname` option in DemulShooter command line to match the name (example : `-pname=SpiderZSoft.exe`)
