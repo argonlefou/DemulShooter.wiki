@@ -6,6 +6,7 @@
   * [DemulShooterX64.exe](./Usage#demulshooterx64exe-command-line-usage)  
 * [Outputs](./Outputs)
 * **Arcade PC**
+  * [Dino Invasion](./Arcade-PC-|-Dino-Invasion)
   * [Drakon : Realm Keepers](./Arcade-PC-|-Drakon-:-Realm-Keepers-(Standalone))
   * [Elevator Action Invasion](./Arcade-PC-|-Elevator-Action-Invasion)
   * [Ghostbusters](./Arcade-PC-|-Ghostbusters)
@@ -23,6 +24,7 @@
   * [Skull Of Shadow](./Arcade-PC-|-Skull-of-Shadow)
   * [Tomb Raider Arcade](./Arcade-PC-|-Tomb-Raider-Arcade)
   * [Wild West Shootout](./Arcade-PC-|-Wild-West-Shootout)
+  * [Wisdom Zombies](./Arcade-PC-|-Wisdom-Zombies)
 * **Chihiro**
   * [House of the Dead 3](./Chihiro-|-House-of-The-Dead-3-(Cxbx‐Reloaded-Chihiro‐DS-Gun-Build))
   * [Ghost Squad](./Chihiro-|-Ghost-Squad-(Cxbx‐Reloaded-Chihiro‐DS-Gun-Build))
