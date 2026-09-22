@@ -260,6 +260,7 @@ DemulShooterX64.exe is a command line based executable :
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
+| `dino`           | Dino Invasion                |
 | `drk`           | Drakon : Realm Keepers                |
 | `eai`           | Elevator Action Invasion                |
 | `marss`         | Mars Sortie                           | 
@@ -271,6 +272,7 @@ DemulShooterX64.exe is a command line based executable :
 | `rha`           | Rabbids Hollywood Arcade                |
 | `skullos`           | Skull Of Shadow                |
 | `tra`           | Tomb Raider Arcade                |
+| `wzombies`           | Wisdom Zombies                |
 
 #### For Flycast v2.0:
 
