@@ -1,6 +1,3 @@
-
-## System 357 | RPCS3 OMED fork (rpcs3-gun.exe)
-
 System 357 is emulated by a specific build of RPCS3 emulator.  
 The latest compatible version is `rpcs3-gun.exe` 0.0.27-local_build Alpha.   
 ### Usage (for each game, as every game need it's own folder/emulator) :
