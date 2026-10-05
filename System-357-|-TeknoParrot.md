@@ -1,6 +1,3 @@
-
-## System 357 | TeknoParrot
-
 TeknoParrot has built-in inputs for RPCS3, only use DemulShooter to get Outputs.  
 
 Use the following set of commands to make it work :  
