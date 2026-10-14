@@ -301,6 +301,7 @@ DemulShooterX64.exe is a command line based executable :
 
 | -rom=           | Game                                    | 
 | -------------   |-------------                            |
+| `halo`         | Halo Fireteam Raven                      | 
 | `nerfa`         | Nerf Arcade                           |  
 
 
