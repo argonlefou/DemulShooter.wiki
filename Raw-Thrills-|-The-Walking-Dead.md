@@ -7,7 +7,7 @@
 `DemulShooter.exe -target=rawthrill -rom=wd` 
 
 ***
-## Usage with TeknoParrot:
+## Usage with TeknoParrot: (UNTESTED !)
 1. Set Service, Test, ExitGame, Coin ans Start buttons in TeknoParrot GUI
 
 2. Run the game with Teknoparrot  
