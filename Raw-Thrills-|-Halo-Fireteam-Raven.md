@@ -9,5 +9,17 @@ For people having lighguns and beeing able to fully control the game with the Ha
 3. Run DemulShooter like this:  
 `DemulShooter.exe -target=rawthrill -rom=halo` 
 
+
+***
+
+
+## Usage with TeknoParrot: (UNTESTED !)
+1. Set Service, Test, ExitGame, Coin ans Start buttons in TeknoParrot GUI
+
+2. Run the game with Teknoparrot  
+
+3. Run DemulShooter like this:  
+`DemulShooter.exe -target=rawthrill -rom=halo -pname=BudgieLoader.exe`
+
 ## Misc. Notes :
 * To remove reticle and laser sight, use the `-nocrosshair` option in DemulShooter command line.
