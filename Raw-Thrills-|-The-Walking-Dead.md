@@ -7,7 +7,11 @@
 ### Misc. Notes :
 * To remove reticle and laser sight, use the `-nocrosshair` option in DemulShooter command line.
 
-### Usage with TeknoParrot:
+
+***
+
+
+## Usage with TeknoParrot:
 1. Run the game with Teknoparrot  
 
 2. Run DemulShooter like this:  
