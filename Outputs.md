@@ -842,6 +842,14 @@ Once connected, you should see in plain text the rom title, and outputs values a
     <td align="center">:heavy_check_mark:</td>
   </tr> 
   <tr>
+    <td align="center">halo</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr> 
+  <tr>
     <td align="center">jp</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
@@ -867,6 +875,14 @@ Once connected, you should see in plain text the rom title, and outputs values a
   </tr>  
   <tr>
     <td align="center">ts</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+    <td align="center">:heavy_check_mark:</td>
+  </tr> 
+  <tr>
+    <td align="center">wd</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
     <td align="center">:heavy_check_mark:</td>
