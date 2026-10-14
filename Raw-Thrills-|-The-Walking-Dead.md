@@ -15,5 +15,5 @@
 3. Run DemulShooter like this:  
 `DemulShooter.exe -target=rawthrill -rom=wd -pname=BudgieLoader.exe`
 
-### Misc. Notes :
+## Misc. Notes :
 * To remove reticle and laser sight, use the `-nocrosshair` option in DemulShooter command line.
