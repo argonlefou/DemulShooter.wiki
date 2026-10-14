@@ -61,7 +61,7 @@
   * [Point Blank X](./Namco-ES4#point-blank-x-standalone)
 * [P&P Marketing](./P&P-Marketing)
   * [Police Trainer 2](./P&P-Marketing#police-trainer-2)
-* [RawThrill]
+* RawThrill
   * [Aliens: Armageddon](./Raw-Thrill#aliens--armageddon)
   * [Halo Fireteam Raven](./Raw-Thrills-%7C-Halo-Fireteam-Raven)
   * [Jurassic Park](./Raw-Thrill#jurassic-park)
