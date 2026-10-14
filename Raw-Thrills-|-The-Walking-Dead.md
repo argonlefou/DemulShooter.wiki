@@ -6,13 +6,7 @@
 3. Run DemulShooter like this:  
 `DemulShooter.exe -target=rawthrill -rom=wd` 
 
-### Misc. Notes :
-* To remove reticle and laser sight, use the `-nocrosshair` option in DemulShooter command line.
-
-
 ***
-
-
 ## Usage with TeknoParrot:
 1. Set Service, Test, ExitGame, Coin ans Start buttons in TeknoParrot GUI
 
